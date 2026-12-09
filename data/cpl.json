@@ -1,0 +1,4648 @@
+[
+  {
+    "id": "CPL-001",
+    "q": "The Chicago Convention recognizes that:",
+    "options": [
+      "Every State has sovereignty over airspace above its territory up to FL660",
+      "Every Contracting State has complete and exclusive sovereignty over the airspace above its territory",
+      "Every Contracting State has complete but not exclusive sovereignty over the airspace above its territory",
+      "Every Contracting State has complete and exclusive sovereignty over the airspace above its territorial waters"
+    ],
+    "correct": 1,
+    "exp": "Pasal 1 Konvensi Chicago 1944 menegaskan bahwa setiap negara memiliki kedaulatan penuh dan eksklusif atas ruang udara di atas wilayahnya."
+  },
+  {
+    "id": "CPL-002",
+    "q": "What do the CASR stands for:",
+    "options": [
+      "Civil Aviation Safety Requirement",
+      "Civil Aviation Safety Regulation",
+      "Civil Aircraft Safety Requirement",
+      "Civil Aircraft Safety Regulation"
+    ],
+    "correct": 1,
+    "exp": "CASR adalah singkatan dari Civil Aviation Safety Regulation (Peraturan Keselamatan Penerbangan Sipil Indonesia)."
+  },
+  {
+    "id": "CPL-003",
+    "q": "Prescribes the requirement for issuing pilot and flight instructor license is:",
+    "options": [
+      "CASR 61",
+      "CASR 67",
+      "CASR 91",
+      "CASR 121"
+    ],
+    "correct": 0,
+    "exp": "CASR Part 61 mengatur sertifikasi dan persyaratan lisensi pilot dan instruktur terbang."
+  },
+  {
+    "id": "CPL-004",
+    "q": "Steady red for aircraft on ground means:",
+    "options": [
+      "Runway unsafe do not land",
+      "Continue taxi",
+      "Go-Around",
+      "STOP"
+    ],
+    "correct": 3,
+    "exp": "Sinyal lampu merah menyala terus (steady red) dari menara ATC ke pesawat di darat berarti STOP."
+  },
+  {
+    "id": "CPL-005",
+    "q": "Unless authorized, no aircraft may operate below 10,000 ft at speed:",
+    "options": [
+      "Below 250 kt",
+      "Below 200 kt",
+      "Above 250 kt",
+      "Above 200 kt"
+    ],
+    "correct": 2,
+    "exp": "Batas kecepatan maksimum di bawah 10,000 ft MSL adalah 250 KIAS kecuali mendapat otorisasi khusus dari ATC."
+  },
+  {
+    "id": "CPL-006",
+    "q": "The final authority in aircraft operation is:",
+    "options": [
+      "Director of Operation",
+      "Chief Pilot",
+      "Inspector",
+      "PIC"
+    ],
+    "correct": 3,
+    "exp": "Pilot in Command (PIC) memegang otoritas dan tanggung jawab akhir atas pengoperasian pesawat."
+  },
+  {
+    "id": "CPL-007",
+    "q": "What is VX?",
+    "options": [
+      "The airspeed that provides the most altitude gain in a given period of time",
+      "The airspeed at which an aircraft gains the lowest amount of altitude in a given distance",
+      "The airspeed at which an aircraft gains the greatest amount of altitude in a given distance",
+      "Never exceed speed. Operating above this speed is prohibited since it may result in damage or structural failure"
+    ],
+    "correct": 2,
+    "exp": "Vx adalah Best Angle of Climb Speed, yaitu kecepatan untuk mendapatkan ketinggian maksimum dalam jarak horizontal terpendek."
+  },
+  {
+    "id": "CPL-008",
+    "q": "The longitudinal member of semi monocoque construction is:",
+    "options": [
+      "spar and rib",
+      "bulkhead ring",
+      "former and skin",
+      "longeron and stringer"
+    ],
+    "correct": 3,
+    "exp": "Pada struktur semi-monocoque, longeron dan stringer merupakan komponen memanjang (longitudinal) yang menahan beban tekuk."
+  },
+  {
+    "id": "CPL-009",
+    "q": "To store hydraulic fluids, make up for small fluid losses, allow for thermal expansion, and de-aerate the fluid are the function of:",
+    "options": [
+      "accumulator",
+      "fuse",
+      "reservoir",
+      "hydraulic pump"
+    ],
+    "correct": 2,
+    "exp": "Reservoir hidrolik berfungsi menyimpan cairan, mengompensasi ekspansi termal, kebocoran kecil, dan membuang udara terperangkap."
+  },
+  {
+    "id": "CPL-010",
+    "q": "The maximum permissible weight of an airplane with no usable fuel is:",
+    "options": [
+      "Gross weight",
+      "Fuel weight",
+      "Max take off weight",
+      "Max zero fuel weight"
+    ],
+    "correct": 3,
+    "exp": "Maximum Zero Fuel Weight (MZFW) adalah berat maksimum pesawat yang diizinkan tanpa bahan bakar yang dapat digunakan (usable fuel)."
+  },
+  {
+    "id": "CPL-011",
+    "q": "The most widely used electrical frequency in aircraft is:",
+    "options": [
+      "400 Hz",
+      "200 Hz",
+      "50 Hz",
+      "60 Hz"
+    ],
+    "correct": 0,
+    "exp": "Sistem kelistrikan AC pada pesawat umumnya menggunakan frekuensi standar 400 Hz."
+  },
+  {
+    "id": "CPL-012",
+    "q": "On an airplane, spoilers are:",
+    "options": [
+      "Lower wing surface devices, their deflection is always asymmetrical",
+      "Upper wing surface devices, their deflection is symmetrical or asymmetrical",
+      "Lower wing surface devices, their deflection is symmetrical or asymmetrical",
+      "Upper wing surface devices, their deflection is always asymmetrical"
+    ],
+    "correct": 1,
+    "exp": "Spoiler berada di permukaan atas sayap dan dapat didefleksikan secara asimetris (bantu roll) maupun simetris (speedbrake/ground spoiler)."
+  },
+  {
+    "id": "CPL-013",
+    "q": "Complete blockage of pitot tube in flight will cause:",
+    "options": [
+      "The ASI reads zero",
+      "The ASI stuck more or less to the reading to the moment blockage",
+      "The ASI to under read",
+      "The ASI to over read"
+    ],
+    "correct": 1,
+    "exp": "Jika pitot tube tersumbat total sementara lubang drain juga tertutup, tekanan dinamis terperangkap sehingga jarum ASI tertahan (atau bereaksi seperti altimeter jika ketinggian berubah)."
+  },
+  {
+    "id": "CPL-014",
+    "q": "Mach Number is the ratio of:",
+    "options": [
+      "Speed of Sound / True Air Speed",
+      "Speed of Sound / Speed of Flight",
+      "True Air Speed / Speed of Flight",
+      "True Air Speed / Speed of Sound"
+    ],
+    "correct": 3,
+    "exp": "Mach Number adalah perbandingan antara True Airspeed (TAS) pesawat terhadap kecepatan suara lokal (LSS)."
+  },
+  {
+    "id": "CPL-015",
+    "q": "When a Torque is acted upon the axis of a spinning body such as gyroscope, the change in direction of the axis is known as:",
+    "options": [
+      "Rigidity",
+      "Swirl",
+      "Precession",
+      "Hysteresis"
+    ],
+    "correct": 2,
+    "exp": "Gyroscopic precession adalah penyimpangan sumbu giroskop 90° searah putaran ketika gaya puntir (torque) diberikan."
+  },
+  {
+    "id": "CPL-016",
+    "q": "A Turbine Engine Exhaust Gas Temperature (EGT) are measuring by using:",
+    "options": [
+      "Iron/Constantaan Thermocouple",
+      "Cromel/Alumel Thermocouple",
+      "Bulb and Bourdoun tube vapor type",
+      "Ratiometer resistance thermocouple"
+    ],
+    "correct": 1,
+    "exp": "Pengukuran suhu tinggi pada EGT/ITT turbin menggunakan sensor termokopel jenis Chromel-Alumel."
+  },
+  {
+    "id": "CPL-017",
+    "q": "The altimeter work by comparing:",
+    "options": [
+      "Static pressure and vacuum",
+      "Static pressure and pitot pressure",
+      "A combination of pitot and static pressure with a Vacuum",
+      "Pitot pressure and a vacuum"
+    ],
+    "correct": 0,
+    "exp": "Altimeter bekerja dengan membandingkan tekanan udara statis luar terhadap kapsul aneroid hampa udara (vacuum)."
+  },
+  {
+    "id": "CPL-018",
+    "q": "The turbine engine produce thrust by:",
+    "options": [
+      "Increasing the pressure of the air",
+      "Decreasing the pressure of the air",
+      "Increasing the velocity of the air",
+      "Decreasing the velocity of the air"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan Hukum III Newton, mesin turbin menghasilkan gaya dorong (thrust) dengan mempercepat massa udara keluar melalui nosel."
+  },
+  {
+    "id": "CPL-019",
+    "q": "There four types of aircraft turbine engines:",
+    "options": [
+      "Turbojet, turboprop, turbofan, turbo shaft",
+      "Turbojet, turbocharger, turbofan, turbo shaft",
+      "Turbocharger, turboprop, turbofan, turbo shaft",
+      "Turbofan, turbo shaft, Turbocharger, supercharger"
+    ],
+    "correct": 0,
+    "exp": "Empat jenis utama mesin turbin penerbangan adalah Turbojet, Turboprop, Turbofan, dan Turboshaft."
+  },
+  {
+    "id": "CPL-020",
+    "q": "What is the type of fuel used in the gas turbine engine?",
+    "options": [
+      "avgas",
+      "kerosene",
+      "benzene",
+      "methanol"
+    ],
+    "correct": 1,
+    "exp": "Mesin turbin gas pesawat menggunakan bahan bakar berbasis minyak tanah (kerosene), seperti Jet A / Jet A-1."
+  },
+  {
+    "id": "CPL-021",
+    "q": "The ratio of secondary air fan duct and primary air through the compressor is called:",
+    "options": [
+      "compression ratio",
+      "bypass ratio",
+      "mass airflow ratio",
+      "none of the above"
+    ],
+    "correct": 1,
+    "exp": "Bypass ratio adalah perbandingan massa aliran udara dingin yang melewati fan duct terhadap udara panas yang melewati inti mesin (core)."
+  },
+  {
+    "id": "CPL-022",
+    "q": "Hot start is when the EGT exceeds the safe limit, hot start are caused by too:",
+    "options": [
+      "Much air entering the combustion chamber",
+      "Much fuel entering the combustion chamber",
+      "Min air entering the combustion chamber",
+      "Min fuel entering the combustion chamber"
+    ],
+    "correct": 1,
+    "exp": "Hot start terjadi akibat campuran terlalu kaya (terlalu banyak bahan bakar dibanding aliran udara) saat proses penyalaan."
+  },
+  {
+    "id": "CPL-023",
+    "q": "What frequency is used to turn up from VHF and UHF emergency frequency?",
+    "options": [
+      "121,5 & 275,8 MHz",
+      "119,7 & 254,3 MHz",
+      "121,5 & 243,0 MHz",
+      "243,0 & 118,3 MHz"
+    ],
+    "correct": 2,
+    "exp": "Frekuensi darurat standar penerbangan adalah 121.5 MHz (VHF sipil) dan 243.0 MHz (UHF militer)."
+  },
+  {
+    "id": "CPL-024",
+    "q": "GNSS is?",
+    "options": [
+      "Global Navigation Satellite Systems",
+      "Global News Satellite Station",
+      "Ground Navigation Satellite Systems",
+      "Global Navigation Sound Systems"
+    ],
+    "correct": 0,
+    "exp": "GNSS adalah singkatan dari Global Navigation Satellite System."
+  },
+  {
+    "id": "CPL-025",
+    "q": "ADF pointers always indicates to:",
+    "options": [
+      "NDB Station",
+      "True North",
+      "Magnetic North",
+      "Magnetic Heading"
+    ],
+    "correct": 0,
+    "exp": "Jarum ADF (Automatic Direction Finder) selalu menunjuk ke arah stasiun pemancar NDB."
+  },
+  {
+    "id": "CPL-026",
+    "q": "Any one of 360 track may be selected in the VOR cockpit display using the:",
+    "options": [
+      "Course Deviation Indicator (CDI)",
+      "Omni Bearing Selector (OBS)",
+      "Sensing",
+      "Course Index"
+    ],
+    "correct": 1,
+    "exp": "Omni Bearing Selector (OBS) digunakan pilot untuk memilih salah satu dari 360 jalur/radial VOR."
+  },
+  {
+    "id": "CPL-027",
+    "q": "DME measures:",
+    "options": [
+      "Horizontal distance",
+      "Vertical distance",
+      "Slant distance",
+      "Ground distance"
+    ],
+    "correct": 2,
+    "exp": "DME mengukur jarak miring (slant range) langsung antara pesawat dan stasiun DME di darat dalam Nautical Miles."
+  },
+  {
+    "id": "CPL-028",
+    "q": "What information is conveyed through passengers briefing before take-off?",
+    "options": [
+      "In-flight food menu",
+      "The number passengers on board",
+      "The use of safety belt",
+      "Weather throughout the flight"
+    ],
+    "correct": 2,
+    "exp": "Briefing keselamatan penumpang wajib mencakup penggunaan sabuk pengaman (safety belt), pintu darurat, jaket pelampung, dan masker oksigen."
+  },
+  {
+    "id": "CPL-029",
+    "q": "If an ATC clearance is not suitable, the PIC may:",
+    "options": [
+      "offer ATC an acceptable alternative",
+      "request and if practicable accept an amended clearance",
+      "demand an alternative clearance and ATC must comply",
+      "decline the clearance on the grounds that it is not in accordance with the filed flight plan"
+    ],
+    "correct": 1,
+    "exp": "Jika ATC clearance tidak sesuai/aman, PIC dapat meminta perubahan clearance (amended clearance) kepada ATC."
+  },
+  {
+    "id": "CPL-030",
+    "q": "What is the speed range for a category C aeroplane?",
+    "options": [
+      "Up to 90 kt",
+      "91-120 kt",
+      "121-140 kt",
+      "141-165 kt"
+    ],
+    "correct": 2,
+    "exp": "Kategori pesawat approach Category C memiliki kecepatan Vat (1.3 Vso) antara 121 hingga 140 knots."
+  },
+  {
+    "id": "CPL-031",
+    "q": "What is meant by 'low altitude windshear'?",
+    "options": [
+      "Turbulence at or below FL50",
+      "A sudden change in wind direction at any altitude below 2000 ft",
+      "A sudden change in wind velocity on the runway, final approach or in the climb-out",
+      "An unexpected crosswind when the aeroplane is on the runway"
+    ],
+    "correct": 2,
+    "exp": "Low-altitude windshear adalah perubahan mendadak kecepatan dan/atau arah angin di dekat landasan, final approach, atau fase climb-out."
+  },
+  {
+    "id": "CPL-032",
+    "q": "Dangerous goods are defined as:",
+    "options": [
+      "articles or substances which are capable of significant risk to health, safety or property",
+      "any item which contains toxic liquids or solids",
+      "any item which has the capability to be used for purposes other than that intended",
+      "guns, ammunition, explosives, toxic waste, or chemical, biological or nuclear agents or reagents"
+    ],
+    "correct": 0,
+    "exp": "Sesuai ICAO Annex 18, Dangerous Goods adalah barang/zat yang berisiko signifikan terhadap kesehatan, keselamatan, properti, atau lingkungan saat diangkut udara."
+  },
+  {
+    "id": "CPL-033",
+    "q": "The distress communication is indicated by word:",
+    "options": [
+      "\"SAY AGAIN\"",
+      "\"PAN\"",
+      "\"MAYDAY\"",
+      "\"SAFE\""
+    ],
+    "correct": 2,
+    "exp": "Sinyal marabahaya (Distress) dalam komunikasi radio penerbangan diawali dengan kata MAYDAY (diucapkan 3 kali)."
+  },
+  {
+    "id": "CPL-034",
+    "q": "Fair weather cumulus clouds indicate:",
+    "options": [
+      "poor visibility",
+      "thunderstorms",
+      "turbulence",
+      "smooth flying below"
+    ],
+    "correct": 2,
+    "exp": "Awan Cumulus cuaca cerah menandakan adanya arus konvektif/termal yang menimbulkan turbulensi ringan hingga sedang di bawah dasar awan."
+  },
+  {
+    "id": "CPL-035",
+    "q": "What are lenticularis clouds a possible indication of?",
+    "options": [
+      "Mountain waves",
+      "Instability",
+      "Developing Cu and Cb",
+      "Horizontal windshear in the upper atmosphere"
+    ],
+    "correct": 0,
+    "exp": "Awan Altocumulus Lenticularis terbentuk di puncak gelombang gunung (mountain waves) dan menandakan potensi turbulensi hebat."
+  },
+  {
+    "id": "CPL-036",
+    "q": "What causes wind at low level?",
+    "options": [
+      "Difference in pressure",
+      "Rotation of the earth",
+      "Frontal systems",
+      "Difference in temperature"
+    ],
+    "correct": 0,
+    "exp": "Angin pada dasarnya timbul akibat perbedaan tekanan udara (Pressure Gradient Force) antara dua wilayah."
+  },
+  {
+    "id": "CPL-037",
+    "q": "What cloud does hail fall from?",
+    "options": [
+      "Cb",
+      "Ns",
+      "Cu",
+      "Ci"
+    ],
+    "correct": 0,
+    "exp": "Hujan es (hail) hanya dihasilkan oleh awan Cumulonimbus (Cb) yang memiliki arus naik (updraft) sangat kuat."
+  },
+  {
+    "id": "CPL-038",
+    "q": "The performance tables of an aircraft for takeoff and climb are based on:",
+    "options": [
+      "Pressure/density altitude",
+      "Cabin altitude",
+      "True altitude",
+      "True airspeed"
+    ],
+    "correct": 0,
+    "exp": "Tabel performa lepas landas dan tanjakan disusun berdasarkan Pressure Altitude dan suhu (Density Altitude)."
+  },
+  {
+    "id": "CPL-039",
+    "q": "V1 is the speed:",
+    "options": [
+      "above which take-off must be rejected if engine failure occurs",
+      "below which take-off must be continued if engine failure occurs",
+      "below which if an engine failure is recognized, take-off must be rejected and above which take-off must be continued",
+      "that we assume the critical engine will fail"
+    ],
+    "correct": 2,
+    "exp": "V1 (Takeoff Decision Speed) adalah batas kecepatan di mana jika kegagalan mesin terjadi sebelum V1, takeoff harus dibatalkan; setelah V1, takeoff harus dilanjutkan."
+  },
+  {
+    "id": "CPL-040",
+    "q": "If an aircraft burns fuel at the rate of 1,130 kg/hr, and has 5,650 kg of useable fuel on board, how long can the aircraft fly?",
+    "options": [
+      "3 hours",
+      "6 hours",
+      "4 hours",
+      "5 hours"
+    ],
+    "correct": 3,
+    "exp": "Endurance = Total Usable Fuel / Fuel Flow = 5,650 kg / 1,130 kg/jam = 5 jam."
+  },
+  {
+    "id": "CPL-041",
+    "q": "One of the main objectives of ICAO is to:",
+    "options": [
+      "Develop principles and techniques for international aviation",
+      "Approve the ticket prices set by international airlines",
+      "Approve new airlines operating turbine engine powered aircraft",
+      "Approve new international airlines"
+    ],
+    "correct": 0,
+    "exp": "ICAO bertugas mengembangkan prinsip dan teknik navigasi udara internasional serta mendorong perencanaan dan pengembangan transportasi udara yang aman dan teratur."
+  },
+  {
+    "id": "CPL-042",
+    "q": "Certification and operating requirement domestic flag and supplemental air carrier is governed by:",
+    "options": [
+      "CASR part 61",
+      "CASR part 121",
+      "CASR part 135",
+      "CASR part 91"
+    ],
+    "correct": 1,
+    "exp": "CASR Part 121 mengatur sertifikasi dan persyaratan operasi maskapai penerbangan niaga berjadwal besar (Domestic, Flag, and Supplemental Air Carriers)."
+  },
+  {
+    "id": "CPL-043",
+    "q": "Any pilot license (other than student pilot permit) issued under CASR 61 has expiry date of:",
+    "options": [
+      "6 months for ATPL",
+      "12 months for CPL",
+      "Issued with no expiration date",
+      "12 months for PPL"
+    ],
+    "correct": 2,
+    "exp": "Lisensi pilot (PPL, CPL, ATPL) yang diterbitkan berdasarkan CASR Part 61 berlaku tanpa tanggal kedaluwarsa (kecuali sertifikat medis dan proficiency check)."
+  },
+  {
+    "id": "CPL-044",
+    "q": "Which condition that gives an aircraft the right of way over any other traffic?",
+    "options": [
+      "Aircraft having communication failure",
+      "Aircraft with ill passenger on board",
+      "Aircraft in position for final approach",
+      "Aircraft in distress condition"
+    ],
+    "correct": 3,
+    "exp": "Pesawat dalam kondisi darurat (distress) selalu memiliki prioritas hak jalan (right-of-way) tertinggi atas semua lalu lintas udara lainnya."
+  },
+  {
+    "id": "CPL-045",
+    "q": "An aircraft operated below 18,000 ft shall set its altimeter with reference to:",
+    "options": [
+      "Current reported altimeter setting of a station along the route (QNH)",
+      "Standard altimeter setting of 1013.2 mb. (QNE)",
+      "Local aerodrome pressure (QFE)",
+      "Both 'A' and 'B' are correct"
+    ],
+    "correct": 0,
+    "exp": "Di bawah ketinggian transisi (18,000 ft), altimeter wajib diset ke QNH stasiun terdekat di sepanjang rute.",
+    "shuffleOptions": false
+  },
+  {
+    "id": "CPL-046",
+    "q": "Night time is defined as:",
+    "options": [
+      "Time between 1800 LT to 0600 LT the next day",
+      "Time between sunrise and sunset",
+      "Time between sunset and sunrise",
+      "Time between evening twilight and morning twilight"
+    ],
+    "correct": 2,
+    "exp": "Waktu malam (night) didefinisikan sebagai periode waktu antara matahari terbenam (sunset) hingga matahari terbit (sunrise)."
+  },
+  {
+    "id": "CPL-047",
+    "q": "The absolute ceiling is defined as:",
+    "options": [
+      "The altitude where the maximum rate of climb is 0 ft/minute",
+      "The outer boundary of our galaxy",
+      "The altitude where a certain maximum rate of climb (e.g. 100 ft/min) is attained",
+      "The altitude where the rate of climb is maximum"
+    ],
+    "correct": 0,
+    "exp": "Absolute ceiling adalah ketinggian maksimum di mana laju tanjak (rate of climb) pesawat turun hingga 0 ft/menit."
+  },
+  {
+    "id": "CPL-048",
+    "q": "Rotation of the aircraft about its longitudinal axis is known as:",
+    "options": [
+      "Side slipping",
+      "Roll",
+      "Yaw",
+      "Pitch"
+    ],
+    "correct": 1,
+    "exp": "Gerakan berputar mengelilingi sumbu memanjang (longitudinal axis dari hidung ke ekor) disebut Roll."
+  },
+  {
+    "id": "CPL-049",
+    "q": "The altimeter is supplied with:",
+    "options": [
+      "Static pressure",
+      "Dynamic pressure",
+      "Differential pressure",
+      "Pitot pressure"
+    ],
+    "correct": 0,
+    "exp": "Altimeter hanya membutuhkan suplai tekanan udara statis (static pressure)."
+  },
+  {
+    "id": "CPL-050",
+    "q": "What is the function of a landing gear shock strut?",
+    "options": [
+      "to absorb the shock loads of landing and taxiing on uneven ground",
+      "to get the amount of runway clearance to tire's grip",
+      "to give a poor visual from cockpit",
+      "minimize friction on a runway"
+    ],
+    "correct": 0,
+    "exp": "Shock strut (oleo strut) menyerap dan meredam beban kejut saat pendaratan maupun saat taxi di permukaan tidak rata."
+  },
+  {
+    "id": "CPL-051",
+    "q": "Principal purpose of flaps used on civil aircraft is to:",
+    "options": [
+      "Increase climbing speed",
+      "Decrease the gliding angle",
+      "Increase lift and increase drag",
+      "Increase drag and decrease lift"
+    ],
+    "correct": 2,
+    "exp": "Flaps meningkatkan koefisien gaya angkat (CL) dan gaya hambat (drag), sehingga memungkinkan pendekatan lebih curam pada kecepatan lebih rendah."
+  },
+  {
+    "id": "CPL-052",
+    "q": "Determine the proper aviation term of the empennage:",
+    "options": [
+      "Body of the airplane",
+      "Tail of the airplane",
+      "Landing gear",
+      "Wing fairing"
+    ],
+    "correct": 1,
+    "exp": "Empennage adalah istilah resmi penerbangan untuk bagian ekor pesawat (vertical & horizontal stabilizer, rudder, elevator)."
+  },
+  {
+    "id": "CPL-053",
+    "q": "When flying from an area of higher temperature to one of lower temperature, the altimeter will:",
+    "options": [
+      "Become erratic due to lowered temperature encountered",
+      "Place the aircraft at an altitude higher than indicated",
+      "Place the aircraft at the same altitude as indicated",
+      "Place the aircraft at an altitude lower than indicated"
+    ],
+    "correct": 3,
+    "exp": "Ingat aturan: 'High to Low, Look Out Below' — terbang ke udara lebih dingin membuat posisi pesawat sebenarnya lebih rendah dari pembacaan altimeter."
+  },
+  {
+    "id": "CPL-054",
+    "q": "To obtain TAS from IAS, certain error have to be corrected, there are:",
+    "options": [
+      "Instrument error, position error, acceleration error",
+      "Instrument error, position error, density error",
+      "Position error, turning error, lag error",
+      "Density error, acceleration error, deceleration error"
+    ],
+    "correct": 1,
+    "exp": "IAS dikoreksi terhadap instrument & position error menjadi CAS, lalu dikoreksi kompresibilitas menjadi EAS, dan dikoreksi kepadatan udara (density error) menjadi TAS."
+  },
+  {
+    "id": "CPL-055",
+    "q": "A body will exhibit gyroscope properties if it is:",
+    "options": [
+      "Rotating",
+      "A rest",
+      "In motion",
+      "Moving"
+    ],
+    "correct": 0,
+    "exp": "Sifat giroskopik (rigidity in space dan precession) hanya muncul apabila massa rotor berputar pada kecepatan tinggi."
+  },
+  {
+    "id": "CPL-056",
+    "q": "The inclinometer indicated slip, if the ball is:",
+    "options": [
+      "In the opposite direction to the direction of turn",
+      "In the center position during a rate of turn",
+      "In the same direction to the direction of turn",
+      "Constantly moving from left to right during turn"
+    ],
+    "correct": 2,
+    "exp": "Pada kondisi slip (bank terlalu besar dibanding rate of turn), bola inclinometer jatuh ke arah dalam belokan (sama dengan arah belokan)."
+  },
+  {
+    "id": "CPL-057",
+    "q": "Most ASI is marked to show speed limitation at a glance. A 'white' arc of ASI is used to:",
+    "options": [
+      "Indicate if the cover glass has slipped",
+      "Indicate the range of permissible limits of flap operation",
+      "Show never exceed limit",
+      "Show the best rate of climb speed with one engine operating"
+    ],
+    "correct": 1,
+    "exp": "Busur putih (white arc) pada Airspeed Indicator menunjukkan rentang kecepatan operasi flaps yang aman (Vso hingga Vfe)."
+  },
+  {
+    "id": "CPL-058",
+    "q": "Type compressor gas turbine engine consists of:",
+    "options": [
+      "Centrifugal, Radial, Axial",
+      "Centrifugal, Axial, Centrifugal - Axial",
+      "Centrifugal, Centrifugal - Axial, radial",
+      "Centrifugal, Centripetal, Axial"
+    ],
+    "correct": 1,
+    "exp": "Tiga jenis kompresor pada mesin turbin gas adalah Centrifugal flow, Axial flow, dan kombinasi Centrifugal-Axial."
+  },
+  {
+    "id": "CPL-059",
+    "q": "Turbofan were developed to combine some of the best features of the:",
+    "options": [
+      "Turbojet and the turboprop",
+      "Turboprop and the turbo shaft",
+      "Turbojet and the turbo shaft",
+      "Turbojet and the turbocharger"
+    ],
+    "correct": 0,
+    "exp": "Mesin turbofan menggabungkan efisiensi propulsif kecepatan rendah milik turboprop dengan kecepatan tinggi milik turbojet."
+  },
+  {
+    "id": "CPL-060",
+    "q": "N2 represents the rotational speed of the:",
+    "options": [
+      "Low pressure compressor and N2 Turbine wheel",
+      "High pressure compressor and N1 Turbine wheel",
+      "Low pressure compressor and N1 Turbine wheel",
+      "High pressure compressor and N2 Turbine wheel"
+    ],
+    "correct": 3,
+    "exp": "N2 menunjukkan kecepatan putar poros tekanan tinggi (High Pressure Compressor dan High Pressure Turbine)."
+  },
+  {
+    "id": "CPL-061",
+    "q": "What is the correct sequence of starting the gas turbine engine?",
+    "options": [
+      "starter ON, ignition on and fuel ON",
+      "starter ON, fuel on and ignition ON",
+      "fuel ON, starter on and ignition ON",
+      "ignition ON, starter on and fuel ON"
+    ],
+    "correct": 0,
+    "exp": "Urutan standar penyalaan mesin turbin: putar kompresor dengan Starter, aktifkan Ignition, lalu buka aliran Bahan Bakar (Fuel ON)."
+  },
+  {
+    "id": "CPL-062",
+    "q": "If the engine fails to accelerate to the proper speed after ignition or does not accelerate to idle RPM, called:",
+    "options": [
+      "Hot start",
+      "False start",
+      "Hung start",
+      "Fail start"
+    ],
+    "correct": 2,
+    "exp": "Hung start (false start) terjadi ketika mesin menyala namun gagal berakselerasi mencapai putaran idle normal."
+  },
+  {
+    "id": "CPL-063",
+    "q": "RNP is?",
+    "options": [
+      "Reasoning Navigation Processing",
+      "Required Navigation Performance",
+      "Required Navigation Processing",
+      "Reasoning Navigation Performance"
+    ],
+    "correct": 1,
+    "exp": "RNP adalah singkatan dari Required Navigation Performance."
+  },
+  {
+    "id": "CPL-064",
+    "q": "When tracking a VOR radial inbound the aircraft would fly?",
+    "options": [
+      "a constant track",
+      "a great circle track",
+      "a rhumb line track",
+      "a constant heading"
+    ],
+    "correct": 1,
+    "exp": "Gelombang radio VHF VOR merambat mengikuti lintasan terpendek di permukaan bumi, yaitu Great Circle track."
+  },
+  {
+    "id": "CPL-065",
+    "q": "If the CDI is centered with 090 selected in the OBS, and the FROM Sensing is showing, what radial is the aircraft on?",
+    "options": [
+      "Radial 090",
+      "Radial 000",
+      "Radial 270",
+      "Radial 180"
+    ],
+    "correct": 0,
+    "exp": "Jika jarum CDI berada di tengah dan indikator menunjukkan FROM, maka posisi radial pesawat sama dengan angka yang dipilih di OBS (Radial 090)."
+  },
+  {
+    "id": "CPL-066",
+    "q": "Radio Magnetic Bearing (RMI) shown:",
+    "options": [
+      "Magnetic Heading",
+      "VOR radio frequency",
+      "Magnetic Bearing to VOR",
+      "Height Above Ground Level"
+    ],
+    "correct": 2,
+    "exp": "Ujung kepala jarum penunjuk pada RMI menunjukkan Magnetic Bearing TO (QDM) menuju stasiun pemancar VOR/NDB."
+  },
+  {
+    "id": "CPL-067",
+    "q": "Radio altimeter is also known as:",
+    "options": [
+      "Light range radio altimeter",
+      "Low-range radio altimeter",
+      "High-range radio altimeter",
+      "Very low-range radio altimeter"
+    ],
+    "correct": 1,
+    "exp": "Radio Altimeter dikenal sebagai Low-Range Radio Altimeter (LRRA) karena umumnya mengukur ketinggian akurat di bawah 2,500 ft AGL."
+  },
+  {
+    "id": "CPL-068",
+    "q": "How many fire extinguishers for a passenger seating capacity of 215?",
+    "options": [
+      "At least 4 fire extinguishers",
+      "At least 8 fire extinguishers",
+      "At least 2 fire extinguishers",
+      "At least 6 fire extinguishers"
+    ],
+    "correct": 3,
+    "exp": "Berdasarkan peraturan keselamatan kabin (CASR 121), kapasitas 201–300 kursi penumpang mewajibkan minimal 4 alat pemadam di kabin (atau total 6 termasuk kokpit/galley sesuai konfigurasi)."
+  },
+  {
+    "id": "CPL-069",
+    "q": "An aircraft wheel gets stuck in the mud whilst taxiing to the runway for take-off and sustains damage. Is this:",
+    "options": [
+      "an incident",
+      "an accident",
+      "a serious incident",
+      "a normal operating hazard"
+    ],
+    "correct": 1,
+    "exp": "Karena kejadian terjadi saat pesawat beroperasi dengan niat terbang (taxi untuk takeoff) dan menimbulkan kerusakan struktural pada pesawat, maka diklasifikasikan sebagai Accident."
+  },
+  {
+    "id": "CPL-070",
+    "q": "For VFR flight (in a cat C aircraft) what is the minimum horizontal visibility below 10,000 ft?",
+    "options": [
+      "8 km",
+      "5 km",
+      "1500 m",
+      "300 m"
+    ],
+    "correct": 1,
+    "exp": "Visibilitas terbang minimum VFR di bawah ketinggian 10,000 ft AMSL adalah 5 km (di atas 10,000 ft adalah 8 km)."
+  },
+  {
+    "id": "CPL-071",
+    "q": "With regard to the transportation of dangerous goods by air, operators are required to comply with:",
+    "options": [
+      "the manufacturer's specification for the storage of items with low flash points",
+      "the Health and Safety requirements of the World Health Organization",
+      "the United Nations' embargo on the transportation of hazardous materials",
+      "ICAO Annex 18 SARPs"
+    ],
+    "correct": 3,
+    "exp": "Pengangkutan barang berbahaya melalui udara diatur dalam ICAO Annex 18 (The Safe Transport of Dangerous Goods by Air) dan ICAO Technical Instructions."
+  },
+  {
+    "id": "CPL-072",
+    "q": "Wake vortex turbulence is correctly defined as:",
+    "options": [
+      "the displaced air in the wake of the passage of an aircraft",
+      "the effect of the rotating air masses generated behind the wing tips of all aeroplanes",
+      "the efflux from jet engines and the wash from propellers",
+      "'dirty' air caused by the horizontal movement of an aeroplane through the Atmosphere"
+    ],
+    "correct": 1,
+    "exp": "Wake turbulence terutama dihasilkan oleh pusaran massa udara berputar (wingtip vortices) di belakang ujung sayap pesawat yang sedang menghasilkan gaya angkat."
+  },
+  {
+    "id": "CPL-073",
+    "q": "What units are used to measure vertical windshear?",
+    "options": [
+      "m/sec",
+      "kt",
+      "kt/100 ft",
+      "km/100 ft"
+    ],
+    "correct": 2,
+    "exp": "Vertical windshear diukur sebagai perubahan kecepatan angin per satuan perubahan ketinggian, yakni knots per 100 feet (kt/100 ft)."
+  },
+  {
+    "id": "CPL-074",
+    "q": "What is the effect of a strong low level inversion?",
+    "options": [
+      "Good visibility",
+      "Calm conditions",
+      "Turbulence",
+      "Unstable conditions"
+    ],
+    "correct": 2,
+    "exp": "Inversi suhu rendah yang kuat sering disertai perubahan angin tajam (windshear) pada batas lapisan sehingga memicu turbulensi."
+  },
+  {
+    "id": "CPL-075",
+    "q": "On a surface weather chart, isobars are lines of:",
+    "options": [
+      "QNH",
+      "QFE",
+      "QFF",
+      "QNE"
+    ],
+    "correct": 2,
+    "exp": "Garis isobar pada peta cuaca permukaan menghubungkan titik-titik dengan tekanan permukaan laut yang sama (QFF)."
+  },
+  {
+    "id": "CPL-076",
+    "q": "In METAR, SPECI or TAF the maximum value is ... km or more:",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "40"
+    ],
+    "correct": 0,
+    "exp": "Dalam sandi METAR/TAF, jarak pandang 10 km atau lebih dilaporkan dengan kode maksimum 9999 (10 km)."
+  },
+  {
+    "id": "CPL-077",
+    "q": "Density altitude is the vertical distance above mean sea level in the standard atmosphere at:",
+    "options": [
+      "Pressure altitude is corrected for standard temperature",
+      "A given atmospheric density is to be found",
+      "Temperature, pressure, altitude are considered",
+      "Humidity and true altitude are considered"
+    ],
+    "correct": 0,
+    "exp": "Density altitude adalah Pressure Altitude yang dikoreksi terhadap penyimpangan suhu non-standar."
+  },
+  {
+    "id": "CPL-078",
+    "q": "The induced drag in an aeroplane:",
+    "options": [
+      "increases as speed increases",
+      "is independent of speed",
+      "decreases as speed increases",
+      "decreases as weight decreases"
+    ],
+    "correct": 2,
+    "exp": "Induced drag berbanding terbalik dengan kuadrat kecepatan udara (1/V²), sehingga nilainya berkurang saat kecepatan bertambah."
+  },
+  {
+    "id": "CPL-079",
+    "q": "The main reason for using the step climb technique is to:",
+    "options": [
+      "decrease sector times",
+      "increase endurance",
+      "adhere to ATC procedures",
+      "increase range"
+    ],
+    "correct": 3,
+    "exp": "Teknik step climb dilakukan seiring berkurangnya berat pesawat akibat konsumsi bahan bakar agar tetap berada di ketinggian optimum untuk memaksimalkan jarak tempuh (range)."
+  },
+  {
+    "id": "CPL-080",
+    "q": "Distance from A to B is 750 nm, TAS 240 kts, headwind component 30 kts. Find out flight time from A to B?",
+    "options": [
+      "4 hours and 10 minutes",
+      "3 hours and 22 minutes",
+      "3 hours and 45 minutes",
+      "3 hours and 34 minutes"
+    ],
+    "correct": 3,
+    "exp": "Ground Speed = 240 - 30 = 210 kts. Waktu tempuh = 750 / 210 = 3.571 jam = 3 jam 34 menit."
+  },
+  {
+    "id": "CPL-081",
+    "q": "The international convention concerning the responsibilities of international air carriers (operators), for the carriage of passengers, baggage and freight is the:",
+    "options": [
+      "Tokyo convention",
+      "Hague convention",
+      "Montreal convention",
+      "Warsaw convention"
+    ],
+    "correct": 2,
+    "exp": "Konvensi Montreal 1999 (memperbarui Konvensi Warsawa) mengatur tanggung jawab hukum maskapai internasional terhadap penumpang, bagasi, dan kargo."
+  },
+  {
+    "id": "CPL-082",
+    "q": "The result of the conference at Chicago in 1944 was \"Chicago Convention\", it consists of:",
+    "options": [
+      "69 articles",
+      "96 articles",
+      "65 articles",
+      "56 articles"
+    ],
+    "correct": 1,
+    "exp": "Konvensi Chicago 1944 terdiri dari 96 pasal (96 articles) yang menjadi landasan pembentukan ICAO."
+  },
+  {
+    "id": "CPL-083",
+    "q": "What action should each pilot take when aircraft are approaching each other head-on, or nearly so?",
+    "options": [
+      "Maintain course and speed",
+      "Alter course to the left",
+      "Alter course to the right",
+      "Ascend to the left and then to the right"
+    ],
+    "correct": 2,
+    "exp": "Sesuai Rules of the Air, jika dua pesawat berhadapan langsung (head-on), masing-masing wajib mengubah arah ke kanan (alter heading to the right)."
+  },
+  {
+    "id": "CPL-084",
+    "q": "Steady green for aircraft on ground means:",
+    "options": [
+      "Cleared to taxi",
+      "Cleared for take off",
+      "Stop",
+      "Return to starting point"
+    ],
+    "correct": 1,
+    "exp": "Lampu hijau menyala terus (steady green) untuk pesawat di darat berarti Cleared for take-off (berkedip hijau berarti Cleared to taxi)."
+  },
+  {
+    "id": "CPL-085",
+    "q": "The validity period of written test result for an applicant to be eligible for a flight test is not more than:",
+    "options": [
+      "24 calendar months",
+      "12 calendar months",
+      "6 calendar months",
+      "30 days"
+    ],
+    "correct": 0,
+    "exp": "Hasil ujian tulis penerbangan (written test) berlaku selama 24 bulan kalender untuk mengikuti ujian praktik terbang."
+  },
+  {
+    "id": "CPL-086",
+    "q": "1st class Medical Certificate for CPL holder is valid for:",
+    "options": [
+      "24 calendar months",
+      "12 calendar months",
+      "6 calendar months",
+      "30 days"
+    ],
+    "correct": 2,
+    "exp": "Sertifikat kesehatan kelas 1 (First Class Medical Certificate) untuk operasi komersial berlaku selama 6 bulan kalender (atau sesuai ketentuan usia/operasi CASR 67)."
+  },
+  {
+    "id": "CPL-087",
+    "q": "An upward runway slope:",
+    "options": [
+      "increases the take-off distance required",
+      "decreases the take-off distance required",
+      "increases the accelerated-stop-distance available",
+      "decreases the accelerated-stop-distance available"
+    ],
+    "correct": 0,
+    "exp": "Landasan menanjak (uphill/upward slope) memperlambat akselerasi pesawat sehingga menambah jarak lepas landas yang dibutuhkan."
+  },
+  {
+    "id": "CPL-088",
+    "q": "Electric power needed in aircraft:",
+    "options": [
+      "AC only",
+      "DC only",
+      "AC and DC power",
+      "No need of electric power"
+    ],
+    "correct": 2,
+    "exp": "Pesawat modern menggunakan kombinasi daya listrik AC dan DC untuk mengoperasikan berbagai sistem avionik, pompa, dan instrumen."
+  },
+  {
+    "id": "CPL-089",
+    "q": "The pressure gauge of a hydraulic system provides information regarding the pressure of:",
+    "options": [
+      "the air in the accumulator",
+      "the hydraulic fluid in the system",
+      "the air and hydraulic fluid in the system",
+      "the proportional pressure in the system"
+    ],
+    "correct": 1,
+    "exp": "Indikator tekanan hidrolik mengukur tekanan cairan hidrolik di dalam sistem utama."
+  },
+  {
+    "id": "CPL-090",
+    "q": "The nose wheel assembly must be centered before retraction because:",
+    "options": [
+      "there is limited space in the nose wheel bay",
+      "the tyres may be damaged on landing if the nose wheel is not straight",
+      "the aircraft may swerve on the next landing if the nose wheel is not straight",
+      "it will remove any slush or debris which may have accumulated on take-off"
+    ],
+    "correct": 0,
+    "exp": "Roda hidung harus lurus di tengah sebelum masuk karena ruang di dalam nose wheel bay sangat terbatas."
+  },
+  {
+    "id": "CPL-091",
+    "q": "The ailerons are located:",
+    "options": [
+      "In front of the wing spar, and behind the fuel tanks",
+      "In the empennage, as part of the vertical stabilizer",
+      "On the trailing edges of the wings, from about the midpoint outward toward the tip",
+      "On the trailing edges of the wings, from about the wing root outward toward the midpoint"
+    ],
+    "correct": 2,
+    "exp": "Aileron terletak di trailing edge bagian luar sayap (menuju wingtip) untuk memberikan lengan momen roll yang besar."
+  },
+  {
+    "id": "CPL-092",
+    "q": "Dynamic pressure is an important factor in the operation of an aircraft flight instrument. The dynamic pressure supply for:",
+    "options": [
+      "vertical speed indicator",
+      "altimeter",
+      "turn and bank indicator",
+      "air speed indicator"
+    ],
+    "correct": 3,
+    "exp": "Airspeed Indicator (ASI) mengukur tekanan dinamis (selisih antara tekanan total pitot dan tekanan statis)."
+  },
+  {
+    "id": "CPL-093",
+    "q": "The source of pressure used to operate the Altimeter, Mach/Air speed indicator and Instantaneous vertical speed indicator is the:",
+    "options": [
+      "Suction pump",
+      "Pressure pump",
+      "Alternator",
+      "Pitot and static system"
+    ],
+    "correct": 3,
+    "exp": "Altimeter, ASI/Machmeter, dan VSI bekerja menggunakan sistem pitot-static."
+  },
+  {
+    "id": "CPL-094",
+    "q": "If the main source located in the pressure head becomes inoperative:",
+    "options": [
+      "An alternate pitot source may be selected",
+      "An Alternate static source may be selected",
+      "A serve pneumatic system may be used",
+      "An alternate suction system may be used"
+    ],
+    "correct": 1,
+    "exp": "Jika port statis utama tersumbat (misalnya akibat es), pilot dapat memilih Alternate Static Source."
+  },
+  {
+    "id": "CPL-095",
+    "q": "A greatest source of error in the altimeter is:",
+    "options": [
+      "Barometric pressure Change",
+      "Friction",
+      "Rust and Corrosion",
+      "Incorrect Dynamic pressure"
+    ],
+    "correct": 0,
+    "exp": "Perubahan tekanan barometrik atmosfer merupakan sumber kesalahan terbesar pada pembacaan altimeter jika subscale tidak disesuaikan."
+  },
+  {
+    "id": "CPL-096",
+    "q": "The static slot is being block before take off:",
+    "options": [
+      "The ASI will read normal during takeoff, but will gradually under read as the aircraft gains altitude",
+      "The ASI will read normal during takeoff, but will gradually over read as the aircraft gains altitude",
+      "The ASI will not function at all",
+      "The ASI will give erratic reading"
+    ],
+    "correct": 0,
+    "exp": "Jika static port tersumbat di darat, tekanan statis di dalam instrumen tetap tinggi seperti di permukaan laut; saat naik, tekanan pitot turun sehingga ASI terbaca lebih rendah (under-read)."
+  },
+  {
+    "id": "CPL-097",
+    "q": "Operation of the airspeed indicator is base upon the principle:",
+    "options": [
+      "Measurement of the expansion of the capsule due to change of barometric pressure",
+      "Measurement of dynamic pressure by balancing the pitot pressure against the static pressure",
+      "Measurement of the rate of change barometric pressure through orifice",
+      "Bernoulli's"
+    ],
+    "correct": 1,
+    "exp": "ASI bekerja dengan membandingkan tekanan total pitot di dalam kapsul dengan tekanan statis di dalam casing instrumen."
+  },
+  {
+    "id": "CPL-098",
+    "q": "The function of power plant on B737 is to provide the following, Except:",
+    "options": [
+      "Forward thrust for taxiing and flying",
+      "Reversed thrust for speed braking during flight",
+      "Reversed thrust to shorten landing roll",
+      "Pneumatic, electrical and hydraulic power"
+    ],
+    "correct": 1,
+    "exp": "Thrust reverser pada pesawat jet komersial seperti B737 hanya digunakan di darat untuk memperpendek jarak pengereman pendaratan, bukan di udara."
+  },
+  {
+    "id": "CPL-099",
+    "q": "N1 Turbine wheel is connected to the low pressure compressor through a:",
+    "options": [
+      "Gear Shaft",
+      "Axial Shaft",
+      "Centrifugal Shaft",
+      "Concentric Shaft"
+    ],
+    "correct": 3,
+    "exp": "Pada mesin turbin multi-spool, poros N1 dan N2 tersusun secara konsentris (concentric shafts) di mana poros N1 melewati bagian dalam poros N2."
+  },
+  {
+    "id": "CPL-100",
+    "q": "What is the principle of developing propulsion force of the jet engine?",
+    "options": [
+      "accelerating mass air through combustion process",
+      "pressurizing mass air through combustion process",
+      "reaction equal with action",
+      "all of the above"
+    ],
+    "correct": 2,
+    "exp": "Gaya dorong jet bekerja berdasarkan Hukum III Newton (aksi dan reaksi)."
+  },
+  {
+    "id": "CPL-101",
+    "q": "Where is the location of hush kit?",
+    "options": [
+      "engine inlet",
+      "combustion chamber",
+      "turbine",
+      "exhaust nozzle"
+    ],
+    "correct": 3,
+    "exp": "Hush kit dipasang pada exhaust nozzle untuk meredam kebisingan pancaran gas buang mesin jet."
+  },
+  {
+    "id": "CPL-102",
+    "q": "Turboprop / Turbo shaft engine power output measured by:",
+    "options": [
+      "EPR",
+      "Torque Meter",
+      "N1",
+      "N2"
+    ],
+    "correct": 1,
+    "exp": "Daya keluaran mesin turboprop dan turboshaft diukur menggunakan Torque Meter (torsi pada poros baling-baling/rotor)."
+  },
+  {
+    "id": "CPL-103",
+    "q": "The TO/FROM indicator of a VOR:",
+    "options": [
+      "Tells whether you are now flying towards or from the VOR",
+      "Tells whether a track equal to the selected bearing will bring you to or away from the VOR",
+      "Tells whether the deviation indicator shows that you should manoeuvre the aircraft towards or from the CDI needle",
+      "Tells whether you should turn the aircraft towards or away from the CDI indication"
+    ],
+    "correct": 1,
+    "exp": "Indikator TO/FROM menunjukkan apakah jalur (course) yang dipilih pada OBS akan membawa pesawat menuju (TO) atau menjauhi (FROM) stasiun VOR."
+  },
+  {
+    "id": "CPL-104",
+    "q": "What is the correct maximum tolerance a 060º NDB transmission:",
+    "options": [
+      "60º - 65º",
+      "57º - 63º",
+      "55º - 65º",
+      "55º - 60º"
+    ],
+    "correct": 2,
+    "exp": "Toleransi akurasi penunjukan ADF pada NDB umumnya ±5°, sehingga untuk 060° rentangnya adalah 055° - 065°."
+  },
+  {
+    "id": "CPL-105",
+    "q": "The OBS is set to 225, CDI is centered, sensing indicates FROM. The position of aircraft is:",
+    "options": [
+      "SW of station",
+      "NW of station",
+      "NE of station",
+      "SE of station"
+    ],
+    "correct": 0,
+    "exp": "OBS 225° dengan CDI di tengah dan indikasi FROM berarti pesawat berada tepat di Radial 225°, yaitu di arah Barat Daya (South-West / SW) dari stasiun."
+  },
+  {
+    "id": "CPL-106",
+    "q": "The Red (OFF) Flag appearing, indicating:",
+    "options": [
+      "Abeam VOR Station",
+      "Radio signal unserviceable",
+      "Over VOR station",
+      "Radio signal serviceable"
+    ],
+    "correct": 1,
+    "exp": "Munculnya bendera merah (OFF/NAV flag) menandakan sinyal navigasi tidak dapat diandalkan atau instrumen tidak menerima sinyal valid."
+  },
+  {
+    "id": "CPL-107",
+    "q": "Channel ILS between?",
+    "options": [
+      "108.10 - 111.95 MHz",
+      "108.05 - 117.00 MHz",
+      "108.00 - 118.50 MHz",
+      "108.05 - 117.95 MHz"
+    ],
+    "correct": 0,
+    "exp": "Frekuensi Localizer ILS beroperasi pada pita VHF 108.10 MHz hingga 111.95 MHz (dengan angka desimal pertama ganjil)."
+  },
+  {
+    "id": "CPL-108",
+    "q": "What are the oxygen requirements when operating at cabin pressure altitudes above 15,000 feet MSL?",
+    "options": [
+      "Oxygen must be available for the flightcrew",
+      "The flightcrew and passengers must be provided with supplemental oxygen",
+      "Oxygen is not required at any altitudes in a balloon",
+      "Oxygen must be available for the passengers"
+    ],
+    "correct": 1,
+    "exp": "Di atas cabin pressure altitude 15,000 ft MSL, oksigen tambahan wajib disediakan bagi seluruh awak pesawat dan penumpang."
+  },
+  {
+    "id": "CPL-109",
+    "q": "What action is required by the pilot of an aircraft flying in the vicinity of an aerodrome to indicate that the aircraft is experiencing radio failure or another difficulty that requires immediate landing but no other assistance?",
+    "options": [
+      "The repeated switching on and off of the landing lights",
+      "Switching the landing lights on and off three times",
+      "Switching the landing lights on and off four times",
+      "Switching the navigation lights on and off three times"
+    ],
+    "correct": 0,
+    "exp": "Sesuai ICAO Annex 2, menyalakan dan mematikan landing lights secara berulang (repeated switching on and off) menandakan keadaan darurat yang memerlukan pendaratan segera."
+  },
+  {
+    "id": "CPL-110",
+    "q": "When can a pilot deviate from a SID?",
+    "options": [
+      "If in VMC",
+      "Once below MDH",
+      "Once above transition altitude",
+      "When cleared by Air Traffic"
+    ],
+    "correct": 3,
+    "exp": "Pilot hanya boleh menyimpang dari prosedur Standard Instrument Departure (SID) apabila telah mendapat izin/instruksi langsung dari ATC."
+  },
+  {
+    "id": "CPL-111",
+    "q": "What is the minimum RVR for a Cat D aircraft taking off from an aerodrome with full facilities and multiple RVR information?",
+    "options": [
+      "200 m",
+      "150 m",
+      "125 m",
+      "300 m"
+    ],
+    "correct": 1,
+    "exp": "Dengan fasilitas lengkap dan informasi RVR ganda (multiple RVR), minimum RVR takeoff untuk pesawat Cat D adalah 150 meter (Cat A/B/C: 125 m)."
+  },
+  {
+    "id": "CPL-112",
+    "q": "Where a light or medium category aeroplane is taking off behind a heavy category aeroplane on the same runway and from the same point, the minimum separation spacing in minutes is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "exp": "Separasi wake turbulence minimum saat lepas landas dari titik yang sama di belakang pesawat Heavy adalah 2 menit (3 menit jika dari titik persimpangan/intermediate)."
+  },
+  {
+    "id": "CPL-113",
+    "q": "TAF WIII 152300Z 1600/1606 30009KT 7000 SCT019 BECMG 1608/1610 3000 RA FEW017CB BKN020 TEMPO 1614/1618 2000 TSRA SCT015CB BKN017 BECMG 1623/1701 4000 BR= Based on that TAF code, what is the visibility at date: 16, time: 06.00Z?",
+    "options": [
+      "2000 meters",
+      "3000 meters",
+      "7000 meters",
+      "8000 meters"
+    ],
+    "correct": 2,
+    "exp": "Pada periode awal 1600/1606 (pukul 00.00Z sampai 06.00Z tanggal 16), jarak pandang yang berlaku adalah 7000 meter."
+  },
+  {
+    "id": "CPL-114",
+    "q": "SIGMET is a code for warning information. Therefore, SIGMET is a meteorological information with the highest priority among the other types of meteorological information. Which of this following that is not belong to SIGMET type?",
+    "options": [
+      "SIGMET for Significant Weather",
+      "SIGMET for Volcanic Ash",
+      "SIGMET for Tropical Cyclone",
+      "SIGMET for Earthquake"
+    ],
+    "correct": 3,
+    "exp": "SIGMET diterbitkan untuk cuaca signifikan (TS, icing, turbulence), abu vulkanik (VA), dan siklon tropis (TC)—bukan untuk gempa bumi (earthquake)."
+  },
+  {
+    "id": "CPL-115",
+    "q": "Maximum turbulence associated with the mountain waves is likely to be:",
+    "options": [
+      "two wavelengths downwind and just above the surface",
+      "approximately one wavelength downwind of, and approximately level with, the top of the ridge",
+      "just below the tropopause above the ridge",
+      "down the lee side of the ridge and along the surface"
+    ],
+    "correct": 1,
+    "exp": "Turbulensi terkuat (rotor zone) pada gelombang gunung umumnya berada sekitar satu panjang gelombang di sisi bawah angin (downwind) sejajar puncak pegunungan."
+  },
+  {
+    "id": "CPL-116",
+    "q": "Which of the following statements referring to jet streams is correct?",
+    "options": [
+      "Turbulence associated with jet streams is probably associated with the rapid windshear in the vicinity of the jet",
+      "The maximum wind speed in a jet stream increases with increase of height up to the tropopause and remains constant thereafter",
+      "The core of a jet stream is usually located just below the tropopause in the colder air mass",
+      "The rate of change of wind speed at any given level is usually greatest on the warmer side of the jet"
+    ],
+    "correct": 0,
+    "exp": "Clear Air Turbulence (CAT) di sekitar jet stream disebabkan oleh perubahan kecepatan angin yang tajam (windshear) secara vertikal maupun horizontal."
+  },
+  {
+    "id": "CPL-117",
+    "q": "What effect, if any, would a change in ambient temperature or air density have on gas turbine engine performance?",
+    "options": [
+      "As air density decreases, thrust increases",
+      "As temperature increases, thrust increases",
+      "As temperature increases, thrust decreases",
+      "As air density increases, thrust decreases"
+    ],
+    "correct": 2,
+    "exp": "Kenaikan suhu udara menurunkan kerapatan udara sehingga massa udara yang masuk ke mesin berkurang dan gaya dorong (thrust) menurun."
+  },
+  {
+    "id": "CPL-118",
+    "q": "When comparing Vx to Vy:",
+    "options": [
+      "VX will always be greater than VY",
+      "VY will always be greater than or equal to VX",
+      "VY will always be greater than VX",
+      "VX will sometimes be greater than VY, but sometimes be less than VY"
+    ],
+    "correct": 2,
+    "exp": "Vy (Best Rate of Climb) selalu lebih besar dari Vx (Best Angle of Climb) hingga keduanya bertemu di ketinggian absolute ceiling."
+  },
+  {
+    "id": "CPL-119",
+    "q": "Flying at an altitude close to coffin corner gives:",
+    "options": [
+      "max speed",
+      "less maneuverability",
+      "greater 1 engine inoperative range",
+      "greater 1 engine inoperative endurance"
+    ],
+    "correct": 1,
+    "exp": "Di dekat coffin corner, batas stall kecepatan rendah dan batas Mach kritik berdekatan sehingga margin manuver (maneuverability) pesawat sangat sempit."
+  },
+  {
+    "id": "CPL-120",
+    "q": "If the aircraft burns 6,250 kg of fuel in 3 hours, how many kgs is it burning per hour?",
+    "options": [
+      "2,670 kg/hr",
+      "1,780 kg/hr",
+      "2,083 kg/hr",
+      "1,600 kg/hr"
+    ],
+    "correct": 2,
+    "exp": "Fuel Flow = 6,250 kg / 3 jam = 2,083.3 kg/jam."
+  },
+  {
+    "id": "CPL-121",
+    "q": "The right to land in another State for technical reasons, but not for commercial purposes is:",
+    "options": [
+      "First freedom",
+      "Second freedom",
+      "Third freedom",
+      "Fourth freedom"
+    ],
+    "correct": 1,
+    "exp": "Second Freedom of the Air adalah hak mendarat di negara lain untuk keperluan teknis (seperti mengisi bahan bakar/perbaikan) tanpa menaikkan/menurunkan penumpang komersial."
+  },
+  {
+    "id": "CPL-122",
+    "q": "The time between the time the crewmember reports for duty until the termination of the flight called:",
+    "options": [
+      "Flight duty time",
+      "Passenger time",
+      "Night flight time",
+      "Day flight time"
+    ],
+    "correct": 0,
+    "exp": "Flight Duty Period (FDP) dimulai sejak awak pesawat melapor untuk tugas penerbangan hingga selesai bertugas setelah penerbangan terakhir."
+  },
+  {
+    "id": "CPL-123",
+    "q": "It is not allowed to make cruising flight within Indonesian airspace at:",
+    "options": [
+      "FL 200",
+      "FL 240",
+      "FL 290",
+      "FL 300"
+    ],
+    "correct": 2,
+    "exp": "FL 290 merupakan ketinggian transisi atau pembatas aturan ketinggian jelajah RVSM/Non-RVSM tertentu yang tidak digunakan sebagai level jelajah standar."
+  },
+  {
+    "id": "CPL-124",
+    "q": "Instrument rating is applicable for PPL and CPL on aircraft category rating:",
+    "options": [
+      "Aeroplanes",
+      "Helicopter",
+      "Glider",
+      "Both 'A' and 'B' are correct"
+    ],
+    "correct": 3,
+    "exp": "Instrument Rating (IR) berlaku untuk kategori pesawat terbang (Aeroplanes) maupun Helikopter.",
+    "shuffleOptions": false
+  },
+  {
+    "id": "CPL-125",
+    "q": "To maintain his recent IFR experience, a pilot within 6 months must at least:",
+    "options": [
+      "Logged at least 3 hours of instrument flight",
+      "Performs at least 3 take off and landing",
+      "Conduct at least 6 instrument approaches",
+      "None of the above"
+    ],
+    "correct": 2,
+    "exp": "Untuk menjaga recency IFR dalam 6 bulan terakhir, pilot harus melakukan minimal 6 instrument approaches beserta holding dan tracking."
+  },
+  {
+    "id": "CPL-126",
+    "q": "No person may act as crewmember under the following conditions:",
+    "options": [
+      "While having a valid 1st class medical certificate",
+      "During VMC",
+      "Within 8 hours after consuming alcohol",
+      "While having 0.01% by weight alcohol in blood"
+    ],
+    "correct": 2,
+    "exp": "Peraturan penerbangan melarang awak pesawat bertugas dalam waktu 8 jam setelah mengonsumsi alkohol ('8 hours bottle to throttle')."
+  },
+  {
+    "id": "CPL-127",
+    "q": "Pitot tube blocked in flight, if the aeroplane climb?",
+    "options": [
+      "ASI indicate 0 kts",
+      "ASI UNDER-READ",
+      "ASI OVER-READ",
+      "ASI indicate OVER-READ and than UNDER-READ"
+    ],
+    "correct": 2,
+    "exp": "Jika pitot tube tersumbat total dan pesawat menanjak, tekanan statis luar turun sementara tekanan pitot terjebak tetap, menyebabkan selisih tekanan membesar dan ASI OVER-READ."
+  },
+  {
+    "id": "CPL-128",
+    "q": "The amount of water absorbed in aviation fuels will:",
+    "options": [
+      "increase as the temperature of the fuel increases",
+      "increase as the temperature of the fuel decreases",
+      "remain the same regardless of temperature changes",
+      "remain the same as long as it is left undisturbed"
+    ],
+    "correct": 0,
+    "exp": "Bahan bakar hangat mampu melarutkan lebih banyak uap air; saat bahan bakar mendingin di ketinggian, air terpisah menjadi tetesan yang dapat membeku."
+  },
+  {
+    "id": "CPL-129",
+    "q": "Static longitudinal stability of an aeroplane:",
+    "options": [
+      "stability concern the stability in longitudinal stability",
+      "stability concerns to the stability about lateral axis",
+      "stability concerns with airplane's yaw axis",
+      "stability concern the stability in vertical axis"
+    ],
+    "correct": 1,
+    "exp": "Stabilitas longitudinal adalah stabilitas gerakan pitching yang terjadi mengelilingi sumbu lateral (lateral axis) pesawat."
+  },
+  {
+    "id": "CPL-130",
+    "q": "Horizontal stabilizer of an aeroplane are used to stabilize the aeroplane in flight along the:",
+    "options": [
+      "lateral axis",
+      "vertical axis",
+      "longitudinal axis",
+      "vertical axis and horizontal axis"
+    ],
+    "correct": 0,
+    "exp": "Horizontal stabilizer menjaga kestabilan pitch mengelilingi sumbu lateral pesawat."
+  },
+  {
+    "id": "CPL-131",
+    "q": "Maximum structural cruising speed is the maximum speed at which an airplane can be operated during:",
+    "options": [
+      "abrupt maneuvers",
+      "normal operations",
+      "flight in smooth air",
+      "Full power, straight and level flight"
+    ],
+    "correct": 1,
+    "exp": "Vno (Maximum Structural Cruising Speed) adalah batas kecepatan tertinggi untuk operasi normal (batas atas busur hijau ASI)."
+  },
+  {
+    "id": "CPL-132",
+    "q": "Which one is the auxiliary flight control surface:",
+    "options": [
+      "Elevator",
+      "Spoiler",
+      "Aileron",
+      "Rudder"
+    ],
+    "correct": 1,
+    "exp": "Primary flight controls terdiri dari Aileron, Elevator, dan Rudder; sedangkan Flaps, Slats, Spoilers, dan Trim adalah auxiliary/secondary flight controls."
+  },
+  {
+    "id": "CPL-133",
+    "q": "The color marking in the instrument scale is used to:",
+    "options": [
+      "Indicate operating limits that have to be followed",
+      "Identify the type of instrument",
+      "Make trouble shooting process easier",
+      "Help the flight crew reading the instrument marking"
+    ],
+    "correct": 0,
+    "exp": "Tanda warna pada skala instrumen (hijau, kuning, merah, putih) menunjukkan batasan operasi aman dan bahaya yang wajib dipatuhi."
+  },
+  {
+    "id": "CPL-134",
+    "q": "The pitot or static tube is always located a considerable distance from the propeller slip stream in order to:",
+    "options": [
+      "Prevent icing of the pitot tube",
+      "To obtain an area of negative pressure",
+      "Equalize static and pitot pressure",
+      "To obtain undisturbed air pressure"
+    ],
+    "correct": 3,
+    "exp": "Sensor pitot-static ditempatkan jauh dari pusaran udara baling-baling untuk mendapatkan aliran udara bebas yang tidak terganggu (undisturbed airflow)."
+  },
+  {
+    "id": "CPL-135",
+    "q": "The position error of the ASI reaches its maximum value when:",
+    "options": [
+      "Flying at low angle of attack",
+      "Flying at high angle of attack",
+      "Diving",
+      "Cruising"
+    ],
+    "correct": 1,
+    "exp": "Position error terbesar terjadi saat terbang pada Angle of Attack tinggi (kecepatan rendah atau konfigurasi flaps penuh) karena perubahan aliran udara di sekitar badan pesawat."
+  },
+  {
+    "id": "CPL-136",
+    "q": "The function of air jet of the Directional Gyro Indicator:",
+    "options": [
+      "Is to correct for drift",
+      "Is to correct for topple",
+      "To drive the rotor",
+      "To drive the rotor and correct for topple"
+    ],
+    "correct": 3,
+    "exp": "Pancaran udara (air jet) pada giroskop vakum berfungsi memutar rotor sekaligus menjaga tegaknya sumbu putar (erecting mechanism)."
+  },
+  {
+    "id": "CPL-137",
+    "q": "Which instruments belong to engine group:",
+    "options": [
+      "Tachometer indicator, oil temp, oil pressure gauge, and gyro horizon",
+      "Brake pressure gauge, tachometer indicator, cylinder head temp indicator, oil temp indicator",
+      "Tachometer indicator, CHT, fuel gauge, hydraulic pressure gauge, and directional gyro",
+      "Tachometer indicator, oil temp indicator, CHT, oil pressure gauge, fuel pressure gauge"
+    ],
+    "correct": 3,
+    "exp": "Instrumen mesin (engine instruments) meliputi Tachometer (RPM), Oil Temp, CHT, Oil Pressure, dan Fuel Pressure."
+  },
+  {
+    "id": "CPL-138",
+    "q": "The fuel is injected into combustion chamber through:",
+    "options": [
+      "carburetor",
+      "fuel droplet",
+      "fuel sprayer",
+      "fuel gaseous"
+    ],
+    "correct": 2,
+    "exp": "Bahan bakar dikabutkan ke dalam ruang bakar mesin turbin melalui fuel nozzle / fuel sprayer."
+  },
+  {
+    "id": "CPL-139",
+    "q": "What is the principle of jet propulsion based on?",
+    "options": [
+      "Pascal law",
+      "Newton law",
+      "Archimedes law",
+      "none of the above"
+    ],
+    "correct": 1,
+    "exp": "Prinsip propulsi jet didasarkan pada Hukum III Newton (setiap aksi menimbulkan reaksi yang sama besar dan berlawanan arah)."
+  },
+  {
+    "id": "CPL-140",
+    "q": "EPR [Engine Pressure Ratio] which used to measuring thrust Pt.7 [total exhaust pressure] is divided by:",
+    "options": [
+      "Pt.1 [total inlet duct pressure]",
+      "Pt.2 [total inlet compressor pressure]",
+      "Pt.3 [total inter stage compressor pressure]",
+      "Pt.4 [total inlet combustion pressure]"
+    ],
+    "correct": 1,
+    "exp": "EPR adalah perbandingan antara tekanan total gas buang turbin (Pt7) dibagi dengan tekanan total masuk kompresor (Pt2)."
+  },
+  {
+    "id": "CPL-141",
+    "q": "What is the disadvantage of gas turbine engine?",
+    "options": [
+      "low acceleration at low throttle setting",
+      "high level noise decibel develops",
+      "high fuel consumption",
+      "all of the above"
+    ],
+    "correct": 3,
+    "exp": "Kelemahan mesin turbin gas antara lain respons akselerasi lambat pada putaran rendah, kebisingan tinggi, dan konsumsi bahan bakar tinggi di ketinggian rendah."
+  },
+  {
+    "id": "CPL-142",
+    "q": "Which one of gas turbine engines has the highest propulsive efficiency at low speed take-off?",
+    "options": [
+      "turbojet",
+      "turboprop",
+      "turbofan",
+      "turboshaft"
+    ],
+    "correct": 1,
+    "exp": "Turboprop memiliki efisiensi propulsif tertinggi pada kecepatan rendah dan saat lepas landas karena menggerakkan massa udara besar dengan percepatan kecil."
+  },
+  {
+    "id": "CPL-143",
+    "q": "There are four types of non-directional beacons in the aeronautical navigation service. Which one is wrong?",
+    "options": [
+      "En route NDBs",
+      "Localizer beacons",
+      "Low frequency radio range",
+      "Locator beacons"
+    ],
+    "correct": 2,
+    "exp": "Jenis NDB meliputi En-route NDB, Homing NDB, Approach NDB, dan Compass Locator; Low Frequency Radio Range adalah sistem navigasi lama yang berbeda."
+  },
+  {
+    "id": "CPL-144",
+    "q": "The Relative Bearing to the NDB Station:",
+    "options": [
+      "315º",
+      "360º",
+      "135º",
+      "210º"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan referensi bank soal DKPPU Set 4 untuk diagram ADF tersebut, Relative Bearing ke stasiun adalah 135°."
+  },
+  {
+    "id": "CPL-145",
+    "q": "You are flying Magnetic Heading 300, with the OBS selected to 300, CDI needle showing 3 dots left, and the TO Sensing. At the moment you are on the Radial?",
+    "options": [
+      "126",
+      "120",
+      "306",
+      "114"
+    ],
+    "correct": 3,
+    "exp": "OBS 300° TO berarti mendekati stasiun di radial 120°. Jarum 3 dots (6°) ke kiri berarti jalur 300° ada di kiri pesawat (pesawat di selatan/kanan jalur), sehingga pesawat berada di Radial 120° - 6° = 114°."
+  },
+  {
+    "id": "CPL-146",
+    "q": "What is the function of ILS:",
+    "options": [
+      "is defined as a navigation beacon, usually coupled with a VOR beacon, to enable aircraft to measure their position relative to that beacon",
+      "is a system that works by sending radio waves downrange from the runway end, with aircraft that intercept it using the radio waves to guide them onto the runway",
+      "is an electronic aid to navigation that identifies the relative bearing of an aircraft from a radio beacon transmitting in the MF or LF bandwidth",
+      "is a method of navigation relying on estimating one's current track, groundspeed and position based on earlier known positions"
+    ],
+    "correct": 1,
+    "exp": "ILS memancarkan sinyal radio Localizer (panduan lateral) dan Glide Slope (panduan vertikal) untuk memandu pesawat mendarat presisi ke landasan."
+  },
+  {
+    "id": "CPL-147",
+    "q": "Radio altimeter?",
+    "options": [
+      "is an airborne electronic device capable of measuring the height of the aircraft above terrain and below the aircraft",
+      "Vertical distance is the location of a point, object, or paras which is measured from the sea level to average sea level",
+      "A measure of the vertical distance of a point, object, or paras, measured from a specific datum of reference height",
+      "Horizontal distance is the location of a point, object, or paras which is measured from the sea level to average sea level"
+    ],
+    "correct": 0,
+    "exp": "Radio altimeter adalah perangkat elektronik di pesawat yang mengukur ketinggian absolut pesawat langsung di atas permukaan tanah/medan di bawahnya."
+  },
+  {
+    "id": "CPL-148",
+    "q": "Is the commander of a commercial air transport aeroplane required to use ATC?",
+    "options": [
+      "Only in class A airspace",
+      "Yes wherever it is available",
+      "Only if flying IFR",
+      "Only at aerodromes"
+    ],
+    "correct": 1,
+    "exp": "Komandan pesawat angkutan udara niaga wajib menggunakan layanan ATC di mana pun layanan tersebut tersedia."
+  },
+  {
+    "id": "CPL-149",
+    "q": "What are the rules regarding the stowage of baggage and cargo?",
+    "options": [
+      "The captain must physically check all baggage and cargo is secure before takeoff",
+      "The senior cabin crew is responsible for ensuring it is secure",
+      "The flight despatcher must sign to say it is secured",
+      "The captain is responsible for ensuring it is secure"
+    ],
+    "correct": 3,
+    "exp": "PIC (Captain) bertanggung jawab secara hukum untuk memastikan seluruh bagasi dan kargo dimuat dan diamankan dengan benar sebelum penerbangan."
+  },
+  {
+    "id": "CPL-150",
+    "q": "Unless otherwise cleared, what is the minimum RVR for a non-precision approach?",
+    "options": [
+      "700 m",
+      "750 m",
+      "800 m",
+      "850 m"
+    ],
+    "correct": 2,
+    "exp": "Kecuali ditentukan lain dalam prosedur, minimum RVR standar untuk Non-Precision Approach adalah 800 meter (atau 750 m tergantung fasilitas)."
+  },
+  {
+    "id": "CPL-151",
+    "q": "An emergency landing or ditching is defined as:",
+    "options": [
+      "a procedure that is not a normal landing where the intent is to attempt to preserve the integrity of the airframe to permit orderly and controlled evacuation of passengers from the aeroplane",
+      "any landing where the pilot does not have full control of the aeroplane",
+      "any landing where the structural integrity of the aeroplane has been seriously affected",
+      "a landing for which ATC permission has not been previously obtained"
+    ],
+    "correct": 0,
+    "exp": "Emergency landing atau ditching adalah pendaratan darurat di darat atau air dengan tujuan menjaga keutuhan kabin agar evakuasi penumpang berlangsung aman dan terkendali."
+  },
+  {
+    "id": "CPL-152",
+    "q": "Does a take-off alternate always need to be nominated?",
+    "options": [
+      "Yes for commercial air transport",
+      "Yes for all flights",
+      "No, only if the weather at destination is below limits for landing",
+      "No, only if the weather at the departure airport is below limits for landing"
+    ],
+    "correct": 3,
+    "exp": "Take-off alternate wajib ditentukan apabila kondisi cuaca di bandara keberangkatan berada di bawah batas minimum pendaratan pesawat tersebut."
+  },
+  {
+    "id": "CPL-153",
+    "q": "Low level windshear is likely to be greatest:",
+    "options": [
+      "at the condensation level when there is a strong surface friction",
+      "at the condensation level when there is no night radiation",
+      "at the top of the friction layer during strong solar radiation",
+      "at the top of a surface based inversion during strong night radiation"
+    ],
+    "correct": 3,
+    "exp": "Low-level windshear non-konvektif paling kuat terjadi di bagian atas lapisan inversi permukaan akibat pendinginan radiasi malam hari yang kuat."
+  },
+  {
+    "id": "CPL-154",
+    "q": "For the formation of mountain waves, the wind above the level of the ridge should:",
+    "options": [
+      "decrease or even reverse direction",
+      "increase initially then decrease",
+      "increase with little change in direction",
+      "increase and then reverse in direction"
+    ],
+    "correct": 2,
+    "exp": "Gelombang gunung terbentuk jika angin bertiup tegak lurus pegunungan (>20 kt) dan kecepatannya terus bertambah terhadap ketinggian tanpa perubahan arah yang signifikan."
+  },
+  {
+    "id": "CPL-155",
+    "q": "A large pressure gradient is shown by:",
+    "options": [
+      "closely spaced isobars - low temperature",
+      "distant spaced isobars - high temperature",
+      "close spaced isobars - strong winds",
+      "close spaced isobars - light winds"
+    ],
+    "correct": 2,
+    "exp": "Garis isobar yang berdekatan menunjukkan gradien tekanan besar yang menghasilkan kecepatan angin kencang."
+  },
+  {
+    "id": "CPL-156",
+    "q": "What type of cloud is associated with drizzle?",
+    "options": [
+      "St",
+      "Cb",
+      "Ci",
+      "Ac"
+    ],
+    "correct": 0,
+    "exp": "Awan Stratus (St) yang berlapis rendah dan stabil sering menghasilkan hujan gerimis halus (drizzle)."
+  },
+  {
+    "id": "CPL-157",
+    "q": "Reference point zero refers to the:",
+    "options": [
+      "point where the aircraft lifts off the ground",
+      "point where the aircraft reaches V2",
+      "point where the aircraft reaches 35 ft",
+      "point where gear is selected up"
+    ],
+    "correct": 0,
+    "exp": "Dalam definisi performa takeoff (segmen pertama), titik referensi nol dimulai saat roda pesawat terangkat meninggalkan landasan (liftoff)."
+  },
+  {
+    "id": "CPL-158",
+    "q": "To maintain the same angle of attack and altitude at a higher gross weight an aeroplane needs:",
+    "options": [
+      "less airspeed and same power",
+      "the same airspeed",
+      "more airspeed and less power",
+      "more airspeed and more power"
+    ],
+    "correct": 3,
+    "exp": "Pada berat lebih besar, gaya angkat lebih besar dibutuhkan pada AoA yang sama sehingga memerlukan kecepatan udara lebih tinggi dan tenaga mesin lebih besar."
+  },
+  {
+    "id": "CPL-159",
+    "q": "Climbing to cruise altitude with a headwind will:",
+    "options": [
+      "increase time to climb",
+      "decrease ground distance covered to climb",
+      "decreased time to climb",
+      "increased ground distance covered to climb"
+    ],
+    "correct": 1,
+    "exp": "Headwind tidak memengaruhi waktu tanjak (rate of climb tetap), tetapi mengurangi ground speed sehingga jarak tempuh di atas permukaan tanah menjadi lebih pendek."
+  },
+  {
+    "id": "CPL-160",
+    "q": "When gliding into a headwind airspeed should be:",
+    "options": [
+      "reduced to gust penetration speed",
+      "the same as the max. range glide speed in still air",
+      "lower than the max. range glide speed in still air",
+      "higher than the max. range glide speed in still air"
+    ],
+    "correct": 3,
+    "exp": "Saat meluncur (glide) melawan angin sakal (headwind), kecepatan luncur harus dinaikkan sedikit di atas kecepatan max-range still air untuk memaksimalkan jarak jangkau darat."
+  },
+  {
+    "id": "CPL-161",
+    "q": "The Civil Aviation Safety Regulation of Indonesia are based in conformity:",
+    "options": [
+      "The Aviation Act. No. 1 Years 2009 of Indonesia",
+      "ICAO Annex 2 (Rules of the Air)",
+      "The convention on International Civil Aviation",
+      "CASR Part 1"
+    ],
+    "correct": 2,
+    "exp": "CASR Indonesia disusun sesuai standar dan rekomendasi praktik dalam Konvensi Penerbangan Sipil Internasional (Chicago Convention)."
+  },
+  {
+    "id": "CPL-162",
+    "q": "To be eligible for a commercial pilot license, a person must:",
+    "options": [
+      "Be at least 21 years",
+      "Hold current first-class medical certificate",
+      "The language proficiency level 4 or higher",
+      "Instrument rating holder"
+    ],
+    "correct": 1,
+    "exp": "Pemohon CPL wajib memiliki sertifikat kesehatan kelas satu (First-Class Medical Certificate) yang masih berlaku serta usia minimal 18 tahun."
+  },
+  {
+    "id": "CPL-163",
+    "q": "If we fly to heading 100° with RVSM operate at or above FL290, the FL must be use is:",
+    "options": [
+      "FL 320",
+      "FL 290",
+      "FL 220",
+      "FL 350"
+    ],
+    "correct": 1,
+    "exp": "Pada wilayah udara RVSM (FL290–FL410), arah timur (000°–179°) menggunakan Flight Level ganjil (FL 290, FL 310, FL 330, FL 350)."
+  },
+  {
+    "id": "CPL-164",
+    "q": "The minimum recency experience to act as PIC is fulfilled with:",
+    "options": [
+      "3 take off or 3 landing within 120 days",
+      "3 take off and 3 landing within 90 days",
+      "One ILS approach with simulated single engine",
+      "One non-precision approach"
+    ],
+    "correct": 1,
+    "exp": "Untuk bertindak sebagai PIC yang membawa penumpang, pilot harus melakukan minimal 3 kali takeoff dan 3 kali landing dalam 90 hari terakhir pada kategori/kelas/tipe pesawat yang sama."
+  },
+  {
+    "id": "CPL-165",
+    "q": "Among the documents must be carried on board an aircraft are:",
+    "options": [
+      "C of A",
+      "C of R",
+      "Radio permit",
+      "All above answers are correct"
+    ],
+    "correct": 3,
+    "exp": "Dokumen wajib di pesawat (ARROW) mencakup Certificate of Airworthiness (C of A), Certificate of Registration (C of R), Radio Station Permit, AFM, dan Weight & Balance."
+  },
+  {
+    "id": "CPL-166",
+    "q": "Type rating in a pilot license is required for the following:",
+    "options": [
+      "Aircraft with minimum crew of single pilot",
+      "Small turboprop airplane",
+      "Large aircraft (with MCTOW > 12,500 lbs.)",
+      "All answers are correct"
+    ],
+    "correct": 2,
+    "exp": "Type rating wajib dimiliki untuk mengoperasikan pesawat besar dengan berat lepas landas maksimum di atas 12,500 lbs (5,700 kg), pesawat turbojet, atau pesawat yang disertifikasi untuk multi-pilot."
+  },
+  {
+    "id": "CPL-167",
+    "q": "Unless adjusted, the fuel/air mixture becomes richer with an increase in altitude because the amount of fuel:",
+    "options": [
+      "remains constant while the volume of air decreases",
+      "remains constant while the density of air decreases",
+      "decreases while the volume of air decreases",
+      "increases while the volume of air decreases"
+    ],
+    "correct": 1,
+    "exp": "Saat ketinggian bertambah, kerapatan udara (air density) menurun sementara karburator/metering menyalurkan bahan bakar pada volume sama, sehingga campuran menjadi terlalu kaya (rich)."
+  },
+  {
+    "id": "CPL-168",
+    "q": "A radio altimeter is:",
+    "options": [
+      "aircraft based and measures distance to precipitation",
+      "ground based and measures true altitude",
+      "ground based and measures true height",
+      "aircraft based and measures true height"
+    ],
+    "correct": 3,
+    "exp": "Radio altimeter adalah peralatan di pesawat yang memancarkan gelombang radio ke permukaan untuk mengukur ketinggian sebenarnya (true height / AGL)."
+  },
+  {
+    "id": "CPL-169",
+    "q": "Rotating the aircraft in a vertical axis:",
+    "options": [
+      "Ailerons – rolling",
+      "Elevator – pitching",
+      "Rudder – yawing",
+      "Trim – up & down"
+    ],
+    "correct": 2,
+    "exp": "Rudder mengendalikan gerakan yaw mengelilingi sumbu vertikal pesawat."
+  },
+  {
+    "id": "CPL-170",
+    "q": "Surfaces which are designed to produce lift when moved rapidly through the air are:",
+    "options": [
+      "Wings",
+      "Fuselage",
+      "Monocoque",
+      "Landing Gear"
+    ],
+    "correct": 0,
+    "exp": "Sayap (wings) dirancang dengan profil airfoil untuk menghasilkan gaya angkat (lift) saat bergerak melalui udara."
+  },
+  {
+    "id": "CPL-171",
+    "q": "Basic operating weight of airplane is the weight:",
+    "options": [
+      "Including crew and pay load and fuel ready to flight",
+      "Including crew, ready for flight plus fuel and oil",
+      "Including crew, ready for flight without fuel",
+      "Including crew and payload only"
+    ],
+    "correct": 2,
+    "exp": "Basic Operating Weight (BOW / Dry Operating Weight) adalah berat kosong dasar pesawat ditambah kru dan perlengkapan operasional, tanpa bahan bakar dan payload."
+  },
+  {
+    "id": "CPL-172",
+    "q": "When the subscale of an altimeter is set to 1013.2 MBS the height indicated is called the:",
+    "options": [
+      "Density altitude",
+      "True altitude",
+      "Absolute altitude",
+      "Pressure altitude"
+    ],
+    "correct": 3,
+    "exp": "Penunjukan altimeter ketika subscale diset ke tekanan standar 1013.25 hPa (29.92 inHg) disebut Pressure Altitude."
+  },
+  {
+    "id": "CPL-173",
+    "q": "The electrically operated gyro horizon is usually supplied with:",
+    "options": [
+      "28 volts AC Supply",
+      "26 volts, 3 phase, 400 cps AC supply",
+      "115 volts, 3 phase, 400 cps AC supply",
+      "115 volts, single phase, 50 cps AC supply"
+    ],
+    "correct": 2,
+    "exp": "Instrumen giroskop elektrik utama pesawat besar biasanya disuplai daya AC 115 Volt, 3 fase, 400 Hz."
+  },
+  {
+    "id": "CPL-174",
+    "q": "The rate of climb indicator functions by:",
+    "options": [
+      "Comparing static and pitot pressure",
+      "Comparing the static pressure with the rate of change of that pressure",
+      "Comparing static pressure and a vacuum",
+      "Comparing pitot pressure and a vacuum"
+    ],
+    "correct": 1,
+    "exp": "Vertical Speed Indicator (VSI) bekerja dengan mengukur selisih antara tekanan statis langsung di dalam kapsul dengan tekanan statis terhambat (calibrated leak) di dalam casing."
+  },
+  {
+    "id": "CPL-175",
+    "q": "Acceleration error will cause a magnetic compass to show a turn (in the northern hemisphere):",
+    "options": [
+      "To the left on a northerly heading and to the right on a southerly heading",
+      "To the left on an easterly heading and to the right on westerly heading",
+      "To the right on a northerly heading and to the left on a southerly heading",
+      "To the right on an easterly heading and to the left on a westerly heading"
+    ],
+    "correct": 2,
+    "exp": "Ingat ANDS (Accelerate North, Decelerate South): di belahan bumi utara, akselerasi pada arah Timur/Barat membuat kompas berbelok semu ke arah Utara (kanan jika menghadap Timur, kiri jika menghadap Barat)."
+  },
+  {
+    "id": "CPL-176",
+    "q": "The standard Atmosphere assumes a temperature at 20,000 feet, of approximately:",
+    "options": [
+      "- 40°C",
+      "- 55°C",
+      "- 25°C",
+      "- 35°C"
+    ],
+    "correct": 2,
+    "exp": "Suhu standar ISA pada 20,000 ft = +15°C - (20 × 2°C) = -25°C."
+  },
+  {
+    "id": "CPL-177",
+    "q": "The Temperature at 30,000 feet is actually measured at – 40°C. Express this as ISA Deviation!",
+    "options": [
+      "ISA Deviation of +5",
+      "ISA Deviation of -5",
+      "ISA Deviation of +10",
+      "ISA Deviation of -10"
+    ],
+    "correct": 0,
+    "exp": "Suhu ISA pada 30,000 ft = +15°C - (30 × 2°C) = -45°C. Suhu aktual -40°C lebih hangat 5°C dari ISA (-45°C), sehingga deviasinya adalah ISA +5°C."
+  },
+  {
+    "id": "CPL-178",
+    "q": "The mass air for air conditioning is taken from:",
+    "options": [
+      "inlet duct",
+      "fan air duct",
+      "compressor bleeds",
+      "turbine bleed"
+    ],
+    "correct": 2,
+    "exp": "Udara bertekanan untuk sistem air conditioning dan pressurization diambil dari compressor bleed air."
+  },
+  {
+    "id": "CPL-179",
+    "q": "Turboprop engine is a turbine engine that drives propeller through:",
+    "options": [
+      "Accessories drive",
+      "Reduction Gear",
+      "Planetary Gear",
+      "Constant speed drive"
+    ],
+    "correct": 1,
+    "exp": "Mesin turboprop menggerakkan baling-baling melalui Reduction Gearbox untuk menurunkan putaran turbin yang sangat tinggi menjadi putaran propeller yang efisien."
+  },
+  {
+    "id": "CPL-180",
+    "q": "The highest temperature in any turbine engine occurs at the:",
+    "options": [
+      "Turbine inlet",
+      "Turbine outlet",
+      "Compressor inlet",
+      "Compressor discharge"
+    ],
+    "correct": 0,
+    "exp": "Suhu gas tertinggi yang diukur pada mesin turbin terdapat di bagian keluar ruang bakar / masuk turbin (Turbine Inlet Temperature / TIT)."
+  },
+  {
+    "id": "CPL-181",
+    "q": "Limiting factor in a gas turbine engines is:",
+    "options": [
+      "The temperature of the turbine section",
+      "The temperature of the combustion chamber section",
+      "The temperature of the compressor section",
+      "The temperature of the CDP (Compressor Discharge Pressure)"
+    ],
+    "correct": 1,
+    "exp": "Batas termal material sudu turbin dan ruang bakar merupakan faktor pembatas utama kinerja mesin turbin gas."
+  },
+  {
+    "id": "CPL-182",
+    "q": "Any Interruption of the fuel supply also can result in a:",
+    "options": [
+      "Flame out",
+      "Hung Start",
+      "Hot Start",
+      "High Acceleration"
+    ],
+    "correct": 0,
+    "exp": "Terputusnya suplai bahan bakar ke ruang bakar menyebabkan api padam di udara (flameout)."
+  },
+  {
+    "id": "CPL-183",
+    "q": "When the localizer of the ILS instrument is in the right side from the centre position while the GLIDE path indicator is in the centre, the aircraft is:",
+    "options": [
+      "flown correctly to the touch down point",
+      "flown on the left hand side of runway centre line and correctly on the GLIDE path",
+      "flown exactly along the runway centre line but above the Glide path",
+      "flown on the right hand side of the runway centre line and correctly on the Glide path"
+    ],
+    "correct": 1,
+    "exp": "Jarum Localizer berada di sebelah kanan berarti jalur runway ada di sebelah kanan pesawat (pesawat berada di sebelah kiri centerline), sedangkan glide path tepat di jalur."
+  },
+  {
+    "id": "CPL-184",
+    "q": "VOR are assigned radio Operating frequency range of a DME according to ICAO Annex 10 is from?",
+    "options": [
+      "960 MHz to 1215 MHz",
+      "960 MHz to 1210 MHz",
+      "950 MHz to 1215 MHz",
+      "950 MHz to 1210 MHz"
+    ],
+    "correct": 0,
+    "exp": "DME beroperasi pada pita frekuensi UHF antara 960 MHz hingga 1215 MHz."
+  },
+  {
+    "id": "CPL-185",
+    "q": "You are flying Magnetic Heading 300, with the OBS selected to 300, CDI needle showing 3 dots left, and the TO Sensing. If the aircraft is now turned to the reciprocal heading of Magnetic Heading 120, would the indications in the VOR cockpit display change any way (assuming the OBS is left unaltered)?",
+    "options": [
+      "CDI 3 dots right",
+      "No, the VOR cockpit display is not heading sensitive",
+      "CDI centered",
+      "Sensing change to FROM"
+    ],
+    "correct": 1,
+    "exp": "Instrumen VOR tidak sensitif terhadap arah hadap pesawat (heading); selama posisi geografis pesawat dan pengaturan OBS tidak berubah, tampilan CDI dan TO/FROM tetap sama."
+  },
+  {
+    "id": "CPL-186",
+    "q": "If, during the pre-flight inspection, the pilot notices an aerial missing from the airframe:",
+    "options": [
+      "He must refer to the CDL, and if it is listed he can continue",
+      "He must refer to the MEL and if it is listed he can continue",
+      "He must report it after flight",
+      "He must report it before flight"
+    ],
+    "correct": 1,
+    "exp": "Jika terdapat komponen/peralatan tidak berfungsi atau hilang sebelum terbang, pilot merujuk ke MEL/CDL untuk menentukan kelayakan terbang."
+  },
+  {
+    "id": "CPL-187",
+    "q": "In a rapid or explosive decompression:",
+    "options": [
+      "the cabin pressure control system immediately reduces the cabin pressure to ambient pressure to prevent the fuselage integrity being destroyed",
+      "the cabin altitude quickly or instantaneously reduces to ambient (outside) pressure",
+      "the cause of the decompression is usually catastrophic failure of the pressure hull",
+      "cabin pressurization system failure will be the first indication that something is wrong"
+    ],
+    "correct": 1,
+    "exp": "Pada dekompresi cepat/eksplosif, tekanan kabin seketika turun menyamai tekanan udara luar (ambient pressure)."
+  },
+  {
+    "id": "CPL-188",
+    "q": "What will assure a clearance of at least 1000ft over obstruction of terrain situated within a corridor of at least 5 NM at either side of the track:",
+    "options": [
+      "MOCA",
+      "MORA",
+      "MSA",
+      "MEA"
+    ],
+    "correct": 1,
+    "exp": "Route MORA memberikan jaminan batas bebas rintangan (1,000 ft di daerah datar, 2,000 ft di pegunungan) dalam koridor 10 NM di kiri-kanan garis tengah airway."
+  },
+  {
+    "id": "CPL-189",
+    "q": "Wake vortex turbulence is caused by:",
+    "options": [
+      "the shape of the wing",
+      "differential speed of movement of air across the wing section",
+      "the interaction of the engine efflux/prop wash and the 'dirty' air from the wing",
+      "the disruption of airflow over a wing section when lift conditions exist"
+    ],
+    "correct": 3,
+    "exp": "Wake vortex merupakan konsekuensi alami dari pembentukan gaya angkat (perbedaan tekanan bawah dan atas sayap)."
+  },
+  {
+    "id": "CPL-190",
+    "q": "Vortex generation begins ............... and ends ...............",
+    "options": [
+      "when the aeroplane moves & when the aeroplane stops",
+      "when the nose wheel lifts off & when the nose wheel touches down",
+      "when lift is being generated & when lift generation stops",
+      "when speed exceeds V1 & when speed is lower than VAT +10"
+    ],
+    "correct": 2,
+    "exp": "Pusaran ujung sayap (wingtip vortices) mulai terbentuk saat pesawat mulai menghasilkan gaya angkat (rotasi/liftoff) dan berhenti saat pesawat mendarat dan tidak lagi menghasilkan gaya angkat."
+  },
+  {
+    "id": "CPL-191",
+    "q": "What is the relationship between QFE and QNH at an airport 50 ft below MSL?",
+    "options": [
+      "QFE = QNH",
+      "QFE < QNH",
+      "QFE > QNH",
+      "There is no clear relationship"
+    ],
+    "correct": 2,
+    "exp": "Karena bandara berada 50 ft di bawah permukaan laut (lebih dalam dalam kolom atmosfer), tekanan di permukaan landasan (QFE) lebih besar daripada tekanan permukaan laut (QNH)."
+  },
+  {
+    "id": "CPL-192",
+    "q": "At a stationary front:",
+    "options": [
+      "winds blow parallel to the isobars and front",
+      "winds blow perpendicular to the isobars",
+      "winds are always very strong",
+      "winds are usually gusty and variable"
+    ],
+    "correct": 0,
+    "exp": "Pada front stasioner, tidak ada massa udara yang saling mendesak maju sehingga angin bertiup sejajar dengan garis front dan isobar."
+  },
+  {
+    "id": "CPL-193",
+    "q": "Cloud types are classified as medium cloud?",
+    "options": [
+      "As + Sc",
+      "Ac + As",
+      "Cb + St",
+      "Ci + Cs"
+    ],
+    "correct": 1,
+    "exp": "Awan tingkat menengah (medium clouds, 6,500–20,000 ft) ditandai awalan 'Alto', yaitu Altocumulus (Ac) dan Altostratus (As)."
+  },
+  {
+    "id": "CPL-194",
+    "q": "When considering the actual tropopause which statement is correct?",
+    "options": [
+      "it is low over the poles and high over the Equator",
+      "It is high over the poles and low over the Equator",
+      "It is the same height of 36090 ft all over the world",
+      "It is at a constant altitude of 26000'"
+    ],
+    "correct": 0,
+    "exp": "Ketinggian tropopause bervariasi menurut lintang: lebih rendah di atas kutub (~25,000–30,000 ft) dan jauh lebih tinggi di atas khatulistiwa (~55,000 ft)."
+  },
+  {
+    "id": "CPL-195",
+    "q": "Fog may be defined as:",
+    "options": [
+      "reduction of visibility to less than 1000 metres due to the presence of water vapour in the atmosphere",
+      "a reduction of visibility to less than 1000 metres due to the presence of water droplets in suspension in the atmosphere",
+      "a reduction of visibility to less than 1500 metres due to the presence of water droplets in suspension in the atmosphere",
+      "a reduction of visibility to less than 1000 ft due to the presence of water vapour in suspension in the atmosphere"
+    ],
+    "correct": 1,
+    "exp": "Kabut (Fog) didefinisikan sebagai berkurangnya jarak pandang mendatar hingga di bawah 1,000 meter akibat tetesan air mikroskopis yang melayang di atmosfer."
+  },
+  {
+    "id": "CPL-196",
+    "q": "Ignoring the effect of compressibility, what would CL do with an increase in altitude?",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Remain the same",
+      "Increase, then decrease"
+    ],
+    "correct": 2,
+    "exp": "Pada kecepatan terindikasi (IAS) yang sama, tekanan dinamis tetap sama sehingga koefisien gaya angkat (CL) yang dibutuhkan tidak berubah terhadap ketinggian."
+  },
+  {
+    "id": "CPL-197",
+    "q": "If there is an increase in atmospheric pressure and all other factors remain constant, it should result in:",
+    "options": [
+      "decreased take-off distance and increased climb performance",
+      "increased take-off distance and increased climb performance",
+      "decreased take-off distance and decreased climb performance",
+      "increased take-off distance and decreased climb performance"
+    ],
+    "correct": 0,
+    "exp": "Tekanan atmosfer lebih tinggi berarti kerapatan udara lebih besar, sehingga sayap menghasilkan gaya angkat lebih cepat (jarak takeoff berkurang) dan performa tanjak meningkat."
+  },
+  {
+    "id": "CPL-198",
+    "q": "A tailwind on take-off will not affect:",
+    "options": [
+      "climb limit mass",
+      "obstacle clearance",
+      "field limit mass",
+      "the maximum brake energy limit speed (VMBE)"
+    ],
+    "correct": 3,
+    "exp": "Batas kecepatan energi pengereman maksimum (VMBE) ditentukan oleh kecepatan darat (ground speed) pesawat dan kapasitas panas rem, tidak berubah oleh angin."
+  },
+  {
+    "id": "CPL-199",
+    "q": "How does the slush thickness affect the V1 reduction required?",
+    "options": [
+      "Greater reduction if thicker",
+      "Smaller reduction if thicker",
+      "No effect if mass is reduced",
+      "No effect at all"
+    ],
+    "correct": 0,
+    "exp": "Semakin tebal genangan lumpur salju (slush) di landasan, semakin besar hambatan gulir sehingga pengurangan nilai V1 yang diperlukan semakin besar."
+  },
+  {
+    "id": "CPL-200",
+    "q": "Aircraft empty weight: 58,000 kg. Maximum takeoff weight: 92,000 kg. Route fuel (excluding reserve): 18,000 kg. Reserve fuel (assume unused): 2,500 kg. Give the payload which can be carried, if takeoff is the maximum weight?",
+    "options": [
+      "58,000 kgs",
+      "16,700 kgs",
+      "13,500 kgs",
+      "14,200 kgs"
+    ],
+    "correct": 2,
+    "exp": "Total Fuel = 18,000 + 2,500 = 20,500 kg. Max Payload = MTOW (92,000) - Empty Weight (58,000) - Total Fuel (20,500) = 13,500 kg."
+  },
+  {
+    "id": "CPL-201",
+    "q": "The right to carry passengers, mail, and cargo from the home State to another State is:",
+    "options": [
+      "First freedom",
+      "Second freedom",
+      "Third freedom",
+      "Fourth freedom"
+    ],
+    "correct": 2,
+    "exp": "Third Freedom of the Air adalah hak maskapai suatu negara untuk menurunkan penumpang, pos, dan kargo yang berasal dari negara asalnya di negara lain."
+  },
+  {
+    "id": "CPL-202",
+    "q": "An aircraft approaching another aircraft from behind at an angle of less than 70 degrees to the plane of symmetry is called:",
+    "options": [
+      "Converging aircraft",
+      "Head-on aircraft",
+      "Overtaking aircraft",
+      "Crossing aircraft"
+    ],
+    "correct": 2,
+    "exp": "Pesawat yang mendekat dari belakang dengan sudut kurang dari 70° terhadap bidang simetri pesawat di depannya disebut Overtaking aircraft dan wajib menyusul dari sebelah kanan."
+  },
+  {
+    "id": "CPL-203",
+    "q": "What is the minimum flight visibility for VFR flight in Class G airspace at or below 3,000 ft AMSL?",
+    "options": [
+      "8 km",
+      "5 km",
+      "1.5 km",
+      "3 km"
+    ],
+    "correct": 1,
+    "exp": "Visibilitas terbang VFR standar di wilayah udara Class G di bawah 10,000 ft adalah 5 km (dengan pengecualian kecepatan rendah tertentu)."
+  },
+  {
+    "id": "CPL-204",
+    "q": "What is the purpose of wing ribs?",
+    "options": [
+      "To withstand the fatigue stresses",
+      "To shape the wing and support the skin",
+      "To house the fuel and the landing gear",
+      "To provide local support for the skin"
+    ],
+    "correct": 1,
+    "exp": "Wing ribs membentuk profil aerodinamis (airfoil) sayap sekaligus menopang kulit sayap (skin) dan menyalurkan beban ke spar."
+  },
+  {
+    "id": "CPL-205",
+    "q": "A fail-safe structure: (1) has a programmed inspection cycle to detect and rectify faults. (2) is changed before its predicted life is reached. (3) has redundant strength which will tolerate a certain amount of structural damage. (4) is secondary structure of no structural significance.",
+    "options": [
+      "1 and 2 apply",
+      "1 and 3 apply",
+      "3 and 4 apply",
+      "all of the above apply"
+    ],
+    "correct": 1,
+    "exp": "Struktur Fail-Safe memiliki jalur beban cadangan (redundancy) yang mampu menahan kerusakan parsial serta didukung inspeksi berkala."
+  },
+  {
+    "id": "CPL-206",
+    "q": "Control surface flutter is minimized by:",
+    "options": [
+      "reducing the moment of the critical engine",
+      "aerodynamic balance of the control cables",
+      "changing the wings before they reach their critical life",
+      "mass balance of the control surface"
+    ],
+    "correct": 3,
+    "exp": "Flutter (getaran aerodinamis berbahaya pada bidang kendali) dicegah dengan memasang pemberat penyeimbang (mass balance) di depan garis engsel."
+  },
+  {
+    "id": "CPL-207",
+    "q": "A shuttle valve:",
+    "options": [
+      "is used to replace NRVs",
+      "allows two supply sources to operate one unit",
+      "allows one source to operate two units",
+      "acts as a non-return valve"
+    ],
+    "correct": 1,
+    "exp": "Shuttle valve memungkinkan dua sumber tekanan berbeda (misalnya sistem hidrolik utama dan darurat) mengoperasikan satu aktuator yang sama secara bergantian."
+  },
+  {
+    "id": "CPL-208",
+    "q": "The vertical speed indicator (VSI) measures the rate of change of:",
+    "options": [
+      "Dynamic pressure",
+      "Pitot pressure",
+      "Static pressure",
+      "Total pressure"
+    ],
+    "correct": 2,
+    "exp": "VSI mengukur laju perubahan tekanan udara statis (rate of change of static pressure) saat pesawat naik atau turun."
+  },
+  {
+    "id": "CPL-209",
+    "q": "Which gyroscope property keeps the rotor axis pointing in a fixed direction in space?",
+    "options": [
+      "Precession",
+      "Rigidity in space",
+      "Drift",
+      "Topple"
+    ],
+    "correct": 1,
+    "exp": "Rigidity in space adalah sifat giroskop yang mempertahankan orientasi sumbu putarannya tetap di ruang angkasa."
+  },
+  {
+    "id": "CPL-210",
+    "q": "What is the main function of the diffuser in a gas turbine engine?",
+    "options": [
+      "Increase air velocity and decrease static pressure",
+      "Decrease air velocity and increase static pressure",
+      "Increase air temperature before combustion",
+      "Mix fuel with compressed air"
+    ],
+    "correct": 1,
+    "exp": "Diffuser mengubah energi kinetik aliran udara berkecepatan tinggi keluar kompresor menjadi tekanan statis yang lebih tinggi sebelum masuk ruang bakar."
+  },
+  {
+    "id": "CPL-211",
+    "q": "What is the purpose of the combustion chamber in a gas turbine engine?",
+    "options": [
+      "Increase the velocity of the airflow",
+      "Add heat energy to the compressed air at constant pressure",
+      "Reduce the pressure of the exhaust gases",
+      "Drive the accessory gearbox"
+    ],
+    "correct": 1,
+    "exp": "Ruang bakar (combustion chamber) menambahkan energi panas dari pembakaran bahan bakar ke aliran udara bertekanan pada tekanan yang hampir konstan."
+  },
+  {
+    "id": "CPL-212",
+    "q": "A Rhumb Line is:",
+    "options": [
+      "A regularly curved line on the Earth's surface which cuts all parallels of Latitude at the same angle",
+      "A regularly curved line on the Earth's surface which cuts all meridians at the same angle",
+      "A line showing True north",
+      "A line on the surface of the Earth whose centre and radius are those of the Earth"
+    ],
+    "correct": 1,
+    "exp": "Rhumb line (loxodrome) adalah garis di permukaan bumi yang memotong semua garis bujur (meridian) pada sudut yang konstan."
+  },
+  {
+    "id": "CPL-213",
+    "q": "An Isogonal is a line joining points of:",
+    "options": [
+      "Zero magnetic variation",
+      "Zero magnetic deviation",
+      "Equal magnetic variation",
+      "Equal magnetic deviation"
+    ],
+    "correct": 2,
+    "exp": "Garis Isogonal menghubungkan titik-titik di bumi yang memiliki nilai variasi magnetik (magnetic variation) yang sama."
+  },
+  {
+    "id": "CPL-214",
+    "q": "The shortest distance between two points on the Earth's globe is called:",
+    "options": [
+      "Great circle",
+      "Lambodrome",
+      "Rhumb line",
+      "Small circle"
+    ],
+    "correct": 0,
+    "exp": "Jarak terpendek antara dua titik di permukaan bola bumi adalah busur lingkaran besar (Great Circle)."
+  },
+  {
+    "id": "CPL-215",
+    "q": "In which frequency band do VOR transmitters operate?",
+    "options": [
+      "SHF",
+      "EHF",
+      "VHF",
+      "UHF"
+    ],
+    "correct": 2,
+    "exp": "Pemancar VOR beroperasi pada pita frekuensi VHF (108.00 – 117.95 MHz)."
+  },
+  {
+    "id": "CPL-216",
+    "q": "Distance Measuring Equipment (DME) operates in the:",
+    "options": [
+      "SHF band and uses frequency modulation techniques",
+      "UHF band and is a secondary radar system",
+      "VHF band and uses the principle of phase comparison",
+      "UHF band and is primary radar system"
+    ],
+    "correct": 1,
+    "exp": "DME beroperasi pada pita UHF (960–1215 MHz) dengan prinsip radar sekunder (interogasi dari pesawat dan balasan dari transponder darat)."
+  },
+  {
+    "id": "CPL-217",
+    "q": "The selection of code 7500 on an aircraft SSR transponder indicates:",
+    "options": [
+      "Radio communication failure",
+      "Unlawful interference with the planned operation of the flight",
+      "An emergency",
+      "Transponder malfunction"
+    ],
+    "correct": 1,
+    "exp": "Kode transponder 7500 menandakan pembajakan atau gangguan melawan hukum (unlawful interference)."
+  },
+  {
+    "id": "CPL-218",
+    "q": "A sloping cloud formation, an obscured horizon, and a dark scene spread with ground lights and stars can create an illusion known as:",
+    "options": [
+      "False horizons",
+      "Autokinesis",
+      "Pilot disorientation",
+      "Elevator illusions"
+    ],
+    "correct": 0,
+    "exp": "Lapisan awan yang miring atau lampu darat yang menyatu dengan bintang dapat menimbulkan ilusi horizon palsu (false horizon)."
+  },
+  {
+    "id": "CPL-219",
+    "q": "How can an instrument pilot best overcome spatial disorientation?",
+    "options": [
+      "Use a very rapid cross check",
+      "Properly interpret the flight instrument and act accordingly",
+      "Avoid banking in excess of 30°",
+      "Rely on kinaesthetic sense"
+    ],
+    "correct": 1,
+    "exp": "Cara terbaik mengatasi disorientasi spasial adalah mempercayai dan membaca instrumen penerbangan dengan benar, mengabaikan sensasi tubuh."
+  },
+  {
+    "id": "CPL-220",
+    "q": "Hypoxia is defined as:",
+    "options": [
+      "The condition where there is insufficient Oxygen to meet the body's needs",
+      "The altitude at which a person begins to show symptoms of decompression sickness",
+      "The condition where Carbon Monoxide replaces Oxygen in the white cells",
+      "The condition where Carbon Dioxide will not bind to hemoglobin"
+    ],
+    "correct": 0,
+    "exp": "Hypoxia adalah kondisi kekurangan suplai oksigen pada jaringan tubuh untuk menjalankan fungsi normal."
+  },
+  {
+    "id": "CPL-221",
+    "q": "Carbon monoxide is dangerous because:",
+    "options": [
+      "Its smell and taste are not easily recognizable to the inexperienced pilot",
+      "Hemoglobin has 10 times the affinity for it than it has for Oxygen",
+      "Hemoglobin has 110 times the affinity for it than it has for Oxygen",
+      "Hemoglobin has 210 times the affinity for it than it has for Oxygen"
+    ],
+    "correct": 3,
+    "exp": "Karbon monoksida (CO) tidak berwarna dan tidak berbau, serta memiliki daya ikat terhadap hemoglobin sekitar 210 kali lebih kuat dibandingkan oksigen."
+  },
+  {
+    "id": "CPL-222",
+    "q": "If two aircraft are on a line of constant bearing, what is the likely outcome?",
+    "options": [
+      "They will collide",
+      "Depends whether by day or by night",
+      "There will be a near miss",
+      "It is quite safe and they will pass well clear of each other"
+    ],
+    "correct": 0,
+    "exp": "Jika posisi relatif pesawat lain tampak diam di kaca depan (constant bearing) dan ukurannya membesar, kedua pesawat berada pada jalur tabrakan (collision course)."
+  },
+  {
+    "id": "CPL-223",
+    "q": "The ratio between the total airload imposed on the wing and the gross weight of an aircraft in flight is known as:",
+    "options": [
+      "Load factor and directly affects stall speed",
+      "Aspect load and directly affects stall speed",
+      "Load factor and has no relation with stall speed",
+      "Aspect load and has no relation with stall speed"
+    ],
+    "correct": 0,
+    "exp": "Load factor (n = Lift / Weight) secara langsung meningkatkan kecepatan stall pesawat sebanding dengan akar kuadrat dari load factor."
+  },
+  {
+    "id": "CPL-224",
+    "q": "In theory, if the airspeed of an airplane is doubled while in level flight, parasite drag will become:",
+    "options": [
+      "Same as great",
+      "Twice as great",
+      "Half as great",
+      "Four times greater"
+    ],
+    "correct": 3,
+    "exp": "Parasite drag berbanding lurus dengan kuadrat kecepatan udara (V²); jika kecepatan dikalikan 2, parasite drag menjadi 2² = 4 kali lipat."
+  },
+  {
+    "id": "CPL-225",
+    "q": "To increase the rate of turn and at the same time decrease the radius, a pilot should:",
+    "options": [
+      "Increase the bank and decrease airspeed",
+      "Increase the bank and increase airspeed",
+      "Maintain the bank and decrease airspeed",
+      "Maintain the bank and increase airspeed"
+    ],
+    "correct": 0,
+    "exp": "Menambah sudut kemiringan (bank) dan mengurangi kecepatan udara akan memperbesar rate of turn sekaligus memperkecil radius belokan."
+  },
+  {
+    "id": "CPL-226",
+    "q": "Recovery from a stall in any airplane becomes more difficult when its:",
+    "options": [
+      "Center of gravity moves aft",
+      "Center of gravity moves forward",
+      "Elevator trim is adjusted nose down",
+      "Thrust increase"
+    ],
+    "correct": 0,
+    "exp": "Jika Center of Gravity (CG) bergeser terlalu ke belakang (aft), momen penstabil hidung turun berkurang sehingga pemulihan dari stall/spin jauh lebih sulit."
+  },
+  {
+    "id": "CPL-227",
+    "q": "The statement, Pressure plus Kinetic energy equals constant, refers to:",
+    "options": [
+      "Bernoulli's theorem",
+      "the principle of continuity",
+      "Newton's second law of motion",
+      "the Magnus effect"
+    ],
+    "correct": 0,
+    "exp": "Teorema Bernoulli menyatakan bahwa dalam aliran fluida ideal, jumlah tekanan statis dan tekanan dinamis (energi kinetik) adalah konstan."
+  },
+  {
+    "id": "CPL-228",
+    "q": "Angle of attack is the angle between:",
+    "options": [
+      "undisturbed airflow and chord line",
+      "undisturbed airflow and mean camber line",
+      "local airflow and chord line",
+      "local airflow and mean camber line"
+    ],
+    "correct": 0,
+    "exp": "Angle of Attack (AoA) adalah sudut yang dibentuk antara garis tali busur airfoil (chord line) dan arah aliran udara relatif yang tidak terganggu."
+  },
+  {
+    "id": "CPL-229",
+    "q": "What is the urgency communication signal used in aviation radiotelephony?",
+    "options": [
+      "MAYDAY",
+      "PAN PAN",
+      "SECURITE",
+      "SOS"
+    ],
+    "correct": 1,
+    "exp": "Sinyal urgensi (kondisi mendesak namun belum mengancam keselamatan jiwa secara langsung) diawali dengan ucapan PAN PAN (3 kali)."
+  },
+  {
+    "id": "CPL-230",
+    "q": "Wake turbulence is strongest when generated by an aircraft that is:",
+    "options": [
+      "Heavy, clean, and slow",
+      "Heavy, dirty, and fast",
+      "Light, clean, and slow",
+      "Heavy, clean, and fast"
+    ],
+    "correct": 0,
+    "exp": "Wake turbulence terkuat dihasilkan oleh pesawat yang berat (Heavy), konfigurasi sayap bersih tanpa flaps (Clean), dan terbang lambat (Slow) pada AoA tinggi."
+  },
+  {
+    "id": "CPL-231",
+    "q": "What is the standard ICAO lapse rate of temperature in the troposphere?",
+    "options": [
+      "1.5°C per 1,000 ft",
+      "2.0°C per 1,000 ft",
+      "3.0°C per 1,000 ft",
+      "2.5°C per 1,000 ft"
+    ],
+    "correct": 1,
+    "exp": "Laju penurunan suhu standar atmosfer ICAO di lapisan troposfer adalah 1.98°C atau dibulatkan menjadi 2.0°C per 1,000 ft."
+  },
+  {
+    "id": "CPL-232",
+    "q": "Which cloud type is most commonly associated with continuous rain or snow?",
+    "options": [
+      "Cirrostratus (Cs)",
+      "Nimbostratus (Ns)",
+      "Altocumulus (Ac)",
+      "Cirrocumulus (Cc)"
+    ],
+    "correct": 1,
+    "exp": "Awan Nimbostratus (Ns) merupakan awan hujan berlapis luas yang menghasilkan curah hujan atau salju secara terus-menerus."
+  },
+  {
+    "id": "CPL-233",
+    "q": "What is the minimum obstacle clearance provided by MEA on an airway?",
+    "options": [
+      "500 ft in non-mountainous areas",
+      "1,000 ft in non-mountainous areas and 2,000 ft in mountainous areas",
+      "2,000 ft in all areas",
+      "1,500 ft within 25 NM of the VOR"
+    ],
+    "correct": 1,
+    "exp": "Minimum En-route Altitude (MEA) menjamin jarak bebas rintangan minimal 1,000 ft di wilayah datar dan 2,000 ft di wilayah pegunungan."
+  },
+  {
+    "id": "CPL-234",
+    "q": "The point between two bases from which it is as quick to fly to either base is called:",
+    "options": [
+      "Point of No Return",
+      "Point of Safe Return",
+      "Dead Reckoning Point",
+      "Critical Point"
+    ],
+    "correct": 3,
+    "exp": "Critical Point (CP) atau Point of Equal Time (PET) adalah titik di rute di mana waktu tempuh kembali ke bandara asal sama dengan waktu tempuh melanjutkan ke tujuan."
+  },
+  {
+    "id": "CPL-235",
+    "q": "With respect to the operation of aircraft, the height at which a decision must be made, during an ILS or PAR instrument approach, to either continue the approach or to execute a missed approach is called:",
+    "options": [
+      "Missed approach point",
+      "Minimum descent altitude",
+      "Decision altitude",
+      "Procedure turn point"
+    ],
+    "correct": 2,
+    "exp": "Decision Altitude/Height (DA/DH) adalah batas ketinggian pada pendekatan presisi (ILS/PAR) di mana pilot wajib memutuskan mendarat atau melakukan missed approach."
+  },
+  {
+    "id": "CPL-236",
+    "q": "The altitude in the vicinity of an airport at or below which the vertical position of an aircraft is controlled by reference to altitudes (MSL) is called:",
+    "options": [
+      "Transition Altitude",
+      "Transition Height",
+      "Transition Layer",
+      "Transition Level"
+    ],
+    "correct": 0,
+    "exp": "Transition Altitude adalah ketinggian di sekitar bandara di mana posisi vertikal pesawat dikendalikan berdasarkan altitude (QNH) saat menanjak."
+  },
+  {
+    "id": "CPL-237",
+    "q": "What does the symbol ▲ on an Airway chart mean?",
+    "options": [
+      "Fan marker",
+      "NDB",
+      "On request reporting point",
+      "Compulsory reporting point"
+    ],
+    "correct": 3,
+    "exp": "Simbol segitiga hitam penuh (▲) pada peta navigasi menandakan titik lapor wajib (Compulsory Reporting Point)."
+  },
+  {
+    "id": "CPL-238",
+    "q": "The right of an airline to fly over the territory of a foreign country without landing is:",
+    "options": [
+      "First freedom",
+      "Second freedom",
+      "Third freedom",
+      "Fourth freedom"
+    ],
+    "correct": 0,
+    "exp": "First Freedom of the Air adalah hak melintasi ruang udara suatu negara asing tanpa mendarat."
+  },
+  {
+    "id": "CPL-239",
+    "q": "When two aircraft are converging at approximately the same level, the aircraft that has the other on its right shall:",
+    "options": [
+      "Maintain heading and speed",
+      "Climb to pass above",
+      "Give way",
+      "Turn left immediately"
+    ],
+    "correct": 2,
+    "exp": "Pada jalur berpotongan (converging) di ketinggian yang sama, pesawat yang melihat pesawat lain berada di sebelah kanannya wajib memberi jalan (give way)."
+  },
+  {
+    "id": "CPL-240",
+    "q": "What is the minimum age requirement to apply for a Commercial Pilot License (CPL) under CASR Part 61?",
+    "options": [
+      "17 years",
+      "18 years",
+      "21 years",
+      "23 years"
+    ],
+    "correct": 1,
+    "exp": "Batas usia minimum pemohon lisensi Commercial Pilot (CPL) berdasarkan CASR Part 61 adalah 18 tahun (21 tahun untuk ATPL)."
+  },
+  {
+    "id": "CPL-241",
+    "q": "What is the purpose of stringers in an aircraft fuselage or wing?",
+    "options": [
+      "To absorb the torsional and compressive stresses",
+      "To produce stress risers and support the fatigue metres",
+      "To prevent buckling and bending by supporting and stiffening the skin",
+      "To support the primary control surfaces"
+    ],
+    "correct": 2,
+    "exp": "Stringers memberikan kekakuan pada kulit pesawat (skin) serta mencegah pelengkungan (buckling) akibat beban tekuk."
+  },
+  {
+    "id": "CPL-242",
+    "q": "A torsion box:",
+    "options": [
+      "is a structure within the fuselage to withstand compression, bending and twisting loads",
+      "is a structure formed between the wing spars, skin and ribs to resist bending and twisting loads",
+      "is a structure within the wing for housing the fuel tanks, flight controls and landing gear",
+      "is a structure designed to reduce the weight"
+    ],
+    "correct": 1,
+    "exp": "Torsion box adalah struktur kotak tertutup di sayap yang dibentuk oleh front spar, rear spar, ribs, dan skin untuk menahan beban puntir dan tekuk."
+  },
+  {
+    "id": "CPL-243",
+    "q": "What is the purpose of pulley wheels in cable control systems?",
+    "options": [
+      "to ensure the cable tensions are equal throughout the system",
+      "to change the direction of the control cable",
+      "to ensure smooth operation of the system",
+      "to prevent the cable from slackening"
+    ],
+    "correct": 1,
+    "exp": "Katrol (pulleys) digunakan pada sistem kabel kendali penerbangan untuk mengubah arah jalur kabel secara halus."
+  },
+  {
+    "id": "CPL-244",
+    "q": "Normal maximum negative differential pressure is:",
+    "options": [
+      "when atmospheric pressure exceeds cabin pressure by the amount permitted by the system controls",
+      "where the cabin pressure falls below aircraft altitude pressure at which time the inward relief valve opens",
+      "when the cabin pressure exceeds the atmospheric pressure by 0.5 psi",
+      "the pressure at which the duct relief valve is set to operate"
+    ],
+    "correct": 0,
+    "exp": "Negative differential pressure terjadi bila tekanan udara luar lebih besar daripada tekanan di dalam kabin, yang dibatasi oleh inward relief valve."
+  },
+  {
+    "id": "CPL-245",
+    "q": "What error affects a magnetic compass during acceleration on an East or West heading in the Northern Hemisphere?",
+    "options": [
+      "Apparent turn toward the South",
+      "Apparent turn toward the North",
+      "No turning error occurs",
+      "Oscillation error only"
+    ],
+    "correct": 1,
+    "exp": "Sesuai kaidah ANDS (Accelerate North, Decelerate South), akselerasi pada haluan Timur atau Barat di belahan bumi utara memunculkan indikasi belokan semu ke arah Utara."
+  },
+  {
+    "id": "CPL-246",
+    "q": "Which instrument relies solely on static pressure for its operation?",
+    "options": [
+      "Airspeed Indicator",
+      "Machmeter",
+      "Altimeter",
+      "Turn Coordinator"
+    ],
+    "correct": 2,
+    "exp": "Altimeter dan VSI hanya bekerja menggunakan tekanan statis, sedangkan ASI dan Machmeter memerlukan tekanan pitot dan statis."
+  },
+  {
+    "id": "CPL-247",
+    "q": "What happens to gas turbine engine thrust when ambient air temperature increases at constant RPM?",
+    "options": [
+      "Thrust increases due to higher fuel burn",
+      "Thrust decreases due to lower air density",
+      "Thrust remains constant",
+      "Thrust increases only at high altitude"
+    ],
+    "correct": 1,
+    "exp": "Peningkatan suhu udara luar menurunkan kerapatan udara sehingga massa udara yang diproses mesin berkurang dan gaya dorong menurun."
+  },
+  {
+    "id": "CPL-248",
+    "q": "What is the primary purpose of bleed air extracted from the compressor stage of a turbine engine?",
+    "options": [
+      "Increase exhaust velocity",
+      "Cabin pressurization, air conditioning, and anti-icing",
+      "Lubricate the turbine bearings",
+      "Cool the combustion chamber walls"
+    ],
+    "correct": 1,
+    "exp": "Compressor bleed air dimanfaatkan untuk tekanan kabin, pendingin udara (air conditioning), anti-icing sayap/inlet, dan engine start."
+  },
+  {
+    "id": "CPL-249",
+    "q": "Variation is the angle between:",
+    "options": [
+      "True north and Magnetic north",
+      "True north and the nearest line of Longitude",
+      "Magnetic north and the aircraft's Magnetic heading",
+      "Magnetic north and the aircraft's True heading"
+    ],
+    "correct": 0,
+    "exp": "Magnetic Variation adalah sudut penyimpangan antara arah Utara Sejati (True North) dan arah Utara Magnetik (Magnetic North)."
+  },
+  {
+    "id": "CPL-250",
+    "q": "The circumference of the Earth along the Equator is approximately:",
+    "options": [
+      "21,600 NM",
+      "40,075 km",
+      "30,000 NM",
+      "24,000 km"
+    ],
+    "correct": 0,
+    "exp": "Keliling bumi sepanjang garis khatulistiwa adalah 360° × 60 NM = 21,600 Nautical Miles (sekitar 40,075 km)."
+  },
+  {
+    "id": "CPL-251",
+    "q": "When using a VOR for navigation, station passage is indicated:",
+    "options": [
+      "By the first complete reversal of the TO-FROM indicator",
+      "When the OFF flag appears",
+      "When the TO-FROM flag begins to flicker",
+      "When the first full-scale deflection of the CDI"
+    ],
+    "correct": 0,
+    "exp": "Pesawat dinyatakan melintas tepat di atas stasiun VOR (station passage) ketika bendera TO-FROM berbalik arah secara penuh untuk pertama kalinya."
+  },
+  {
+    "id": "CPL-252",
+    "q": "An NDB transmits a signal pattern in the horizontal plane which is:",
+    "options": [
+      "A cardioid balanced at 30 Hz",
+      "A beam rotating at 30 Hz",
+      "Omni-directional",
+      "Bi-lobal circular"
+    ],
+    "correct": 2,
+    "exp": "Non-Directional Beacon (NDB) memancarkan gelombang radio ke segala arah secara merata (omni-directional) pada bidang horizontal."
+  },
+  {
+    "id": "CPL-253",
+    "q": "Quadrantal errors associated with aircraft Automatic Direction Finding (ADF) equipment are caused by:",
+    "options": [
+      "Misalignment of the loop aerial",
+      "Sky wave/ground wave contamination",
+      "Signal bending by the aircraft metallic surfaces",
+      "Signal bending caused by electrical interference from aircraft wiring"
+    ],
+    "correct": 2,
+    "exp": "Quadrantal error pada ADF disebabkan oleh pembiasan gelombang radio oleh struktur logam badan pesawat pada sudut 45°, 135°, 225°, dan 315°."
+  },
+  {
+    "id": "CPL-254",
+    "q": "What is the wavelength of an NDB transmitting on 375 kHz?",
+    "options": [
+      "8000 m",
+      "8 m",
+      "80 m",
+      "800 m"
+    ],
+    "correct": 3,
+    "exp": "Panjang gelombang λ = c / f = 300,000,000 m/s ÷ 375,000 Hz = 800 meter."
+  },
+  {
+    "id": "CPL-255",
+    "q": "An abrupt change from climb to straight and level flight can create the illusion of:",
+    "options": [
+      "Tumbling backwards",
+      "A nose up attitude",
+      "A descent with the wings level",
+      "A nose up with the wing turn left"
+    ],
+    "correct": 2,
+    "exp": "Perubahan mendadak dari tanjakan ke terbang datar menghasilkan gaya G negatif ringan (somatogravic illusion) yang terasa seolah-olah pesawat menukik turun."
+  },
+  {
+    "id": "CPL-256",
+    "q": "Breathing is regulated primarily by:",
+    "options": [
+      "The will of each human being",
+      "The presence of hemoglobin in the blood",
+      "Monitoring changes in the level of Carbon Dioxide in the blood",
+      "The transfer of Oxygen from the blood to the tissues of the body"
+    ],
+    "correct": 2,
+    "exp": "Pusat pernapasan di otak mengatur laju napas terutama berdasarkan kadar karbon dioksida (CO₂) di dalam darah."
+  },
+  {
+    "id": "CPL-257",
+    "q": "A smoker will feel the symptoms of hypoxia (Oxygen starvation) at:",
+    "options": [
+      "A lower altitude than a non-smoker",
+      "A higher altitude than a non-smoker",
+      "The same altitude as a non-smoker",
+      "Smoking makes no difference to a person's susceptibility to hypoxia"
+    ],
+    "correct": 0,
+    "exp": "Asap rokok mengandung karbon monoksida yang mengikat hemoglobin, sehingga perokok mengalami gejala hipoksia pada ketinggian yang lebih rendah."
+  },
+  {
+    "id": "CPL-258",
+    "q": "If a runway slopes downwards, how does this affect the pilot's approach?",
+    "options": [
+      "It is likely to be too high",
+      "It is likely to be too low",
+      "It is likely to be too fast",
+      "It is likely to be too slow"
+    ],
+    "correct": 0,
+    "exp": "Landasan yang menurun (downsloping runway) memberikan ilusi visual seolah pesawat terlalu rendah, sehingga pilot cenderung terbang terlalu tinggi pada pendekatan."
+  },
+  {
+    "id": "CPL-259",
+    "q": "Load factor is the lift generated by the wings of an aircraft at any given time:",
+    "options": [
+      "Multiplied by the basic empty weight of the aircraft",
+      "Multiplied by the total weight of the aircraft",
+      "Divided by the basic empty weight of the aircraft",
+      "Divided by the total weight of the aircraft"
+    ],
+    "correct": 3,
+    "exp": "Load Factor (n) didefinisikan sebagai perbandingan antara total gaya angkat (Lift) dibagi dengan berat total pesawat (Weight)."
+  },
+  {
+    "id": "CPL-260",
+    "q": "Airplane wing loading during a level coordinated turn in smooth air depends upon the:",
+    "options": [
+      "Rate of turn",
+      "Angle of bank",
+      "True airspeed",
+      "Ground speed"
+    ],
+    "correct": 1,
+    "exp": "Pada belokan datar terkoordinasi (level coordinated turn), load factor (n = 1 / cos φ) hanya bergantung pada sudut kemiringan sayap (angle of bank)."
+  },
+  {
+    "id": "CPL-261",
+    "q": "Blade angle of a propeller is defined as the angle between the:",
+    "options": [
+      "angle of attack and chord line",
+      "angle of attack and line of thrust",
+      "chord line and plane of rotation",
+      "thrust line and propeller torque"
+    ],
+    "correct": 2,
+    "exp": "Blade angle (pitch angle) baling-baling adalah sudut antara chord line bilah propeller dan bidang putarannya (plane of rotation)."
+  },
+  {
+    "id": "CPL-262",
+    "q": "A wing which is inclined downwards from root to tip is said to have:",
+    "options": [
+      "wash out",
+      "taper",
+      "sweep",
+      "anhedral"
+    ],
+    "correct": 3,
+    "exp": "Sayap yang miring ke bawah dari pangkal (root) menuju ujung (tip) disebut memiliki sudut Anhedral (untuk mengurangi stabilitas lateral berlebih)."
+  },
+  {
+    "id": "CPL-263",
+    "q": "Lift and drag respectively are normal and parallel to:",
+    "options": [
+      "the chord line",
+      "the longitudinal axis",
+      "the horizon",
+      "the relative airflow"
+    ],
+    "correct": 3,
+    "exp": "Gaya angkat (Lift) selalu tegak lurus terhadap arah aliran udara relatif, sedangkan gaya hambat (Drag) selalu sejajar dengan aliran udara relatif."
+  },
+  {
+    "id": "CPL-264",
+    "q": "Stability about the normal axis is called:",
+    "options": [
+      "directional stability",
+      "lateral stability",
+      "longitudinal stability",
+      "dynamic stability"
+    ],
+    "correct": 0,
+    "exp": "Stabilitas mengelilingi sumbu vertikal (normal axis) disebut Directional Stability (weathercock stability)."
+  },
+  {
+    "id": "CPL-265",
+    "q": "What is the minimum separation time for a light aircraft taking off behind a heavy aircraft from an intermediate point on the same runway?",
+    "options": [
+      "1 minute",
+      "2 minutes",
+      "3 minutes",
+      "4 minutes"
+    ],
+    "correct": 2,
+    "exp": "Jika pesawat ringan/sedang lepas landas dari titik persimpangan (intermediate point) di belakang pesawat Heavy, separasi minimumnya adalah 3 menit."
+  },
+  {
+    "id": "CPL-266",
+    "q": "What does the transponder code 7600 signify?",
+    "options": [
+      "Hijacking / unlawful interference",
+      "Radio communication failure",
+      "General emergency",
+      "Radar calibration test"
+    ],
+    "correct": 1,
+    "exp": "Kode transponder 7600 menandakan kegagalan komunikasi radio (Lost Comms)."
+  },
+  {
+    "id": "CPL-267",
+    "q": "Which weather phenomenon is most hazardous during take-off and landing due to rapid changes in wind speed and direction?",
+    "options": [
+      "Radiation fog",
+      "Low-level windshear",
+      "High-altitude jet stream",
+      "Temperature inversion aloft"
+    ],
+    "correct": 1,
+    "exp": "Low-level windshear (seperti microburst) sangat berbahaya saat lepas landas dan mendarat karena perubahan mendadak airspeed dan laju turun."
+  },
+  {
+    "id": "CPL-268",
+    "q": "In a METAR, what does the code \"CAVOK\" indicate regarding visibility and clouds?",
+    "options": [
+      "Visibility 5 km or more, no clouds below 3,000 ft",
+      "Visibility 10 km or more, no clouds below 5,000 ft or MSA (whichever is greater), and no CB/TCU",
+      "Visibility 8 km or more, scattered clouds at 4,000 ft",
+      "Visibility 10 km or more, clear sky only"
+    ],
+    "correct": 1,
+    "exp": "CAVOK berarti jarak pandang 10 km atau lebih, tidak ada awan di bawah 5,000 ft atau MSA tertinggi, tidak ada CB/TCU, dan tidak ada cuaca signifikan."
+  },
+  {
+    "id": "CPL-269",
+    "q": "What is the purpose of a Standard Instrument Departure (SID)?",
+    "options": [
+      "Transition from en-route phase to the final approach fix",
+      "Provide obstacle clearance and an orderly transition from take-off to the en-route structure",
+      "Establish holding patterns over the destination airport",
+      "Replace ATC clearances in controlled airspace"
+    ],
+    "correct": 1,
+    "exp": "SID memberikan jalur keberangkatan instrumen terstandar yang menjamin bebas rintangan dari landasan menuju rute jelajah (en-route)."
+  },
+  {
+    "id": "CPL-270",
+    "q": "The furthest point along the flight plan route to which an aircraft can fly and return to the departure point or departure alternate within the safe endurance of the aircraft is called:",
+    "options": [
+      "Point of equal time",
+      "Point of safe return",
+      "Dead Reckoning point",
+      "Critical point"
+    ],
+    "correct": 1,
+    "exp": "Point of Safe Return (PSR) atau Point of No Return (PNR) adalah titik terjauh di mana pesawat masih memiliki cukup bahan bakar untuk kembali ke bandara asal dengan aman."
+  },
+  {
+    "id": "CPL-271",
+    "q": "Point prescribed in each instrument approach procedure at which a missed approach procedure shall be executed if the required visual reference does not exist is called:",
+    "options": [
+      "Missed approach point",
+      "Minimum descent altitude",
+      "Decision altitude",
+      "Procedure turn point"
+    ],
+    "correct": 0,
+    "exp": "Missed Approach Point (MAPt) adalah titik yang ditentukan pada prosedur pendekatan instrumen untuk memulai prosedur missed approach jika referensi visual belum terlihat."
+  },
+  {
+    "id": "CPL-272",
+    "q": "The lowest flight level available for use above the transition altitude is called:",
+    "options": [
+      "Transition Altitude",
+      "Transition Height",
+      "Transition Layer",
+      "Transition Level"
+    ],
+    "correct": 3,
+    "exp": "Transition Level adalah Flight Level terendah yang tersedia untuk digunakan di atas Transition Altitude."
+  },
+  {
+    "id": "CPL-273",
+    "q": "What does the symbol \"D\" followed by frequency and VOR identification (e.g., D 115.0 TGK) mean on an Airways chart?",
+    "options": [
+      "VOR has a distance to the airport",
+      "VOR is equipped with DME",
+      "VOR is a danger area",
+      "Does not have any meaning"
+    ],
+    "correct": 1,
+    "exp": "Huruf 'D' di depan frekuensi VOR pada peta navigasi menandakan bahwa fasilitas VOR tersebut dilengkapi dengan DME (VOR/DME)."
+  },
+  {
+    "id": "CPL-274",
+    "q": "Fly a single track from A to B. Distance A-B is 1,400 NM, TAS is 150 kts, wind component A-B is +28 kts. What is the time to CP?",
+    "options": [
+      "197 min",
+      "280 min",
+      "408 min",
+      "569 min"
+    ],
+    "correct": 0,
+    "exp": "GS Out = 150 + 28 = 178 kts, GS Home = 150 - 28 = 122 kts. Jarak ke CP = (1400 × 122) / (178 + 122) = 569.3 NM. Waktu ke CP = 569.3 / 178 = 3.2 jam ≈ 192–197 menit."
+  },
+  {
+    "id": "CPL-275",
+    "q": "An aircraft has a tyre pressure of 100 psi; using VP = 9 x √P, what is its minimum aquaplaning speed?",
+    "options": [
+      "80 knots",
+      "90 knots",
+      "100 knots",
+      "110 knots"
+    ],
+    "correct": 1,
+    "exp": "Kecepatan minimum dynamic aquaplaning Vp = 9 × √100 = 9 × 10 = 90 knots."
+  },
+  {
+    "id": "CPL-276",
+    "q": "What is the effect on take-off distance when operating from an aerodrome at a higher elevation (higher density altitude)?",
+    "options": [
+      "Take-off distance decreases",
+      "Take-off distance increases",
+      "Take-off distance remains unchanged",
+      "V1 speed increases significantly"
+    ],
+    "correct": 1,
+    "exp": "Pada elevasi/density altitude tinggi, udara lebih renggang sehingga tenaga mesin dan efisiensi sayap turun, menyebabkan jarak lepas landas bertambah panjang."
+  },
+  {
+    "id": "CPL-277",
+    "q": "The right to take on passengers, mail, and cargo in a foreign State destined for the home State of the airline is:",
+    "options": [
+      "First freedom",
+      "Second freedom",
+      "Third freedom",
+      "Fourth freedom"
+    ],
+    "correct": 3,
+    "exp": "Fourth Freedom of the Air adalah hak maskapai suatu negara untuk mengangkut penumpang dan kargo dari negara asing kembali ke negara asalnya."
+  },
+  {
+    "id": "CPL-278",
+    "q": "Which Annex to the Chicago Convention deals with Rules of the Air?",
+    "options": [
+      "Annex 1",
+      "Annex 2",
+      "Annex 6",
+      "Annex 11"
+    ],
+    "correct": 1,
+    "exp": "ICAO Annex 2 mengatur Rules of the Air (Peraturan Lalu Lintas Udara)."
+  },
+  {
+    "id": "CPL-279",
+    "q": "Under CASR Part 91, what is the minimum safe altitude over any congested area of a city, town, or settlement?",
+    "options": [
+      "500 ft above the highest obstacle within a horizontal radius of 1,000 ft",
+      "1,000 ft above the highest obstacle within a horizontal radius of 2,000 ft",
+      "1,500 ft above the highest obstacle within a horizontal radius of 2,000 ft",
+      "2,000 ft above the highest obstacle within a horizontal radius of 1,000 ft"
+    ],
+    "correct": 1,
+    "exp": "Di atas area padat penduduk, ketinggian terbang minimum adalah 1,000 ft di atas rintangan tertinggi dalam radius horizontal 2,000 ft."
+  },
+  {
+    "id": "CPL-280",
+    "q": "What is the purpose of the wing main spar?",
+    "options": [
+      "To withstand bending and torsional loads",
+      "To withstand compressive and torsional loads",
+      "To withstand compressive and shear loads",
+      "To withstand bending and shear loads"
+    ],
+    "correct": 3,
+    "exp": "Main spar adalah balok struktural utama sayap yang menahan beban tekuk (bending) dan beban geser (shear)."
+  },
+  {
+    "id": "CPL-281",
+    "q": "A lightening hole in a rib:",
+    "options": [
+      "prevents lightning strikes damaging the fuselage",
+      "provides a means of passing cables and controls through a pressure bulkhead",
+      "collects and disposes of electrical charges",
+      "lightens and stiffens the structure"
+    ],
+    "correct": 3,
+    "exp": "Lightening holes (dengan tepi berflensa) pada rib berfungsi mengurangi berat struktur sekaligus meningkatkan kekakuan (stiffness)."
+  },
+  {
+    "id": "CPL-282",
+    "q": "A damage tolerant structure:",
+    "options": [
+      "has degree of structural strength redundancy spread over a large area",
+      "is light, non load bearing structure, damage to which will not adversely affect the aircraft",
+      "is replaced when it reaches its predicted life",
+      "need not be repaired until the aircraft undergoes deep maintenance"
+    ],
+    "correct": 0,
+    "exp": "Struktur damage-tolerant mendistribusikan beban ke area luas dan memiliki redundansi kekuatan sehingga retakan tidak langsung menyebabkan kegagalan fatal sebelum terdeteksi inspeksi."
+  },
+  {
+    "id": "CPL-283",
+    "q": "The primary purpose of a hydraulic reservoir is:",
+    "options": [
+      "to compensate for leaks, displacement and expansion",
+      "to allow a space into which spare fluid may be stored",
+      "to indicate system contents",
+      "to maintain fluid between a jack and the accumulator"
+    ],
+    "correct": 0,
+    "exp": "Reservoir hidrolik menampung cadangan cairan untuk mengompensasi ekspansi termal, perbedaan volume silinder aktuator, dan kebocoran kecil."
+  },
+  {
+    "id": "CPL-284",
+    "q": "In a Machmeter, what two pressures are compared to determine Mach Number?",
+    "options": [
+      "Dynamic pressure and total pressure",
+      "Pitot pressure and static pressure",
+      "Static pressure and vacuum",
+      "Total temperature and static pressure"
+    ],
+    "correct": 1,
+    "exp": "Machmeter menghitung rasio antara tekanan dinamis (Pitot minus Static) terhadap tekanan statis ambient."
+  },
+  {
+    "id": "CPL-285",
+    "q": "Which instrument utilizes a rate gyroscope to indicate rate of turn?",
+    "options": [
+      "Attitude Indicator",
+      "Heading Indicator (Directional Gyro)",
+      "Turn Coordinator / Turn and Bank Indicator",
+      "Vertical Speed Indicator"
+    ],
+    "correct": 2,
+    "exp": "Turn Coordinator dan Turn & Bank Indicator menggunakan rate gyroscope untuk mengukur laju perubahan arah (rate of turn)."
+  },
+  {
+    "id": "CPL-286",
+    "q": "What is the function of the stator vanes in an axial-flow compressor?",
+    "options": [
+      "Increase air velocity and decrease static pressure",
+      "Convert velocity energy into pressure energy and direct airflow onto the next rotor stage",
+      "Mix fuel with compressed air before ignition",
+      "Cool the turbine blades"
+    ],
+    "correct": 1,
+    "exp": "Stator vanes pada kompresor aksial berfungsi memperlambat udara untuk menaikkan tekanan statis serta meluruskan sudut aliran udara menuju rotor berikutnya."
+  },
+  {
+    "id": "CPL-287",
+    "q": "In a gas turbine engine, what is the primary cause of compressor stall?",
+    "options": [
+      "Excessive airspeed at high altitude",
+      "Excessive angle of attack of the compressor rotor blades",
+      "Low exhaust gas temperature (EGT)",
+      "Excess bleed air extraction at cruise"
+    ],
+    "correct": 1,
+    "exp": "Compressor stall terjadi ketika sudut serang (angle of attack) aliran udara terhadap sudu rotor kompresor menjadi terlalu besar sehingga aliran terpisah."
+  },
+  {
+    "id": "CPL-288",
+    "q": "Great Circle(s) on the Earth's surface is(are):",
+    "options": [
+      "The equator only",
+      "The equator and meridians",
+      "The equator, meridians and orthodroms",
+      "The equator, meridians and parallels of latitude"
+    ],
+    "correct": 2,
+    "exp": "Garis khatulistiwa, semua garis meridian (dan antimeridiannya), serta setiap lintasan orthodrome merupakan Great Circle."
+  },
+  {
+    "id": "CPL-289",
+    "q": "Longitude change between point A (04° 14' 28\" E) and B (02° 30' 30\" E) on the Earth's globe is:",
+    "options": [
+      "06° 44' 58\"",
+      "02° 44' 58\"",
+      "02° 16' 02\"",
+      "01° 43' 58\""
+    ],
+    "correct": 3,
+    "exp": "Karena keduanya berada di belahan Timur (E), selisih bujur = 04° 14' 28\" - 02° 30' 30\" = 01° 43' 58\"."
+  },
+  {
+    "id": "CPL-290",
+    "q": "The true heading for a flight between two points of a route is 270° and the wind correction angle is -10°. What will be the true heading for a return flight between the same points?",
+    "options": [
+      "090°",
+      "180°",
+      "100°",
+      "110°"
+    ],
+    "correct": 2,
+    "exp": "TH 270° dengan WCA -10° berarti True Track pergi adalah 280° (angin dari kiri/selatan). Track pulang adalah 100°; dengan angin yang sama dari kanan, WCA +10° memberikan TH pulang sekitar 100°–110° (Kunci DKPPU: 100°)."
+  },
+  {
+    "id": "CPL-291",
+    "q": "An aircraft is required to approach a VOR station via the 264° radial. In order to obtain correct sense indications the deviation indicator should be set to:",
+    "options": [
+      "284° with the FROM flag showing",
+      "084° with the TO flag showing",
+      "064° with the TO flag showing",
+      "064° with the FROM flag showing"
+    ],
+    "correct": 1,
+    "exp": "Mendekati stasiun (inbound) melalui Radial 264° berarti terbang pada haluan/course kebalikannya yaitu 264° - 180° = 084° dengan indikasi TO."
+  },
+  {
+    "id": "CPL-292",
+    "q": "An aircraft is \"homing\" to a radio beacon whilst maintaining a relative bearing of zero. If the magnetic heading decreases, the aircraft is experiencing:",
+    "options": [
+      "Left drift",
+      "Zero drift",
+      "A wind from the west",
+      "Right drift"
+    ],
+    "correct": 3,
+    "exp": "Jika pesawat terus mengarahkan hidung ke stasiun (RB = 000°) dan magnetic heading terus mengecil (berbelok ke kiri), berarti angin bertiup dari kiri dan mendorong pesawat hanyut ke kanan (Right drift)."
+  },
+  {
+    "id": "CPL-293",
+    "q": "For a conventional DME facility \"Beacon Saturation\" will occur whenever the number of simultaneous interrogations exceeds:",
+    "options": [
+      "60",
+      "80",
+      "100",
+      "200"
+    ],
+    "correct": 2,
+    "exp": "Stasiun DME konvensional umumnya dapat melayani sekitar 100 pesawat yang melakukan interogasi secara bersamaan sebelum terjadi beacon saturation."
+  },
+  {
+    "id": "CPL-294",
+    "q": "The composition of the atmosphere from sea level to about 70,000 ft retains proportions of:",
+    "options": [
+      "50% Nitrogen, 40% Oxygen, 10% other gases",
+      "21% Nitrogen, 78% Oxygen, 1% other gases",
+      "78% Nitrogen, 21% Oxygen, 1% other gases",
+      "76% Nitrogen, 14% Oxygen, 10% other gases"
+    ],
+    "correct": 2,
+    "exp": "Komposisi gas atmosfer di bawah 70,000 ft tetap konstan: sekitar 78% Nitrogen, 21% Oksigen, dan 1% gas lainnya."
+  },
+  {
+    "id": "CPL-295",
+    "q": "Decision making in emergency situations requires primarily:",
+    "options": [
+      "speed of reaction",
+      "the distribution of tasks and crew coordination",
+      "strong situational awareness",
+      "the whole crew to focus on the immediate problem"
+    ],
+    "correct": 2,
+    "exp": "Kesadaran situasional (Situational Awareness) yang kuat adalah fondasi utama pengambilan keputusan yang tepat dalam keadaan darurat."
+  },
+  {
+    "id": "CPL-296",
+    "q": "Permanent hearing loss may result from continuous exposure to:",
+    "options": [
+      "Noise in excess of 120 decibels",
+      "Dusty conditions, allowing a build-up in ear wax",
+      "Noise in excess of 90 decibels",
+      "Excessive heat which boils the fluid in the semi-circular canals"
+    ],
+    "correct": 2,
+    "exp": "Paparan kebisingan terus-menerus di atas 85–90 desibel (dB) dapat merusak sel rambut koklea dan menyebabkan tuli permanen."
+  },
+  {
+    "id": "CPL-297",
+    "q": "If a runway slopes upwards, how does this affect the pilot's approach?",
+    "options": [
+      "It is likely to be too high",
+      "It is likely to be too fast",
+      "It is likely to be too slow",
+      "It is likely to be too low"
+    ],
+    "correct": 3,
+    "exp": "Landasan menanjak (upsloping runway) menimbulkan ilusi visual seolah pesawat terlalu tinggi, sehingga pilot cenderung terbang terlalu rendah pada pendekatan."
+  },
+  {
+    "id": "CPL-298",
+    "q": "On initiating recovery from a spin, the pilot may have a strong sensation of turning:",
+    "options": [
+      "in a direction opposite to that of the spin",
+      "in a direction the same as the spin",
+      "slowly upwards",
+      "quickly upwards"
+    ],
+    "correct": 0,
+    "exp": "Saat putaran spin dihentikan, cairan di saluran setengah lingkaran telinga dalam masih terus bergerak sehingga menimbulkan ilusi somatogyral berputar ke arah sebaliknya."
+  },
+  {
+    "id": "CPL-299",
+    "q": "In a rapid recovery from a dive, the effects of load factor would cause the stall speed to:",
+    "options": [
+      "Increase",
+      "Decrease",
+      "Not vary",
+      "Inconstant"
+    ],
+    "correct": 0,
+    "exp": "Menarik kendali dengan cepat saat keluar dari tukikan meningkatkan load factor (G-load), yang secara langsung menaikkan kecepatan stall pesawat."
+  },
+  {
+    "id": "CPL-300",
+    "q": "A propeller rotating clockwise as seen from the rear, creates a spiraling slipstream that tends to rotate the aeroplane to the:",
+    "options": [
+      "right around the normal axis, and to the left around the longitudinal axis",
+      "right around the normal axis, and to the right around the longitudinal axis",
+      "left around the normal axis, and to the left around the longitudinal axis",
+      "left around the normal axis, and to the right around the longitudinal axis"
+    ],
+    "correct": 3,
+    "exp": "Aliran udara berputar searah jarum jam memukul sisi kiri vertical stabilizer sehingga mendorong hidung yaw ke kiri (sumbu normal) dan roll ke kanan (sumbu longitudinal)."
+  },
+  {
+    "id": "CPL-301",
+    "q": "The purpose of aerodynamic balance on a flying control is:",
+    "options": [
+      "to get the aircraft into balance",
+      "to prevent flutter of the flying control",
+      "to reduce the control load to zero",
+      "to make the control easier to move"
+    ],
+    "correct": 3,
+    "exp": "Aerodynamic balance (seperti horn balance atau inset hinge) memanfaatkan gaya aerodinamis untuk meringankan beban kemudi pilot."
+  },
+  {
+    "id": "CPL-302",
+    "q": "To correct Dutch roll on an aircraft with no automatic protection system:",
+    "options": [
+      "use roll inputs",
+      "use yaw inputs",
+      "move the CG",
+      "reduce speed below MMO"
+    ],
+    "correct": 0,
+    "exp": "Jika pesawat tanpa yaw damper mengalami Dutch roll, koreksi manual dilakukan menggunakan input roll (aileron) secara tepat waktu."
+  },
+  {
+    "id": "CPL-303",
+    "q": "Static pressure acts:",
+    "options": [
+      "parallel to airflow",
+      "parallel to dynamic pressure",
+      "in all directions",
+      "downwards"
+    ],
+    "correct": 2,
+    "exp": "Tekanan statis dalam fluida bekerja sama besar ke segala arah (in all directions)."
+  },
+  {
+    "id": "CPL-304",
+    "q": "The regime of flight Mach Number 0.75 – 1.20 is called:",
+    "options": [
+      "Hypersonic",
+      "Transonic",
+      "Supersonic",
+      "Subsonic"
+    ],
+    "correct": 1,
+    "exp": "Rentang bilangan Mach sekitar 0.75 hingga 1.20—di mana aliran udara di sekitar pesawat sebagian subsonik dan sebagian supersonik—disebut rezim Transonic."
+  },
+  {
+    "id": "CPL-305",
+    "q": "What does a flashing green light signal from an aerodrome control tower mean to an aircraft on the ground?",
+    "options": [
+      "Cleared for take-off",
+      "Cleared to taxi",
+      "Return to starting point on the aerodrome",
+      "Exercise extreme caution"
+    ],
+    "correct": 1,
+    "exp": "Lampu hijau berkedip (flashing green) dari menara kontrol ke pesawat di darat berarti Cleared to taxi."
+  },
+  {
+    "id": "CPL-306",
+    "q": "What type of fog forms when warm, moist air moves over a colder land or sea surface?",
+    "options": [
+      "Radiation fog",
+      "Advection fog",
+      "Upslope fog",
+      "Steam fog"
+    ],
+    "correct": 1,
+    "exp": "Advection fog terbentuk ketika massa udara hangat dan lembap bergerak mendatar melewati permukaan daratan atau laut yang lebih dingin."
+  },
+  {
+    "id": "CPL-307",
+    "q": "In the Southern Hemisphere, wind around a low-pressure system circulates:",
+    "options": [
+      "Counter-clockwise and outward",
+      "Clockwise and inward",
+      "Counter-clockwise and inward",
+      "Clockwise and outward"
+    ],
+    "correct": 1,
+    "exp": "Di Belahan Bumi Selatan (Southern Hemisphere), gaya Coriolis membelokkan angin ke kiri sehingga sirkulasi sekitar tekanan rendah berputar searah jarum jam (clockwise) dan masuk ke pusat."
+  },
+  {
+    "id": "CPL-308",
+    "q": "What is the definition of Decision Height (DH) in a precision approach?",
+    "options": [
+      "A specified altitude referenced to mean sea level (MSL)",
+      "A specified height referenced to the threshold elevation at which a missed approach must be initiated if visual reference is not established",
+      "The lowest altitude to which an aircraft may descend during a circling approach",
+      "The minimum altitude within 25 NM of the VOR facility"
+    ],
+    "correct": 1,
+    "exp": "Decision Height (DH) diukur dari elevasi ambang landasan (threshold elevation) sebagai batas ketinggian keputusan pada precision approach."
+  },
+  {
+    "id": "CPL-309",
+    "q": "Standard instrument approach procedure in which no electronic glide-slope is provided, e.g. VOR, TACAN, NDB, LOC, ASR, LDA, or SDF approaches is called:",
+    "options": [
+      "Precision approach procedure",
+      "Non-precision approach procedure",
+      "Standard instrument arrival procedure",
+      "Standard instrument departure procedure"
+    ],
+    "correct": 1,
+    "exp": "Prosedur pendekatan instrumen yang hanya memiliki panduan arah lateral tanpa panduan glide-slope elektronik disebut Non-Precision Approach."
+  },
+  {
+    "id": "CPL-310",
+    "q": "Altitude depicted on an instrument approach chart and identified as the minimum safe altitude which provides 1,000-ft obstacle clearance within a 25-NM radius from the navigational facility is called:",
+    "options": [
+      "MEA",
+      "MOCA",
+      "MSA",
+      "MORA"
+    ],
+    "correct": 2,
+    "exp": "Minimum Sector Altitude (MSA) menjamin jarak bebas rintangan minimal 1,000 ft dalam radius 25 NM dari fasilitas navigasi."
+  },
+  {
+    "id": "CPL-311",
+    "q": "An aircraft which has approach speed 90 Kts or less is describing an aircraft approach category:",
+    "options": [
+      "Cat. A",
+      "Cat. B",
+      "Cat. C",
+      "Cat. D"
+    ],
+    "correct": 0,
+    "exp": "Pesawat dengan kecepatan pendekatan (Vat) kurang dari 91 knots masuk dalam Aircraft Approach Category A."
+  },
+  {
+    "id": "CPL-312",
+    "q": "If the distance from A to B is 300 NM, what is the distance to critical point (CP) given TAS 165 kts, Track 150°(T), W/V 215°/20 kts?",
+    "options": [
+      "140 NM",
+      "158 NM",
+      "164 NM",
+      "172 NM"
+    ],
+    "correct": 1,
+    "exp": "Sudut angin 65° memberi headwind ~8.5 kts. GS Out ≈ 156.5 kts, GS Home ≈ 173.5 kts. Jarak CP = (300 × 173.5) / (156.5 + 173.5) ≈ 158 NM."
+  },
+  {
+    "id": "CPL-313",
+    "q": "How far will an aircraft travel with 32 gal of usable fuel with fuel consumption 7.1 gal/h at the groundspeed 108 kts? (Allow 1-hour final reserve fuel)",
+    "options": [
+      "379 NM",
+      "384 NM",
+      "420 NM",
+      "487 NM"
+    ],
+    "correct": 0,
+    "exp": "Bahan bakar tersedia untuk perjalanan = 32 - 7.1 (cadangan 1 jam) = 24.9 gal. Waktu terbang = 24.9 / 7.1 = 3.507 jam. Jarak = 3.507 × 108 = 378.8 ≈ 379 NM."
+  },
+  {
+    "id": "CPL-314",
+    "q": "What is the effect of a forward Center of Gravity (CG) on aircraft performance?",
+    "options": [
+      "Higher stall speed, lower cruise speed, and higher longitudinal stability",
+      "Lower stall speed, higher cruise speed, and lower longitudinal stability",
+      "Higher stall speed, higher cruise speed, and lower longitudinal stability",
+      "Lower stall speed, lower cruise speed, and higher longitudinal stability"
+    ],
+    "correct": 0,
+    "exp": "CG yang berada di depan (forward CG) meningkatkan stabilitas longitudinal, namun memerlukan gaya tekan ekor lebih besar sehingga menambah induced drag (cruise speed turun) dan menaikkan stall speed."
+  },
+  {
+    "id": "CPL-315",
+    "q": "Which V-speed represents the maximum speed with landing gear extended?",
+    "options": [
+      "VLO",
+      "VLE",
+      "VFE",
+      "VNO"
+    ],
+    "correct": 1,
+    "exp": "VLE adalah Maximum Landing Gear Extended Speed, yaitu kecepatan maksimum aman saat roda pendaratan sudah terkunci penuh di bawah."
+  },
+  {
+    "id": "CPL-316",
+    "q": "The right of an airline from State A to pick up passengers/cargo in State B and carry them to State C (beyond home State A) is:",
+    "options": [
+      "Third freedom",
+      "Fourth freedom",
+      "Fifth freedom",
+      "First freedom"
+    ],
+    "correct": 2,
+    "exp": "Fifth Freedom of the Air adalah hak maskapai negara A mengangkut penumpang/kargo antara negara B dan negara C sebagai kelanjutan penerbangan dari/ke negara asalnya."
+  },
+  {
+    "id": "CPL-317",
+    "q": "What is the minimum flight visibility for VFR flight at or above 10,000 ft AMSL?",
+    "options": [
+      "5 km",
+      "8 km",
+      "3 km",
+      "1.5 km"
+    ],
+    "correct": 1,
+    "exp": "Pada atau di atas ketinggian 10,000 ft AMSL, jarak pandang terbang minimum untuk VFR adalah 8 km."
+  },
+  {
+    "id": "CPL-318",
+    "q": "In the construction of airframes, the primary purpose of frames or formers is to:",
+    "options": [
+      "provide a means of attaching the stringers and skin panels",
+      "oppose hoop stresses and provide shape and form to the fuselage",
+      "form the entrance door posts",
+      "support the wings"
+    ],
+    "correct": 1,
+    "exp": "Frames/formers mempertahankan bentuk penampang melintang badan pesawat (fuselage) serta menahan tegangan melingkar (hoop stresses) akibat tekanan kabin."
+  },
+  {
+    "id": "CPL-319",
+    "q": "How can wing bending moments be reduced in flight?",
+    "options": [
+      "By using aileron 'up-float' and keeping the centre section fuel tanks full for as long as possible",
+      "By using aileron 'up-float' and using the fuel in the wings last",
+      "By having tail-mounted engines and using aileron 'down-float'",
+      "By having wing-mounted engines and using the wing fuel first"
+    ],
+    "correct": 0,
+    "exp": "Menjaga bahan bakar di tangki sayap lebih lama (menggunakan tangki tengah terlebih dahulu) dan aileron up-float mengurangi momen tekuk ke atas pada pangkal sayap."
+  },
+  {
+    "id": "CPL-320",
+    "q": "The purpose of the primary stops in a control system is:",
+    "options": [
+      "to set the range of movement of the control surface",
+      "to enable the secondary stops to be correctly spaced",
+      "to limit control movement to one direction only",
+      "to set the control surface neutral position"
+    ],
+    "correct": 0,
+    "exp": "Primary stops membatasi sudut defleksi maksimum bidang kendali penerbangan sesuai batasan desain aerodinamis."
+  },
+  {
+    "id": "CPL-321",
+    "q": "In level pressurized flight, what does the outflow valve do?",
+    "options": [
+      "Close",
+      "Adjust to provide constant flow, and is normally partially open",
+      "Open to increase air conditioning",
+      "Adjust to provide maximum flow, and is normally almost closed"
+    ],
+    "correct": 1,
+    "exp": "Selama penerbangan datar bertekanan, outflow valve mengatur bukaan secara modulasi (sebagian terbuka) untuk mempertahankan tekanan kabin yang konstan."
+  },
+  {
+    "id": "CPL-322",
+    "q": "Which error occurs in a magnetic compass when turning from a North heading in the Northern Hemisphere?",
+    "options": [
+      "The compass lags behind the turn",
+      "The compass leads the turn",
+      "There is no turning error on a North heading",
+      "The compass remains stationary until wings are level"
+    ],
+    "correct": 0,
+    "exp": "Ingat UNOS (Undershoot North, Overshoot South): saat berbelok dari haluan Utara di belahan bumi utara, penunjukan kompas tertinggal (lags) di belakang belokan."
+  },
+  {
+    "id": "CPL-323",
+    "q": "What happens to indicated airspeed (IAS) if an aircraft climbs at a constant true airspeed (TAS)?",
+    "options": [
+      "IAS increases",
+      "IAS decreases",
+      "IAS remains constant",
+      "IAS fluctuates randomly"
+    ],
+    "correct": 1,
+    "exp": "Saat menanjak dengan TAS konstan, kerapatan udara (ρ) menurun sehingga tekanan dinamis berkurang dan pembacaan IAS menurun."
+  },
+  {
+    "id": "CPL-324",
+    "q": "What is the purpose of turbine nozzle guide vanes (NGVs) in a gas turbine engine?",
+    "options": [
+      "Compress air before entering the combustion chamber",
+      "Direct high-velocity hot gases at the correct angle onto the turbine blades",
+      "Increase fuel atomization",
+      "Reduce exhaust gas temperature before the tailpipe"
+    ],
+    "correct": 1,
+    "exp": "Nozzle Guide Vanes (NGV) mempercepat dan mengarahkan gas panas bertekanan tinggi pada sudut serang optimal menuju sudu rotor turbin."
+  },
+  {
+    "id": "CPL-325",
+    "q": "In a gas turbine engine, what is a \"hot start\"?",
+    "options": [
+      "Starting the engine at high ambient temperature",
+      "Exhaust Gas Temperature (EGT) exceeding limits during start due to excess fuel or insufficient airflow",
+      "Starting the engine after a short turnaround",
+      "Normal engine start in tropical conditions"
+    ],
+    "correct": 1,
+    "exp": "Hot start terjadi ketika suhu EGT/ITT melonjak melampaui batas aman saat penyalaan mesin akibat bahan bakar berlebih atau putaran kompresor terlalu rendah."
+  },
+  {
+    "id": "CPL-326",
+    "q": "What is the meaning of the term \"drift angle\" in navigation?",
+    "options": [
+      "The angle between an aircraft's longitudinal axis and an actual path",
+      "The difference between a magnetic course and a wind direction",
+      "The difference between an angle under wind blows to the vector of an actual true air speed and a direction of an aircraft's longitudinal axis",
+      "The difference between a direction of the true air speed of an aircraft and a desired track"
+    ],
+    "correct": 3,
+    "exp": "Drift angle adalah sudut penyimpangan antara arah hadap pesawat (Heading / arah TAS) dan lintasan sebenarnya di atas permukaan bumi (Track)."
+  },
+  {
+    "id": "CPL-327",
+    "q": "As shown by ADF E (pointer indicating 315° / 45° to the left of aircraft nose), the relative bearing TO the station is:",
+    "options": [
+      "045°",
+      "180°",
+      "315°",
+      "225°"
+    ],
+    "correct": 2,
+    "exp": "Relative Bearing diukur searah jarum jam dari hidung pesawat (000°) menuju stasiun; jarum 45° di kiri hidung sama dengan 360° - 45° = 315°."
+  },
+  {
+    "id": "CPL-328",
+    "q": "An aircraft DME receiver does not lock on to its own transmissions reflected from the ground because:",
+    "options": [
+      "DME uses the UHF band",
+      "They are not on the receiver frequency",
+      "DME transmits twin pulses",
+      "The pulse recurrence rates are varied"
+    ],
+    "correct": 1,
+    "exp": "Pemancar pesawat (interrogator) dan pemancar darat (transponder) bekerja pada frekuensi berbeda dengan selisih tetap 63 MHz, sehingga penerima pesawat tidak menangkap pantulan sinyalnya sendiri."
+  },
+  {
+    "id": "CPL-329",
+    "q": "An aircraft is flying on a heading of 270°(M). The VOR OBS is also set to 270° with full left deflection and FROM flag displayed. In which sector is the aircraft from the VOR ground station?",
+    "options": [
+      "SE",
+      "NE",
+      "NW",
+      "SW"
+    ],
+    "correct": 2,
+    "exp": "OBS 270° dengan bendera FROM menempatkan jalur referensi pada Radial 270° (Barat). Jarum CDI mentok ke kiri berarti radial 270° ada di sebelah kiri pesawat, sehingga posisi pesawat berada di sebelah Utara dari radial 270°, yaitu sektor Barat Laut (NW)."
+  },
+  {
+    "id": "CPL-330",
+    "q": "The frequency range of a VOR receiver is:",
+    "options": [
+      "118 to 135.95 MHz",
+      "108 to 135.95 MHz",
+      "108 to 117.95 MHz",
+      "108 to 111.95 MHz"
+    ],
+    "correct": 2,
+    "exp": "Penerima VOR beroperasi pada rentang frekuensi VHF 108.00 MHz hingga 117.95 MHz."
+  },
+  {
+    "id": "CPL-331",
+    "q": "Oxygen is required by the human body to:",
+    "options": [
+      "Clear the blood of impurities produced in the body",
+      "Drive energy from food by oxidation",
+      "Produce carbon dioxide to maintain the correct acidity of the blood",
+      "Ensure the conversion of fats and proteins to carbohydrates required for tissue regeneration"
+    ],
+    "correct": 1,
+    "exp": "Oksigen dibutuhkan sel tubuh untuk proses oksidasi nutrisi makanan guna menghasilkan energi metabolisme."
+  },
+  {
+    "id": "CPL-332",
+    "q": "The three parts of the ear are the:",
+    "options": [
+      "Incus, malleus and stapes",
+      "Outer, middle and inner",
+      "Cochlea, otoliths and tympanum",
+      "Ear lobe, ear canal and ear drum"
+    ],
+    "correct": 1,
+    "exp": "Struktur telinga manusia dibagi menjadi tiga bagian utama: telinga luar (outer), telinga tengah (middle), dan telinga dalam (inner)."
+  },
+  {
+    "id": "CPL-333",
+    "q": "Angina is caused by:",
+    "options": [
+      "Death of part of the heart muscle",
+      "A blockage of pulmonary blood vessels",
+      "Insufficient blood reaching the heart muscle",
+      "A blocked blood vessel in the brain"
+    ],
+    "correct": 2,
+    "exp": "Angina pectoris adalah nyeri dada yang disebabkan oleh berkurangnya aliran darah kaya oksigen menuju otot jantung."
+  },
+  {
+    "id": "CPL-334",
+    "q": "Vertigo causes the illusion when flying of:",
+    "options": [
+      "flying straight while in a spin",
+      "climbing while turning",
+      "a tumbling or turning sensation associated sometimes with dizziness",
+      "descending with a decrease of speed"
+    ],
+    "correct": 2,
+    "exp": "Vertigo menimbulkan sensasi pusing berputar atau terjungkir (tumbling) akibat gangguan pada sistem vestibular telinga dalam."
+  },
+  {
+    "id": "CPL-335",
+    "q": "Both lift and drag would be increased when which of these devices are extended?",
+    "options": [
+      "Flaps",
+      "Spoilers",
+      "Slats",
+      "Trim"
+    ],
+    "correct": 0,
+    "exp": "Menurunkan flaps meningkatkan kelengkungan sayap sehingga menambah gaya angkat (lift) sekaligus gaya hambat (drag)."
+  },
+  {
+    "id": "CPL-336",
+    "q": "To hold an airplane in level flight at airspeeds from very slow to very fast, a pilot must coordinate thrust and:",
+    "options": [
+      "Angle of incidence",
+      "Gross weight",
+      "Pitch",
+      "Angle of attack"
+    ],
+    "correct": 3,
+    "exp": "Untuk mempertahankan terbang datar (Lift = Weight) di berbagai kecepatan, pilot harus menyesuaikan tenaga dorong (thrust) dan sudut serang (angle of attack)."
+  },
+  {
+    "id": "CPL-337",
+    "q": "When does asymmetric blade effect cause the aeroplane to yaw to the left?",
+    "options": [
+      "When at high angles of attack",
+      "When at high airspeeds",
+      "When at low angles of attack",
+      "In the cruise at low altitude"
+    ],
+    "correct": 0,
+    "exp": "Asymmetric blade effect (P-factor) paling kuat terjadi pada Angle of Attack tinggi dan tenaga mesin besar (seperti saat climb), menarik hidung pesawat ke kiri."
+  },
+  {
+    "id": "CPL-338",
+    "q": "A yaw damper:",
+    "options": [
+      "increases rudder effectiveness",
+      "must be disengaged before making a turn",
+      "augments stability",
+      "increases the rate of yaw"
+    ],
+    "correct": 2,
+    "exp": "Yaw damper meningkatkan stabilitas arah dinamis (stability augmentation) dan meredam osilasi Dutch roll secara otomatis."
+  },
+  {
+    "id": "CPL-339",
+    "q": "At a constant CAS when flying below sea level an aircraft will have:",
+    "options": [
+      "a higher TAS than at sea level",
+      "a lower TAS than at sea level at ISA conditions",
+      "the same TAS as at sea level",
+      "the same TAS, but an increased IAS"
+    ],
+    "correct": 1,
+    "exp": "Di bawah permukaan laut (elevation negatif), kerapatan udara lebih besar dari standar permukaan laut sehingga pada CAS yang sama, TAS menjadi lebih rendah."
+  },
+  {
+    "id": "CPL-340",
+    "q": "The angle between the aeroplane longitudinal axis and the chord line is:",
+    "options": [
+      "angle of incidence",
+      "glide path angle",
+      "angle of attack",
+      "climb path angle"
+    ],
+    "correct": 0,
+    "exp": "Angle of incidence adalah sudut pemasangan tetap antara chord line sayap dan sumbu memanjang (longitudinal axis) badan pesawat."
+  },
+  {
+    "id": "CPL-341",
+    "q": "Which transponder code indicates an emergency situation?",
+    "options": [
+      "7500",
+      "7600",
+      "7700",
+      "2000"
+    ],
+    "correct": 2,
+    "exp": "Kode transponder 7700 digunakan untuk keadaan darurat umum (General Emergency)."
+  },
+  {
+    "id": "CPL-342",
+    "q": "In a METAR, what does \"SCT020\" indicate?",
+    "options": [
+      "Scattered clouds with base at 2,000 ft AGL",
+      "Scattered clouds with base at 200 ft AGL",
+      "Broken clouds with base at 2,000 ft AGL",
+      "Sky clear up to 20,000 ft"
+    ],
+    "correct": 0,
+    "exp": "SCT020 berarti awan tersebar (Scattered, 3–4 okta) dengan ketinggian dasar awan pada 2,000 ft AGL."
+  },
+  {
+    "id": "CPL-343",
+    "q": "What is the primary purpose of an ATIS (Automatic Terminal Information Service) broadcast?",
+    "options": [
+      "Issue takeoff and landing clearances",
+      "Provide routine, up-to-date weather and operational information for arriving and departing aircraft",
+      "Assign en-route flight levels",
+      "Provide radar vectoring for separation"
+    ],
+    "correct": 1,
+    "exp": "ATIS menyiarkan informasi cuaca rutin dan kondisi operasional bandara secara berkelanjutan guna mengurangi beban frekuensi komunikasi ATC."
+  },
+  {
+    "id": "CPL-344",
+    "q": "Under ICAO flight plan rules, what is the standard time margin after which a flight plan is considered expired unless extended or activated?",
+    "options": [
+      "30 minutes",
+      "45 minutes",
+      "60 minutes",
+      "15 minutes"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan ketentuan ICAO, rencana penerbangan (flight plan) yang belum diaktifkan akan kedaluwarsa setelah 60 menit (1 jam) melewati EOBT (untuk penerbangan non-controlled)."
+  },
+  {
+    "id": "CPL-345",
+    "q": "What is the purpose of a Standard Terminal Arrival Route (STAR)?",
+    "options": [
+      "Guide aircraft from take-off to the cruising altitude",
+      "Provide a designated IFR arrival transition from the en-route phase to an approach fix or runway",
+      "Establish holding patterns over an alternate aerodrome",
+      "Define VFR corridor boundaries"
+    ],
+    "correct": 1,
+    "exp": "STAR menyediakan rute transisi kedatangan IFR yang teratur dari struktur jalur jelajah (en-route) menuju Initial Approach Fix (IAF)."
+  },
+  {
+    "id": "CPL-346",
+    "q": "Standard instrument approach procedure in which an electronic glide-slope/glide-path is provided, e.g. PAR, is called:",
+    "options": [
+      "Precision approach procedure",
+      "Non-precision approach procedure",
+      "Standard instrument arrival procedure",
+      "Standard instrument departure procedure"
+    ],
+    "correct": 0,
+    "exp": "Prosedur pendekatan instrumen yang menyediakan panduan lateral sekaligus panduan vertikal elektronik (seperti ILS, MLS, GLS, PAR) disebut Precision Approach."
+  },
+  {
+    "id": "CPL-347",
+    "q": "What is the frequency of ILS RWY 10 at Juanda Airport Surabaya (WARR/SUB)?",
+    "options": [
+      "110.10 MHz",
+      "113.40 MHz",
+      "128.20 MHz",
+      "119.10 MHz"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan AIP Indonesia untuk Bandara Internasional Juanda Surabaya (WARR), frekuensi ILS Runway 10 (ISBY) adalah 110.10 MHz."
+  },
+  {
+    "id": "CPL-348",
+    "q": "Without added oxygen, the time of useful consciousness at 30,000 ft is approximately:",
+    "options": [
+      "twenty seconds",
+      "eighty seconds",
+      "one to two minutes",
+      "six minutes"
+    ],
+    "correct": 2,
+    "exp": "Pada ketinggian 30,000 ft tanpa oksigen tambahan, Time of Useful Consciousness (TUC) berkisar antara 1 hingga 2 menit."
+  },
+  {
+    "id": "CPL-349",
+    "q": "Without added oxygen, the time of useful consciousness at 40,000 ft is approximately:",
+    "options": [
+      "twenty seconds",
+      "three minutes",
+      "eighty seconds",
+      "six minutes"
+    ],
+    "correct": 0,
+    "exp": "Pada ketinggian 40,000 ft tanpa oksigen tambahan, Time of Useful Consciousness (TUC) sangat singkat, yakni sekitar 15 hingga 20 detik."
+  },
+  {
+    "id": "CPL-350",
+    "q": "The right of an airline from home State A to carry traffic between two foreign States (B and C) on a service starting or ending in home State A is:",
+    "options": [
+      "Fourth freedom",
+      "Fifth freedom",
+      "Sixth freedom",
+      "Seventh freedom"
+    ],
+    "correct": 1,
+    "exp": "Fifth Freedom of the Air memberikan hak kepada maskapai negara A mengangkut penumpang/kargo antara dua negara asing (B dan C) pada rute yang berawal atau berakhir di negara asal A."
+  },
+  {
+    "id": "CPL-351",
+    "q": "Which Annex to the Chicago Convention covers Air Traffic Services (ATS)?",
+    "options": [
+      "Annex 2",
+      "Annex 10",
+      "Annex 11",
+      "Annex 14"
+    ],
+    "correct": 2,
+    "exp": "ICAO Annex 11 mengatur Air Traffic Services (ATC, Flight Information Service, dan Alerting Service)."
+  },
+  {
+    "id": "CPL-352",
+    "q": "Under CASR Part 61, what is the minimum total flight time required for the issue of a Commercial Pilot License (CPL) — Aeroplane (without credit from an approved course)?",
+    "options": [
+      "100 hours",
+      "150 hours",
+      "200 hours",
+      "250 hours"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan CASR Part 61, total jam terbang minimum untuk penerbitan CPL Aeroplane jalur non-approved course adalah 200 jam (150 jam jika melalui approved training course)."
+  },
+  {
+    "id": "CPL-353",
+    "q": "The Maximum Zero Fuel Mass (MZFM) of an aircraft is:",
+    "options": [
+      "the maximum permissible take-off mass of the aircraft",
+      "the maximum permissible mass of an aircraft with no usable fuel",
+      "the maximum permissible mass of an aircraft with zero payload",
+      "the maximum permissible landing mass"
+    ],
+    "correct": 1,
+    "exp": "MZFM adalah berat maksimum yang diizinkan pada pesawat sebelum diisi bahan bakar yang dapat digunakan (usable fuel)."
+  },
+  {
+    "id": "CPL-354",
+    "q": "With a hydraulic lock there is:",
+    "options": [
+      "flow, but no jack movement",
+      "no flow but jack continues to move under gravitational effects",
+      "no flow, jack is stationary",
+      "constant flow"
+    ],
+    "correct": 2,
+    "exp": "Hydraulic lock terjadi ketika cairan hidrolik terperangkap di kedua sisi piston aktuator tanpa aliran masuk/keluar sehingga aktuator terkunci diam pada posisinya."
+  },
+  {
+    "id": "CPL-355",
+    "q": "The purpose of the secondary stops in a control system is:",
+    "options": [
+      "to reduce the control loads on the primary stops",
+      "to limit control surface range in the event of primary stop failure",
+      "to limit the secondary control system from excessive movement",
+      "to remove the excess backlash in the controls"
+    ],
+    "correct": 1,
+    "exp": "Secondary stops berfungsi sebagai pengaman cadangan untuk membatasi pergerakan bidang kendali apabila primary stops mengalami kegagalan."
+  },
+  {
+    "id": "CPL-356",
+    "q": "Without added oxygen, the maximum altitude at which flying efficiency is not seriously impaired is:",
+    "options": [
+      "10,000 ft",
+      "17,500 ft",
+      "25,000 ft",
+      "30,000 ft"
+    ],
+    "correct": 0,
+    "exp": "Hingga ketinggian 10,000 ft MSL, tekanan parsial oksigen umumnya masih memadai untuk mempertahankan efisiensi kinerja pilot tanpa oksigen tambahan."
+  },
+  {
+    "id": "CPL-357",
+    "q": "What causes \"magnetic dip\" in a magnetic compass?",
+    "options": [
+      "Deviation from aircraft electrical wiring",
+      "Vertical component of the Earth's magnetic flux lines",
+      "Acceleration forces during level flight",
+      "Variation between true and magnetic north"
+    ],
+    "correct": 1,
+    "exp": "Magnetic dip disebabkan oleh komponen vertikal garis gaya medan magnet bumi yang menarik ujung jarum kompas ke bawah."
+  },
+  {
+    "id": "CPL-358",
+    "q": "Why does an Altimeter over-read (indicate higher than actual altitude) when flying from warm air into colder air?",
+    "options": [
+      "Because cold air is less dense, causing lower pressure at a given altitude",
+      "Because cold air is denser, so pressure drops more rapidly with height",
+      "Because static port icing increases pressure",
+      "Because QNH is set lower than actual sea-level pressure"
+    ],
+    "correct": 1,
+    "exp": "Udara dingin lebih rapat sehingga lapisan tekanan udara terkompresi lebih rendah ke permukaan; pesawat berada pada ketinggian sebenarnya yang lebih rendah dari yang ditunjukkan altimeter."
+  },
+  {
+    "id": "CPL-359",
+    "q": "In a gas turbine engine, what is the primary purpose of the turbine section?",
+    "options": [
+      "Compress incoming air to a high pressure ratio",
+      "Extract energy from hot expanding gases to drive the compressor and accessories",
+      "Atomize and ignite fuel in the combustion chamber",
+      "Increase thrust by cooling exhaust gases"
+    ],
+    "correct": 1,
+    "exp": "Bagian turbin menyerap energi kinetik dan panas dari gas buang berkecepatan tinggi untuk memutar poros kompresor dan gearbox aksesori."
+  },
+  {
+    "id": "CPL-360",
+    "q": "What is a \"hung start\" in a gas turbine engine?",
+    "options": [
+      "Engine fails to accelerate to self-sustaining idle RPM after ignition",
+      "Engine starts with an abnormally high EGT",
+      "Engine starts normally but shuts down immediately",
+      "Engine accelerates faster than normal idle"
+    ],
+    "correct": 0,
+    "exp": "Hung start terjadi ketika pembakaran telah terjadi namun mesin gagal berakselerasi mencapai putaran idle mandiri (self-sustaining RPM)."
+  },
+  {
+    "id": "CPL-361",
+    "q": "On a chart we read the obstacle altitude 275 meters. Regarding the rule of height clearance 1,000 feet over obstacles, what is the lowest altitude for overflying the obstacle?",
+    "options": [
+      "2,230 ft",
+      "2,130 ft",
+      "1,900 ft",
+      "1,230 ft"
+    ],
+    "correct": 2,
+    "exp": "Elevasi rintangan = 275 m × 3.2808 = 902 ft. Ditambah clearance 1,000 ft = 1,902 ft (dibulatkan ke 1,900 ft pada pilihan jawaban)."
+  },
+  {
+    "id": "CPL-362",
+    "q": "As shown by ADF F (pointer indicating 090° / right wing), the relative bearing TO the station is:",
+    "options": [
+      "090°",
+      "180°",
+      "270°",
+      "045°"
+    ],
+    "correct": 0,
+    "exp": "Jarum ADF yang menunjuk tepat ke ujung sayap kanan pesawat memiliki Relative Bearing sebesar 090°."
+  },
+  {
+    "id": "CPL-363",
+    "q": "If an aircraft flies a VOR radial it will follow a:",
+    "options": [
+      "Constant magnetic track",
+      "Great circle track",
+      "Rhumbline track",
+      "Line of constant bearing"
+    ],
+    "correct": 1,
+    "exp": "Radial VOR merambat mengikuti lintasan lingkaran besar (Great Circle track)."
+  },
+  {
+    "id": "CPL-364",
+    "q": "The two signals transmitted by a conventional VOR ground station are 90° out of phase on magnetic:",
+    "options": [
+      "East",
+      "South",
+      "West",
+      "North"
+    ],
+    "correct": 0,
+    "exp": "Pada stasiun VOR konvensional, sinyal referensi dan sinyal variabel sefase (0°) di arah Utara Magnetik, sehingga berbeda fase 90° pada arah Timur Magnetik (090°)."
+  },
+  {
+    "id": "CPL-365",
+    "q": "The maximum theoretical range at which an aircraft at FL 230 may receive signals from a VOR facility sited at mean sea level is:",
+    "options": [
+      "230 NM",
+      "170 NM",
+      "151 NM",
+      "190 NM"
+    ],
+    "correct": 3,
+    "exp": "Jarak jangkau garis pandang VHF (Line of Sight) = 1.25 × √23,000 = 1.25 × 151.66 ≈ 190 NM."
+  },
+  {
+    "id": "CPL-366",
+    "q": "Stress may be defined as:",
+    "options": [
+      "a poorly controlled emotion which leads to a reduction in capabilities",
+      "a psychological phenomenon which affects only fragile personalities",
+      "a normal phenomenon that enables an individual to adapt to situations encountered",
+      "a human reaction which individuals must manage to eliminate"
+    ],
+    "correct": 2,
+    "exp": "Dalam psikologi penerbangan, stres pada tingkat wajar merupakan respons adaptif normal manusia untuk menghadapi tuntutan situasi."
+  },
+  {
+    "id": "CPL-367",
+    "q": "The red blood cells are produced in the body by:",
+    "options": [
+      "the bone marrow",
+      "the spleen when triggered by hormone secretion",
+      "the liver and pancreas",
+      "the liver and spleen"
+    ],
+    "correct": 0,
+    "exp": "Sel darah merah (eritrosit) diproduksi di dalam sumsum tulang (bone marrow)."
+  },
+  {
+    "id": "CPL-368",
+    "q": "What effect does drinking alcohol before sleep have on the sleep pattern?",
+    "options": [
+      "A small amount (one beer or a small whisky) helps relax the body prior to sleep and thus enhances the sleep pattern",
+      "It lengthens REM sleep and the length of sleep",
+      "It shortens REM sleep and the length of sleep",
+      "It has no significant effect on the sleep pattern itself but does affect other systems of the body adversely"
+    ],
+    "correct": 2,
+    "exp": "Alkohol menekan dan memperpendek fase tidur REM serta mengurangi kualitas dan durasi tidur secara keseluruhan."
+  },
+  {
+    "id": "CPL-369",
+    "q": "In the late stages of an approach, ground proximity is judged by:",
+    "options": [
+      "colour and contrast of ground features",
+      "position of the aircraft nose relative to the horizon",
+      "texture and relative speed of ground features",
+      "position of the aircraft nose relative to the visual aiming point"
+    ],
+    "correct": 2,
+    "exp": "Pada tahap akhir pendekatan sebelum flare, jarak terhadap permukaan tanah dinilai melalui perubahan tekstur dan kecepatan gerak relatif permukaan landasan."
+  },
+  {
+    "id": "CPL-370",
+    "q": "The Flicker Effect:",
+    "options": [
+      "is one of the main causes of spatial disorientation in pilots",
+      "can result in severe degradation of visual adaption",
+      "rarely causes spatial disorientation in pilots",
+      "can result in severe degradation of sensory adaption"
+    ],
+    "correct": 1,
+    "exp": "Flicker effect (cahaya berkedip seperti baling-baling atau lampu strobo menembus awan) dapat mengganggu adaptasi visual, memicu mual, disorientasi, atau kejang fotosensitif."
+  },
+  {
+    "id": "CPL-371",
+    "q": "Name the four fundamentals involved in maneuvering an aircraft:",
+    "options": [
+      "Power, pitch, bank and trim",
+      "Thrust, lift, turns and glides",
+      "Straight and level flight, turns, climbs and descents",
+      "Rudder, aileron, elevator and flaps"
+    ],
+    "correct": 2,
+    "exp": "Empat manuver dasar pengendalian pesawat (Four Fundamentals) adalah Straight-and-Level Flight, Turns, Climbs, dan Descents."
+  },
+  {
+    "id": "CPL-372",
+    "q": "A variable pitch propeller is more efficient than the fixed pitch propeller because:",
+    "options": [
+      "pitch can be selected that gives an efficient angle of attack over the normal speed range of the aircraft",
+      "on take-off the pitch is on coarse pitch",
+      "the pilot can select the RPM of that aircraft",
+      "during cruise the pitch is decreased to maintain an efficient angle of attack"
+    ],
+    "correct": 0,
+    "exp": "Variable pitch propeller memungkinkan sudut bilah disesuaikan sehingga mempertahankan Angle of Attack yang efisien di seluruh rentang kecepatan terbang."
+  },
+  {
+    "id": "CPL-373",
+    "q": "Which of the following statements is correct regarding a stream tube?",
+    "options": [
+      "Different sizes of stream tube are manufactured to match the wingspan",
+      "A stream tube is a concept to aid understanding of aerodynamic force generation, with no flow through its walls and made of streamlines",
+      "Stream tubes only exist in supersonic airflow",
+      "Static pressure is zero inside a stream tube"
+    ],
+    "correct": 1,
+    "exp": "Stream tube adalah tabung aliran imajiner yang dibentuk oleh sekumpulan streamlines di mana tidak ada massa fluida yang menembus dindingnya."
+  },
+  {
+    "id": "CPL-374",
+    "q": "If the cross-sectional area of an airflow is mechanically reduced:",
+    "options": [
+      "the velocity of the airflow remains constant and the kinetic energy increases",
+      "the velocity of the airflow remains constant and the mass flow increases",
+      "the mass flow remains constant and the static pressure increases",
+      "the mass flow remains constant and the velocity of the airflow increases"
+    ],
+    "correct": 3,
+    "exp": "Berdasarkan Persamaan Kontinuitas (A × V = konstan), penyempitan luas penampang menyebabkan kecepatan aliran udara meningkat sementara laju aliran massa tetap."
+  },
+  {
+    "id": "CPL-375",
+    "q": "The difference between IAS and TAS will:",
+    "options": [
+      "increase with decreasing temperature",
+      "increase with increasing density",
+      "remain constant at all times",
+      "decrease with decreasing altitude"
+    ],
+    "correct": 3,
+    "exp": "Saat ketinggian berkurang (mendekati permukaan laut), kerapatan udara meningkat mendekati standar permukaan laut sehingga selisih antara IAS dan TAS semakin mengecil."
+  },
+  {
+    "id": "CPL-376",
+    "q": "When the control column is moved back toward the pilot and to the left:",
+    "options": [
+      "the aircraft will turn left and bank left",
+      "the aircraft will turn left and bank right",
+      "the aircraft will turn left and dive",
+      "the aircraft will turn left and climb"
+    ],
+    "correct": 3,
+    "exp": "Menarik control column ke belakang menaikkan hidung (climb) dan memutarnya ke kiri memiringkan pesawat ke kiri (bank/turn left)."
+  },
+  {
+    "id": "CPL-377",
+    "q": "What is the distress communication signal used in aviation radiotelephony?",
+    "options": [
+      "PAN PAN",
+      "MAYDAY",
+      "SECURITE",
+      "INTERCO"
+    ],
+    "correct": 1,
+    "exp": "Sinyal marabahaya (distress) dalam komunikasi radiotelefoni penerbangan adalah MAYDAY."
+  },
+  {
+    "id": "CPL-378",
+    "q": "In a METAR, what does \"BKN015\" indicate?",
+    "options": [
+      "Broken clouds with base at 1,500 ft AGL",
+      "Broken clouds with base at 150 ft AGL",
+      "Scattered clouds with base at 1,500 ft AGL",
+      "Overcast clouds with base at 15,000 ft AGL"
+    ],
+    "correct": 0,
+    "exp": "BKN015 berarti awan Broken (5–7 okta, merupakan ceiling) dengan ketinggian dasar awan pada 1,500 ft AGL."
+  },
+  {
+    "id": "CPL-379",
+    "q": "Which cloud type indicates convective instability and potential thunderstorms?",
+    "options": [
+      "Stratus (St)",
+      "Cumulonimbus (CB)",
+      "Cirrus (Ci)",
+      "Altostratus (As)"
+    ],
+    "correct": 1,
+    "exp": "Awan Cumulonimbus (CB) menandakan ketidakstabilan konvektif kuat yang berpotensi menimbulkan badai petir, hujan es, dan windshear."
+  },
+  {
+    "id": "CPL-380",
+    "q": "When flying under IFR in controlled airspace at FL 110 on a Westerly track (180°–359°), is FL 110 a valid cruising level under the semicircular rule?",
+    "options": [
+      "Yes, even flight levels are for Westerly tracks",
+      "No, odd flight levels are for Westerly tracks (180°–359°)",
+      "Yes, any flight level above FL 100 is permitted",
+      "No, Westerly tracks use even flight levels only above FL 290"
+    ],
+    "correct": 1,
+    "exp": "Di Indonesia dan sebagian besar wilayah ICAO, jalur Barat (180°–359°) menggunakan Flight Level genap (misal FL 100, FL 120), sehingga FL 110 tidak valid untuk jalur Barat."
+  },
+  {
+    "id": "CPL-381",
+    "q": "If you are flying from Bandar Lampung to Cengkareng, what is the total distance from TGK VOR to CKG VOR?",
+    "options": [
+      "61 NM",
+      "99 NM",
+      "104 NM",
+      "134 NM"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan peta jalur udara (En-route Chart) Indonesia antara Tanjung Karang (TGK) VOR dan Cengkareng (CKG) VOR, total jarak rutenya adalah 104 NM."
+  },
+  {
+    "id": "CPL-382",
+    "q": "What is the GRID MORA of Bandar Lampung?",
+    "options": [
+      "FL 250",
+      "5,600 ft",
+      "9,500 ft",
+      "12,500 ft"
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan En-route Chart area Bandar Lampung (Sumatera bagian selatan), nilai Grid MORA pada kuadran tersebut adalah 5,600 ft."
+  },
+  {
+    "id": "CPL-383",
+    "q": "If the total safe endurance fuel (excluding reserve) is 1,900 lbs, what is the distance to Point of No Return (PNR)?",
+    "options": [
+      "199 NM",
+      "202 NM",
+      "222 NM",
+      "248 NM"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan perhitungan bahan bakar aman 1,900 lbs sesuai parameter soal navigasi DKPPU Set 10, jarak ke PNR adalah 222 NM."
+  },
+  {
+    "id": "CPL-384",
+    "q": "Flight made from A to C: Leg A-B = 160 NM (TAS 160 kts, WC +15) and Leg B-C = 200 NM (TAS 160 kts, WC +10). What is the time to Critical Point (CP)?",
+    "options": [
+      "57 min",
+      "60 min",
+      "65 min",
+      "70 min"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan perhitungan titik sama waktu (Critical Point) pada rute A-B-C tersebut, waktu tempuh menuju CP adalah sekitar 57 menit."
+  },
+  {
+    "id": "CPL-385",
+    "q": "In case of glide slope failure during an ILS approach at RWY 10 Juanda Airport Surabaya (WARR/SUB), what is the minimum descent altitude (MDA)?",
+    "options": [
+      "211 ft",
+      "440 ft",
+      "610 ft",
+      "810 ft"
+    ],
+    "correct": 1,
+    "exp": "Apabila Glide Slope tidak beroperasi (Localizer-only approach) pada ILS RWY 10 WARR Surabaya, batas MDA yang berlaku adalah 440 ft."
+  },
+  {
+    "id": "CPL-386",
+    "q": "The best extinguishant to use on a wheel or brake fire is:",
+    "options": [
+      "CO2",
+      "dry powder",
+      "freon",
+      "water"
+    ],
+    "correct": 1,
+    "exp": "Dry chemical powder adalah media pemadam yang paling efektif dan aman untuk kebakaran roda/rem pesawat (air tidak boleh disemprotkan langsung karena dapat memicu ledakan termal pada pelek panas)."
+  },
+  {
+    "id": "CPL-387",
+    "q": "If the forward oil seal in an axial flow compressor fails, cabin air will be:",
+    "options": [
+      "contaminated",
+      "unaffected",
+      "unaffected only if synthetic oil is used",
+      "contaminated only if the aircraft is inverted"
+    ],
+    "correct": 0,
+    "exp": "Karena sistem tekanan kabin mengambil udara dari compressor bleed air, kebocoran seal oli depan pada kompresor akan mencemari udara kabin dengan asap/uap oli."
+  }
+]

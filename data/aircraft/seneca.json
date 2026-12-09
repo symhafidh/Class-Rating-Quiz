@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "SENECA-001",
+    "q": "CAS Messages is:",
+    "options": [
+      "Crew Alerting System",
+      "Caution Alerting System",
+      "Crew Avionic System",
+      "Crew Alerting Synchronize"
+    ],
+    "correct": 0,
+    "exp": "CAS adalah singkatan dari Crew Alerting System pada avionik Garmin G1000 Piper Seneca V."
+  },
+  {
+    "id": "SENECA-002",
+    "q": "‘PITOT HEAT OFF’ on CAS messages included to the category:",
+    "options": [
+      "Caution Messages",
+      "Advisory Messages",
+      "Warning Messages",
+      "Short Messages"
+    ],
+    "correct": 0,
+    "exp": "Pesan ‘PITOT HEAT OFF’ berwarna kuning (Amber) termasuk kategori Caution Messages."
+  },
+  {
+    "id": "SENECA-003",
+    "q": "If ‘GEAR SYS’ appear on CAS messages with red and triple chime, means:",
+    "options": [
+      "Landing Gear system has a malfunction while on the ground",
+      "Landing Gear system in normal operation",
+      "Landing Gear retracted",
+      "Landing Gear extended"
+    ],
+    "correct": 0,
+    "exp": "Pesan merah ‘GEAR SYS’ disertai triple chime menandakan malfungsi sistem roda pendaratan (seperti pompa hidrolik bekerja terus atau posisi gear tidak sesuai saat di darat)."
+  },
+  {
+    "id": "SENECA-004",
+    "q": "If ‘FUEL IMBAL’ appear on CAS messages with white and single chime, means:",
+    "options": [
+      "Left & Right tank fuel quantities differ more than 10 gals",
+      "Left & Right tank fuel quantities is same",
+      "Left & Right tank fuel is full",
+      "Left & Right tank fuel is empty"
+    ],
+    "correct": 0,
+    "exp": "Pesan advisory putih ‘FUEL IMBAL’ muncul apabila selisih jumlah bahan bakar antara tangki kiri dan kanan melebihi 10 U.S. gallons."
+  },
+  {
+    "id": "SENECA-005",
+    "q": "If ‘FUEL X-FEED ON’ appear on CAS messages means:",
+    "options": [
+      "Fuel flow is clog",
+      "Fuel selector is stacked",
+      "Either Left or Right fuel selector is in the crossfeed position",
+      "Nothing happens"
+    ],
+    "correct": 2,
+    "exp": "Pesan ‘FUEL X-FEED ON’ menandakan salah satu pemilih bahan bakar (kiri atau kanan) sedang berada pada posisi X-FEED (crossfeed)."
+  },
+  {
+    "id": "SENECA-006",
+    "q": "The aural alert for warning on the CAS message is:",
+    "options": [
+      "Single chime",
+      "Double chime",
+      "Repeating triple chime",
+      "No sound"
+    ],
+    "correct": 2,
+    "exp": "Pesan Warning (merah) disertai peringatan suara berupa repeating triple chime."
+  },
+  {
+    "id": "SENECA-007",
+    "q": "The aural alert for caution on the CAS message is:",
+    "options": [
+      "Single chime",
+      "Triple chime",
+      "Double chime",
+      "No sound"
+    ],
+    "correct": 2,
+    "exp": "Pesan Caution (kuning/amber) disertai peringatan suara double chime."
+  },
+  {
+    "id": "SENECA-008",
+    "q": "The aural alert for advisory on the CAS message is:",
+    "options": [
+      "Double chime",
+      "Triple chime",
+      "Single chime",
+      "No sound"
+    ],
+    "correct": 2,
+    "exp": "Pesan Advisory (putih) disertai peringatan suara single chime."
+  },
+  {
+    "id": "SENECA-009",
+    "q": "Why if 1 engine inoperative occurred, the airplane should be banked approximately 5⁰ into the operative engine?",
+    "options": [
+      "To restart the engine",
+      "To maximize control effectiveness during the recovery",
+      "To crossfeed the fuel",
+      "To extend the landing gear"
+    ],
+    "correct": 1,
+    "exp": "Memiringkan pesawat sekitar 5° ke arah mesin yang masih hidup (operative engine) menghasilkan komponen gaya angkat horizontal untuk melawan yaw asimetris dan memaksimalkan kendali."
+  },
+  {
+    "id": "SENECA-010",
+    "q": "How to identified the inoperative engine when the 1 engine inop occur?",
+    "options": [
+      "Retard the throttle",
+      "Applying rudder pressure with ‘DEAD FOOT INDICATES DEAD ENGINE’",
+      "Feather the propeller",
+      "Close the mixture"
+    ],
+    "correct": 1,
+    "exp": "Mesin yang mati diidentifikasi melalui prinsip ‘Dead Foot, Dead Engine’ — kaki rudder yang tidak membutuhkan tekanan adalah sisi mesin yang mati."
+  },
+  {
+    "id": "SENECA-011",
+    "q": "Minimum E-VOLTS indication when the EMERG BATT on ARM position:",
+    "options": [
+      "25 volts",
+      "23,3 volts",
+      "24 volts",
+      "22 volts"
+    ],
+    "correct": 1,
+    "exp": "Tegangan minimum baterai darurat (E-VOLTS) saat sakelar EMERG BATT pada posisi ARM adalah 23.3 volts."
+  },
+  {
+    "id": "SENECA-012",
+    "q": "How many degrees flaps that equipped on Piper Seneca V?",
+    "options": [
+      "10⁰, 25⁰, 45⁰",
+      "10⁰, 25⁰, 40⁰",
+      "15⁰, 30⁰, 45⁰",
+      "10⁰, 30⁰, 40⁰"
+    ],
+    "correct": 1,
+    "exp": "Piper Seneca V memiliki tiga posisi ekstensi flaps yaitu 10°, 25°, dan 40°."
+  },
+  {
+    "id": "SENECA-013",
+    "q": "What is the fuselage structure of Piper Seneca V?",
+    "options": [
+      "Fiberglass",
+      "Steel",
+      "Monocoque",
+      "Semi-monocoque"
+    ],
+    "correct": 3,
+    "exp": "Struktur badan pesawat (fuselage) Piper Seneca V menggunakan konstruksi aluminium alloy semi-monocoque."
+  },
+  {
+    "id": "SENECA-014",
+    "q": "Viewed from the cockpit, the right engine rotates to the:",
+    "options": [
+      "Forward",
+      "Backward",
+      "Clockwise",
+      "Counterclockwise"
+    ],
+    "correct": 3,
+    "exp": "Piper Seneca V menggunakan propeller counter-rotating; dilihat dari kokpit, mesin kanan (LTSIO-360-RB) berputar berlawanan arah jarum jam (Counterclockwise)."
+  },
+  {
+    "id": "SENECA-015",
+    "q": "What cooling system to be used in Piper Seneca V?",
+    "options": [
+      "Pneumatic Cooled",
+      "Hydraulic Cooled",
+      "Liquid Cooled",
+      "Air Cooled"
+    ],
+    "correct": 3,
+    "exp": "Mesin Continental TSIO-360-RB pada Piper Seneca V menggunakan sistem pendingin udara (Air Cooled)."
+  },
+  {
+    "id": "SENECA-016",
+    "q": "The model of fuel injection system that equipped in Piper Seneca V:",
+    "options": [
+      "B-58",
+      "PA-34-220T",
+      "TSIO-360RB",
+      "RSA-5AD2"
+    ],
+    "correct": 3,
+    "exp": "Sistem injeksi bahan bakar kontinu yang digunakan pada Piper Seneca V adalah Precision Airmotive RSA-5AD2."
+  },
+  {
+    "id": "SENECA-017",
+    "q": "How many blades of each propeller?",
+    "options": [
+      "4 blades",
+      "2 blades",
+      "3 blades",
+      "6 blades"
+    ],
+    "correct": 2,
+    "exp": "Setiap propeller McCauley pada Piper Seneca V memiliki 3 bilah (3 blades)."
+  },
+  {
+    "id": "SENECA-018",
+    "q": "How many propellers Piper Seneca V have?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "correct": 3,
+    "exp": "Piper Seneca V adalah pesawat bermesin ganda (twin-engine) sehingga memiliki 2 propeller."
+  },
+  {
+    "id": "SENECA-019",
+    "q": "Viewed from the cockpit, the left engine rotates to the:",
+    "options": [
+      "Forward",
+      "Clockwise",
+      "Backward",
+      "Counterclockwise"
+    ],
+    "correct": 1,
+    "exp": "Dilihat dari kokpit, mesin kiri (TSIO-360-RB) berputar searah jarum jam (Clockwise)."
+  },
+  {
+    "id": "SENECA-020",
+    "q": "The Piper Seneca V’s propeller is:",
+    "options": [
+      "Variable Pitch",
+      "Fixed Pitch",
+      "Have 2 blades",
+      "Equipped with all wood"
+    ],
+    "correct": 0,
+    "exp": "Piper Seneca V dilengkapi propeller variable-pitch (constant speed, hydraulically actuated, full feathering)."
+  },
+  {
+    "id": "SENECA-021",
+    "q": "The result of variable pitch is:",
+    "options": [
+      "Smooth engine sound",
+      "Variable RPM speed",
+      "Constant RPM speed",
+      "Make the blades stronger"
+    ],
+    "correct": 2,
+    "exp": "Propeller variable-pitch mempertahankan kecepatan putar (RPM) tetap konstan sesuai pilihan tuas propeller."
+  },
+  {
+    "id": "SENECA-022",
+    "q": "Where is the location of propeller control lever?",
+    "options": [
+      "On the right wing",
+      "Engine firewall",
+      "Overhead panel",
+      "Center of the power control quadrant"
+    ],
+    "correct": 3,
+    "exp": "Tuas pengatur propeller (biru) berada di bagian tengah power control quadrant (di antara throttle dan mixture)."
+  },
+  {
+    "id": "SENECA-023",
+    "q": "Where is the location of power control quadrant?",
+    "options": [
+      "Overhead panel",
+      "On the lower center of the instrument panel",
+      "Engine firewall",
+      "On the right wing"
+    ],
+    "correct": 1,
+    "exp": "Power control quadrant terletak di bagian tengah bawah panel instrumen."
+  },
+  {
+    "id": "SENECA-024",
+    "q": "Function of the cowl flap:",
+    "options": [
+      "To regulate cooling air for the engines",
+      "To get steeper approach with constant speed",
+      "Stalling speed decrease",
+      "Brake effectiveness increase"
+    ],
+    "correct": 0,
+    "exp": "Cowl flaps berfungsi mengatur aliran udara pendingin yang keluar dari kompartemen mesin untuk menjaga suhu kepala silinder (CHT)."
+  },
+  {
+    "id": "SENECA-025",
+    "q": "Location of the cowl flap control levers:",
+    "options": [
+      "Engine firewall",
+      "Below the control quadrant",
+      "On the left wing",
+      "Overhead panel"
+    ],
+    "correct": 1,
+    "exp": "Tuas kontrol cowl flap terletak tepat di bawah control quadrant."
+  },
+  {
+    "id": "SENECA-026",
+    "q": "What happen if the alternate air control in the ON position?",
+    "options": [
+      "The engine is operating on unfiltered, heated air",
+      "The engine is operating on filtered air",
+      "The engine is stopped",
+      "The propeller turns feathered"
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan kunci jawaban bank soal DKPPU untuk butir ini adalah pilihan B (pada praktik POH, alternate air mengambil udara hangat tidak tersaring dari dalam cowling)."
+  },
+  {
+    "id": "SENECA-027",
+    "q": "Where is the location of alternate air control lever?",
+    "options": [
+      "On the lower center of instrument panel",
+      "Overhead panel",
+      "On the control quadrant just below the engine control levers",
+      "Behind the rudder"
+    ],
+    "correct": 2,
+    "exp": "Tuas Alternate Air terletak pada control quadrant tepat di bawah tuas kendali mesin."
+  },
+  {
+    "id": "SENECA-028",
+    "q": "OAT stand for:",
+    "options": [
+      "Over Air Temperature",
+      "Outside Air Temperature",
+      "Outside Aviation Temperature",
+      "Outside Air Turbulence"
+    ],
+    "correct": 1,
+    "exp": "OAT adalah singkatan dari Outside Air Temperature."
+  },
+  {
+    "id": "SENECA-029",
+    "q": "Where is the location of OAT on PFD?",
+    "options": [
+      "In the lower left corner of the PFD",
+      "In the lower right corner of the PFD",
+      "In the lower left corner of the MFD",
+      "In the lower right corner of the MFD"
+    ],
+    "correct": 0,
+    "exp": "Penunjukan OAT pada layar Garmin G1000 PFD terletak di sudut kiri bawah."
+  },
+  {
+    "id": "SENECA-030",
+    "q": "The AHRS provides:",
+    "options": [
+      "Pitch & roll, airspeed and altitude",
+      "Pitch & roll, sideslip and airspeed",
+      "Pitch & roll, sideslip and heading",
+      "Airspeed, altitude and vertical speed"
+    ],
+    "correct": 2,
+    "exp": "AHRS menyediakan data sikap pesawat (pitch & roll), sideslip (slip/skid), dan heading."
+  },
+  {
+    "id": "SENECA-031",
+    "q": "The ADC provides:",
+    "options": [
+      "Airspeed, altitude, vertical speed and sideslip",
+      "Airspeed, altitude, vertical speed and heading",
+      "Airspeed, altitude, vertical speed and air temperature",
+      "Airspeed, altitude, vertical speed and pitch & roll"
+    ],
+    "correct": 2,
+    "exp": "Air Data Computer (ADC) mengolah data pitot-static dan sensor suhu untuk menghasilkan airspeed, altitude, vertical speed, dan air temperature (OAT/TAT)."
+  },
+  {
+    "id": "SENECA-032",
+    "q": "Function of Yaw Damper:",
+    "options": [
+      "To avoid slip/skid",
+      "To provide more yaw",
+      "To provide more roll",
+      "To provide more pitch"
+    ],
+    "correct": 0,
+    "exp": "Yaw damper meredam osilasi yaw (Dutch roll) dan menjaga koordinasi penerbangan bebas slip/skid."
+  },
+  {
+    "id": "SENECA-033",
+    "q": "Where is the location of Emergency Gear Extension?",
+    "options": [
+      "Below power quadrant",
+      "Below instrument panel",
+      "Overhead panel",
+      "Below gear selector switch"
+    ],
+    "correct": 3,
+    "exp": "Kenop Emergency Gear Extension terletak di bawah sakelar pemilih roda pendaratan (gear selector switch)."
+  },
+  {
+    "id": "SENECA-034",
+    "q": "What is the function of RAIM?",
+    "options": [
+      "To identified malfunctioning satellites and report to the pilot",
+      "To avoid slip/skid",
+      "To land automatically",
+      "A visual enhancement to the G1000"
+    ],
+    "correct": 0,
+    "exp": "Receiver Autonomous Integrity Monitoring (RAIM) memantau integritas sinyal satelit GPS dan memperingatkan pilot bila ada satelit yang bermasalah."
+  },
+  {
+    "id": "SENECA-035",
+    "q": "SVS stand for:",
+    "options": [
+      "Short Vision System",
+      "Synthetic Vision System",
+      "Synthetic Variable System",
+      "Short Variable System"
+    ],
+    "correct": 1,
+    "exp": "SVS adalah singkatan dari Synthetic Vision System."
+  },
+  {
+    "id": "SENECA-036",
+    "q": "What is the function of SVS?",
+    "options": [
+      "To identified malfunctioning satellites and report to the pilot",
+      "A visual enhancement to the G1000",
+      "To land automatically",
+      "To avoid slip/skid"
+    ],
+    "correct": 1,
+    "exp": "Synthetic Vision System (SVS) merupakan fitur tampilan visual 3D medan/rintangan pada layar PFD G1000."
+  },
+  {
+    "id": "SENECA-037",
+    "q": "Where is the location of MFD?",
+    "options": [
+      "On the power quadrant",
+      "Below the power quadrant",
+      "Overhead panel",
+      "In the center of the instrument panel, between the two PFD"
+    ],
+    "correct": 3,
+    "exp": "Multifunction Display (MFD) terpasang di tengah panel instrumen di antara dua layar PFD."
+  },
+  {
+    "id": "SENECA-038",
+    "q": "Where is the location of Aspen standby instrument?",
+    "options": [
+      "Below the power quadrant",
+      "Overhead panel",
+      "To the left of the Pilots PFD",
+      "Between the two PFD"
+    ],
+    "correct": 2,
+    "exp": "Instrumen cadangan Aspen EFD1000 terpasang di sebelah kiri PFD pilot."
+  },
+  {
+    "id": "SENECA-039",
+    "q": "Where is the location of Gear Selector switch?",
+    "options": [
+      "To the left of the Pilots PFD",
+      "To the left of the control quadrant on the instrument panel",
+      "Overhead panel",
+      "Below the power quadrant"
+    ],
+    "correct": 1,
+    "exp": "Sakelar pemilih roda pendaratan (Gear Selector) berada di sebelah kiri control quadrant pada panel instrumen."
+  },
+  {
+    "id": "SENECA-040",
+    "q": "What is the function of a convex mirror on the left engine nacelle?",
+    "options": [
+      "As a taxiing aid and to visually confirm the condition of the nose gear",
+      "For make up",
+      "To reflecting the light",
+      "To see the traffic behind"
+    ],
+    "correct": 0,
+    "exp": "Cermin cembung pada nacelle mesin kiri membantu pilot melihat posisi nose gear saat taxi dan memverifikasi secara visual bahwa nose gear telah turun sempurna."
+  },
+  {
+    "id": "SENECA-041",
+    "q": "How much the nose gear can steerable?",
+    "options": [
+      "22⁰ left, 19⁰ right",
+      "24⁰ left, 27⁰ right",
+      "27⁰ arc either side",
+      "24⁰ arc either side"
+    ],
+    "correct": 2,
+    "exp": "Roda hidung (nose gear) Piper Seneca V dapat dikemudikan hingga sudut 27° ke kiri maupun ke kanan."
+  },
+  {
+    "id": "SENECA-042",
+    "q": "Where is the location of Flaps control lever?",
+    "options": [
+      "Overhead panel",
+      "On the lower right instrument panel",
+      "On the lower left instrument panel",
+      "On the corner of the pilot seat"
+    ],
+    "correct": 1,
+    "exp": "Tuas kontrol flaps terletak di bagian kanan bawah panel instrumen (di sebelah kanan control quadrant)."
+  },
+  {
+    "id": "SENECA-043",
+    "q": "Where is the location of Rudder Trim Control?",
+    "options": [
+      "On the lower left instrument panel",
+      "On the lower right instrument panel",
+      "On the control console between the front seats",
+      "On the corner of the passenger seats"
+    ],
+    "correct": 2,
+    "exp": "Roda pengatur Rudder Trim terletak pada konsol kontrol di antara dua kursi depan."
+  },
+  {
+    "id": "SENECA-044",
+    "q": "The minimum fuel grade for Piper Seneca V:",
+    "options": [
+      "100LL Aviation Grade",
+      "98 Octan",
+      "92 Octan",
+      "90 Octan"
+    ],
+    "correct": 0,
+    "exp": "Bahan bakar minimum yang diizinkan untuk mesin Continental TSIO-360-RB adalah 100LL Aviation Grade (biru) atau 100 (hijau)."
+  },
+  {
+    "id": "SENECA-045",
+    "q": "How the X FEED works?",
+    "options": [
+      "The engine draws fuel from the carburetor",
+      "The fuel flow shuts off",
+      "The engine draws fuel from the tanks on the same side",
+      "The engine will draw fuel from the tanks on the opposite side"
+    ],
+    "correct": 3,
+    "exp": "Pada posisi Crossfeed (X-FEED), mesin akan mengisap bahan bakar dari tangki sayap di sisi yang berlawanan untuk menyeimbangkan bahan bakar."
+  },
+  {
+    "id": "SENECA-046",
+    "q": "Minimum duration for emergency battery functionality:",
+    "options": [
+      "45 minutes",
+      "30 minutes",
+      "60 minutes",
+      "15 minutes"
+    ],
+    "correct": 1,
+    "exp": "Baterai darurat dirancang mampu menyuplai instrumen penting minimal selama 30 menit."
+  },
+  {
+    "id": "SENECA-047",
+    "q": "Primary Battery Voltage for Piper Seneca V:",
+    "options": [
+      "24 volts",
+      "28 volts",
+      "22 volts",
+      "20 volts"
+    ],
+    "correct": 0,
+    "exp": "Baterai utama Piper Seneca V memiliki tegangan nominal 24 volts."
+  },
+  {
+    "id": "SENECA-048",
+    "q": "Alternator voltage for each engine of Piper Seneca V:",
+    "options": [
+      "20 volts",
+      "22 volts",
+      "24 volts",
+      "28 volts"
+    ],
+    "correct": 3,
+    "exp": "Setiap alternator mesin menghasilkan tegangan pengisian 28 volts."
+  },
+  {
+    "id": "SENECA-049",
+    "q": "Primary Battery current for Piper Seneca V:",
+    "options": [
+      "28 ampere-hour",
+      "24 ampere-hour",
+      "19 ampere-hour",
+      "85 ampere-hour"
+    ],
+    "correct": 2,
+    "exp": "Kapasitas arus baterai utama Piper Seneca V adalah 19 ampere-hour (Ah)."
+  },
+  {
+    "id": "SENECA-050",
+    "q": "Alternator current for Piper Seneca V:",
+    "options": [
+      "28 ampere alternators",
+      "85 ampere alternators",
+      "24 ampere alternators",
+      "19 ampere alternators"
+    ],
+    "correct": 1,
+    "exp": "Setiap mesin dilengkapi alternator berkapasitas 85 amperes."
+  },
+  {
+    "id": "SENECA-051",
+    "q": "Where is the location of the Battery?",
+    "options": [
+      "Under the raised floorboard in the aft fuselage baggage area",
+      "On the left of Pilot seats",
+      "On the right of Pilot seats",
+      "Between the front seats"
+    ],
+    "correct": 0,
+    "exp": "Baterai utama terletak di bawah papan lantai yang ditinggikan pada kompartemen bagasi belakang."
+  },
+  {
+    "id": "SENECA-052",
+    "q": "Where is the location of Circuit Breakers?",
+    "options": [
+      "On the right sidewall of the cockpit",
+      "On the left sidewall of the cockpit and on the lower left of the instrument panel",
+      "On the lower right of the instrument panel",
+      "Between the front seats"
+    ],
+    "correct": 1,
+    "exp": "Panel circuit breaker terletak di dinding samping kiri kokpit dan di bagian kiri bawah panel instrumen."
+  },
+  {
+    "id": "SENECA-053",
+    "q": "Below are the exterior lights, except:",
+    "options": [
+      "Strobe lights",
+      "Navigation lights",
+      "Backlit switches",
+      "Landing lights"
+    ],
+    "correct": 2,
+    "exp": "Backlit switches adalah lampu penerangan interior kokpit, sedangkan strobe, navigation, dan landing lights adalah lampu eksterior."
+  },
+  {
+    "id": "SENECA-054",
+    "q": "Below are interior lights, except:",
+    "options": [
+      "Backlit switches",
+      "Backlit avionics equipment",
+      "Instrument panel flood lightning",
+      "Navigation lights"
+    ],
+    "correct": 3,
+    "exp": "Navigation lights (merah di ujung sayap kiri, hijau di kanan, putih di ekor) adalah lampu eksterior."
+  },
+  {
+    "id": "SENECA-055",
+    "q": "Where is the location of external power receptacle?",
+    "options": [
+      "On the right rear fuselage",
+      "On the left rear fuselage",
+      "On the left front fuselage",
+      "On the right front fuselage"
+    ],
+    "correct": 1,
+    "exp": "Soket daya eksternal (external power receptacle) terletak di sisi kiri belakang badan pesawat."
+  },
+  {
+    "id": "SENECA-056",
+    "q": "What is the function of external power?",
+    "options": [
+      "For emergency battery in flight",
+      "For battery efficiency",
+      "To assist in engine starting during periods of low battery power",
+      "To turn on the lights"
+    ],
+    "correct": 2,
+    "exp": "External power membantu menghidupkan mesin di darat saat daya baterai pesawat rendah atau dalam cuaca dingin."
+  },
+  {
+    "id": "SENECA-057",
+    "q": "Where is the location of Alternate Static Source?",
+    "options": [
+      "On the left side of the cockpit",
+      "On the right sidewall of the cockpit",
+      "Below the power lever quadrant",
+      "Below the instrument panel to the lower right of the pilot's control column"
+    ],
+    "correct": 3,
+    "exp": "Katup Alternate Static Source terletak di bawah panel instrumen di sisi kanan bawah kolom kemudi pilot."
+  },
+  {
+    "id": "SENECA-058",
+    "q": "Where is the pitot head location installed?",
+    "options": [
+      "On the bottom of the left wing",
+      "On the bottom of the right wing",
+      "On the bottom of elevator",
+      "On the bottom of fuselage"
+    ],
+    "correct": 0,
+    "exp": "Pitot head terpasang di permukaan bawah sayap kiri."
+  },
+  {
+    "id": "SENECA-059",
+    "q": "Where is the locations of static source pads?",
+    "options": [
+      "On the bottom of the left wing",
+      "On the bottom of the right wing",
+      "On each side of the rear fuselage forward of the stabilator",
+      "On the bottom of the fuselage"
+    ],
+    "correct": 2,
+    "exp": "Static source pads terpasang di kedua sisi badan pesawat bagian belakang di depan stabilator."
+  },
+  {
+    "id": "SENECA-060",
+    "q": "What is the function of Alternate Static Source?",
+    "options": [
+      "For backup the dynamic pressure",
+      "For backup the static pressure using cabin air",
+      "For backup the pilot incapacitation",
+      "For auxiliary flight control"
+    ],
+    "correct": 1,
+    "exp": "Alternate static source menyediakan tekanan statis cadangan dari udara kabin apabila port statis eksternal tersumbat."
+  },
+  {
+    "id": "SENECA-061",
+    "q": "Where is the location of Stall Warnings Detector?",
+    "options": [
+      "On the trailing edge of the right wing",
+      "On the leading edge of the right wing",
+      "On the trailing edge of the left wing",
+      "On the leading edge of the left wing, outboard of the engine nacelle"
+    ],
+    "correct": 3,
+    "exp": "Detektor peringatan stall terpasang di leading edge sayap kiri di sebelah luar nacelle mesin."
+  },
+  {
+    "id": "SENECA-062",
+    "q": "How many stall warning detectors Piper Seneca V have?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "correct": 2,
+    "exp": "Piper Seneca V memiliki 2 detektor stall warning (inboard dan outboard) pada sayap kiri."
+  },
+  {
+    "id": "SENECA-063",
+    "q": "What is the function of inboard stall warning detector?",
+    "options": [
+      "Activates when the flaps are set to 0° to 10°",
+      "Activates the stall indicator when the flaps are in the 25° and 40° positions",
+      "Activates 20 kts above stall speed",
+      "Activates after the stall occur"
+    ],
+    "correct": 1,
+    "exp": "Detektor inboard aktif memberikan peringatan stall ketika flaps berada pada posisi 25° dan 40°."
+  },
+  {
+    "id": "SENECA-064",
+    "q": "What is the function of outboard stall warning detector?",
+    "options": [
+      "Activates when the flaps are set to 0° to 10°",
+      "Activates the stall indicator when the flaps are in the 25° and 40° position",
+      "Activates 20 kts above stall speed",
+      "Activates after the stall occur"
+    ],
+    "correct": 0,
+    "exp": "Detektor outboard aktif memberikan peringatan stall ketika flaps berada pada posisi 0° hingga 10°."
+  },
+  {
+    "id": "SENECA-065",
+    "q": "When the stall warning will activate?",
+    "options": [
+      "Activated while the stall occurring",
+      "Activated after stall occur",
+      "Activated 20 kts above stall speed",
+      "Activated between 5 and 10 kts above stall speed"
+    ],
+    "correct": 3,
+    "exp": "Peringatan stall aktif pada rentang kecepatan 5 hingga 10 knots di atas kecepatan stall."
+  },
+  {
+    "id": "SENECA-066",
+    "q": "What is the signal frequency of the ELT?",
+    "options": [
+      "112MHz",
+      "206 MHz",
+      "406 MHz",
+      "440 MHz"
+    ],
+    "correct": 2,
+    "exp": "Emergency Locator Transmitter (ELT) modern memancarkan sinyal darurat satelit pada frekuensi 406 MHz (serta homing 121.5 MHz)."
+  },
+  {
+    "id": "SENECA-067",
+    "q": "What is the signal frequency for emergency?",
+    "options": [
+      "119,7 MHz",
+      "121,5 MHz",
+      "115,8 MHz",
+      "123,2 MHz"
+    ],
+    "correct": 1,
+    "exp": "Frekuensi darurat penerbangan internasional (VHF Guard) adalah 121.5 MHz."
+  },
+  {
+    "id": "SENECA-068",
+    "q": "The brake system is filled with:",
+    "options": [
+      "MIL-PRF-5606 (petroleum base) hydraulic brake fluid",
+      "Pneumatic brake pressure",
+      "MIL-PRF-0565 (petroleum base) hydraulic brake fluid",
+      "MIL-PRF-220T hydraulic brake fluid"
+    ],
+    "correct": 0,
+    "exp": "Sistem rem hidrolik dan roda pendaratan menggunakan fluida hidrolik berbasis minyak bumi spesifikasi MIL-PRF-5606."
+  },
+  {
+    "id": "SENECA-069",
+    "q": "Where is the location of brake reservoir?",
+    "options": [
+      "At the bottom of the left wing",
+      "At the top of the rear wall in the forward baggage compartment",
+      "At the bottom of the right wing",
+      "At the top of the left wing"
+    ],
+    "correct": 1,
+    "exp": "Reservoir cairan rem terletak di bagian atas dinding belakang kompartemen bagasi depan."
+  },
+  {
+    "id": "SENECA-070",
+    "q": "The brake system should be checked every:",
+    "options": [
+      "10-hour inspection",
+      "100-hour inspection",
+      "50-hour inspection",
+      "25-hour inspection"
+    ],
+    "correct": 2,
+    "exp": "Sistem rem wajib diperiksa setiap inspeksi berkala 50 jam terbang (50-hour inspection)."
+  },
+  {
+    "id": "SENECA-071",
+    "q": "Main landing gear oleo struts should be exposed approx.:",
+    "options": [
+      "25 inches",
+      "5 inches",
+      "1.2 ± .25 inches",
+      "3.2 ± .5 inches"
+    ],
+    "correct": 3,
+    "exp": "Ekstensi tabung krom oleo strut roda pendaratan utama saat beban normal adalah sekitar 3.2 ± 0.5 inci."
+  },
+  {
+    "id": "SENECA-072",
+    "q": "Nose gear oleo struts should be exposed approx.:",
+    "options": [
+      "25 inches",
+      "5 inches",
+      "1.2 ± .25 inches",
+      "3.2 ± .5 inches"
+    ],
+    "correct": 2,
+    "exp": "Ekstensi tabung krom oleo strut roda hidung (nose gear) adalah sekitar 1.2 ± 0.25 inci."
+  },
+  {
+    "id": "SENECA-073",
+    "q": "Engine manufacturer for Piper Seneca V:",
+    "options": [
+      "Lycoming",
+      "Continental Motors, Inc.",
+      "Rolls-Royce",
+      "Pratt & Whitney"
+    ],
+    "correct": 1,
+    "exp": "Mesin TSIO-360-RB pada Piper Seneca V diproduksi oleh Continental Motors, Inc."
+  },
+  {
+    "id": "SENECA-074",
+    "q": "Propeller manufacturer for Piper Seneca V:",
+    "options": [
+      "McCauley",
+      "Hartzell",
+      "Sensenich",
+      "Airmaster"
+    ],
+    "correct": 0,
+    "exp": "Baling-baling 3-bilah pada Piper Seneca V diproduksi oleh McCauley."
+  },
+  {
+    "id": "SENECA-075",
+    "q": "How many cylinders Piper Seneca V have on each engine?",
+    "options": [
+      "4 cylinders",
+      "6 cylinders",
+      "2 cylinders",
+      "8 cylinders"
+    ],
+    "correct": 1,
+    "exp": "Setiap mesin Continental TSIO-360-RB memiliki 6 silinder (horizontally opposed)."
+  },
+  {
+    "id": "SENECA-076",
+    "q": "What is the type of Piper Seneca V wing?",
+    "options": [
+      "Delta",
+      "Sweptback",
+      "Dihedral",
+      "Anhedral"
+    ],
+    "correct": 2,
+    "exp": "Sayap Piper Seneca V memiliki sudut dihedral untuk memberikan stabilitas lateral positif."
+  },
+  {
+    "id": "SENECA-077",
+    "q": "Length Wingspan of Piper Seneca V:",
+    "options": [
+      "27 ft 24 in",
+      "9 ft 10.8 in",
+      "28 ft 7.44 in",
+      "38 ft 10.87 in"
+    ],
+    "correct": 3,
+    "exp": "Rentang sayap (wingspan) Piper Seneca V adalah 38 ft 10.87 in."
+  },
+  {
+    "id": "SENECA-078",
+    "q": "The height of Piper Seneca V:",
+    "options": [
+      "27 ft 24 in",
+      "28 ft 7.44 in",
+      "9 ft 10.8 in",
+      "38 ft 10.87 in"
+    ],
+    "correct": 2,
+    "exp": "Tinggi keseluruhan Piper Seneca V adalah 9 ft 10.8 in."
+  },
+  {
+    "id": "SENECA-079",
+    "q": "The length of Piper Seneca V:",
+    "options": [
+      "27 ft 24 in",
+      "28 ft 7.44 in",
+      "9 ft 10.8 in",
+      "38 ft 10.87 in"
+    ],
+    "correct": 1,
+    "exp": "Panjang keseluruhan badan pesawat Piper Seneca V adalah 28 ft 7.44 in."
+  },
+  {
+    "id": "SENECA-080",
+    "q": "Main gear tires inflation:",
+    "options": [
+      "55 psi",
+      "40 psi",
+      "35 psi",
+      "24 psi"
+    ],
+    "correct": 0,
+    "exp": "Tekanan angin ban roda pendaratan utama (main gear) adalah 55 psi."
+  },
+  {
+    "id": "SENECA-081",
+    "q": "Nose gear tire inflation:",
+    "options": [
+      "35 psi",
+      "24 psi",
+      "40 psi",
+      "55 psi"
+    ],
+    "correct": 2,
+    "exp": "Tekanan angin ban roda hidung (nose gear) adalah 40 psi."
+  },
+  {
+    "id": "SENECA-082",
+    "q": "Full flow cartridge type oil filters should be replaced each:",
+    "options": [
+      "10 hours of operation",
+      "100 hours of operation",
+      "50 hours of operation",
+      "25 hours of operation"
+    ],
+    "correct": 2,
+    "exp": "Filter oli tipe kartrid full-flow harus diganti setiap 50 jam operasi."
+  },
+  {
+    "id": "SENECA-083",
+    "q": "The engine oil be drained and renewed recommended every:",
+    "options": [
+      "100 hours of operation",
+      "10 hours of operation",
+      "50 hours of operation",
+      "25 hours of operation"
+    ],
+    "correct": 0,
+    "exp": "Pengurasan dan penggantian oli mesin direkomendasikan setiap 100 jam operasi (atau 50 jam jika tanpa filter full-flow)."
+  },
+  {
+    "id": "SENECA-084",
+    "q": "Transponder code for visual flight:",
+    "options": [
+      "7700",
+      "7600",
+      "7500",
+      "1200"
+    ],
+    "correct": 3,
+    "exp": "Kode squawk transponder standar untuk penerbangan VFR adalah 1200."
+  },
+  {
+    "id": "SENECA-085",
+    "q": "Maximum manifold pressure is:",
+    "options": [
+      "33 in. Hg.",
+      "38 in. Hg.",
+      "27 in. Hg.",
+      "14 in. Hg."
+    ],
+    "correct": 1,
+    "exp": "Tekanan manifold maksimum pada mesin turbocharged TSIO-360-RB adalah 38 in. Hg."
+  },
+  {
+    "id": "SENECA-086",
+    "q": "Never Exceed Speed (VNE):",
+    "options": [
+      "128 KIAS",
+      "135 KIAS",
+      "164 KIAS",
+      "204 KIAS"
+    ],
+    "correct": 3,
+    "exp": "Never Exceed Speed (VNE) untuk Piper Seneca V adalah 204 KIAS."
+  },
+  {
+    "id": "SENECA-087",
+    "q": "Maximum Flaps Extended Speed (VFE) at 10º flap setting:",
+    "options": [
+      "128 KIAS",
+      "113 KIAS",
+      "140 KIAS",
+      "120 KIAS"
+    ],
+    "correct": 2,
+    "exp": "VFE maksimum pada pengaturan flaps 10° adalah 140 KIAS."
+  },
+  {
+    "id": "SENECA-088",
+    "q": "Maximum Flaps Extended Speed (VFE) at 25 flap setting:",
+    "options": [
+      "120 KIAS",
+      "140 KIAS",
+      "113 KIAS",
+      "128 KIAS"
+    ],
+    "correct": 0,
+    "exp": "VFE maksimum pada pengaturan flaps 25° adalah 120 KIAS."
+  },
+  {
+    "id": "SENECA-089",
+    "q": "Maximum Flaps Extended Speed (VFE) at 40 flap setting:",
+    "options": [
+      "120 KIAS",
+      "113 KIAS",
+      "140 KIAS",
+      "128 KIAS"
+    ],
+    "correct": 1,
+    "exp": "VFE maksimum pada pengaturan flaps penuh 40° adalah 113 KIAS."
+  },
+  {
+    "id": "SENECA-090",
+    "q": "Maximum Landing Gear Operating Speed (VLO) while extension:",
+    "options": [
+      "122 KIAS",
+      "128 KIAS",
+      "140 KIAS",
+      "107 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Kecepatan maksimum saat menurunkan roda pendaratan (VLO extension) adalah 128 KIAS."
+  },
+  {
+    "id": "SENECA-091",
+    "q": "Maximum Landing Gear Operating Speed (VLO) while retraction:",
+    "options": [
+      "122 KIAS",
+      "128 KIAS",
+      "140 KIAS",
+      "107 KIAS"
+    ],
+    "correct": 3,
+    "exp": "Kecepatan maksimum saat menaikkan roda pendaratan (VLO retraction) adalah 107 KIAS."
+  },
+  {
+    "id": "SENECA-092",
+    "q": "Maximum Propeller Diameter:",
+    "options": [
+      "74 inches",
+      "75 inches",
+      "76 inches",
+      "77 inches"
+    ],
+    "correct": 2,
+    "exp": "Diameter maksimum baling-baling Piper Seneca V adalah 76 inci."
+  },
+  {
+    "id": "SENECA-093",
+    "q": "Minimum Propeller Diameter:",
+    "options": [
+      "74 inches",
+      "75 inches",
+      "76 inches",
+      "77 inches"
+    ],
+    "correct": 1,
+    "exp": "Diameter minimum baling-baling yang diizinkan setelah perbaikan adalah 75 inci."
+  },
+  {
+    "id": "SENECA-094",
+    "q": "Turbine Inlet Temperature on Green Arc:",
+    "options": [
+      "1200° F to 1700° F",
+      "1000° F to 1650° F",
+      "1100° F to 1650° F",
+      "1200° F to 1650° F"
+    ],
+    "correct": 3,
+    "exp": "Rentang operasi normal Turbine Inlet Temperature (TIT) pada busur hijau adalah 1200°F hingga 1650°F."
+  },
+  {
+    "id": "SENECA-095",
+    "q": "Oil Pressure on Yellow Arc:",
+    "options": [
+      "10 psi",
+      "30 psi to 80 psi",
+      "100 psi",
+      "10 psi to 30 psi and 80 psi to 100 psi"
+    ],
+    "correct": 3,
+    "exp": "Rentang peringatan (busur kuning) tekanan oli berada pada 10–30 psi (rendah) dan 80–100 psi (tinggi)."
+  },
+  {
+    "id": "SENECA-096",
+    "q": "Maximum Positive Load Factor while flaps up:",
+    "options": [
+      "3.8 G",
+      "2.0 G",
+      "-1.52 G",
+      "-2.0 G"
+    ],
+    "correct": 0,
+    "exp": "Faktor beban positif maksimum saat flaps tertutup (flaps up) adalah +3.8 G."
+  },
+  {
+    "id": "SENECA-097",
+    "q": "Maximum Positive Load Factor while flaps down:",
+    "options": [
+      "3.8 G",
+      "2.0 G",
+      "-1.52 G",
+      "-2.0 G"
+    ],
+    "correct": 1,
+    "exp": "Faktor beban positif maksimum saat flaps diturunkan (flaps down) adalah +2.0 G."
+  },
+  {
+    "id": "SENECA-098",
+    "q": "Maximum Negative Load Factor:",
+    "options": [
+      "3.8 G",
+      "2.0 G",
+      "-1.52 G",
+      "-2.0 G"
+    ],
+    "correct": 2,
+    "exp": "Faktor beban negatif maksimum adalah -1.52 G (manuver negatif dilarang saat flaps down)."
+  },
+  {
+    "id": "SENECA-099",
+    "q": "How many any MFD installed on Piper Seneca V?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0,
+    "exp": "Piper Seneca V G1000 dilengkapi dengan 1 layar Multifunction Display (MFD) di tengah dan 2 PFD."
+  },
+  {
+    "id": "SENECA-100",
+    "q": "At which RPM the propeller will not feather?",
+    "options": [
+      "Below 800 RPM",
+      "Above 800 RPM",
+      "At 1200 RPM",
+      "At 1000 RPM"
+    ],
+    "correct": 0,
+    "exp": "Di bawah 800 RPM, pin pengunci sentrifugal (centrifugal pitch locks) masuk untuk mencegah bilah baling-baling masuk ke posisi feather saat mesin dimatikan di darat."
+  },
+  {
+    "id": "SENECA-101",
+    "q": "What is the make model for Piper Seneca V?",
+    "options": [
+      "PA-28-161",
+      "PA-28-181",
+      "PA-34-220T",
+      "TB-10"
+    ],
+    "correct": 2,
+    "exp": "Kode model resmi Piper Seneca V adalah PA-34-220T."
+  },
+  {
+    "id": "SENECA-102",
+    "q": "What is Engine Model Number for Piper Seneca V?",
+    "options": [
+      "TSIO-360RB",
+      "SIO-360T",
+      "TSIO-240RB",
+      "SIO-240T"
+    ],
+    "correct": 0,
+    "exp": "Nomor model mesin yang digunakan adalah Continental TSIO-360-RB (dan LTSIO-360-RB di kanan)."
+  },
+  {
+    "id": "SENECA-103",
+    "q": "What is Engine Type for Piper Seneca V?",
+    "options": [
+      "Four Cylinders, Direct Drive, Horizontally Opposed, Air Cooled",
+      "Six Cylinders, Direct Drive, Horizontally Opposed, Air Cooled",
+      "Four Cylinders, Direct Drive, Vertically Opposed, Air Cooled",
+      "Six Cylinders, Direct Drive, Vertically Opposed, Air Cooled"
+    ],
+    "correct": 1,
+    "exp": "TSIO-360-RB adalah mesin 6 silinder, direct drive, horizontally opposed, dan berpendingin udara."
+  },
+  {
+    "id": "SENECA-104",
+    "q": "What is Propeller Type for Piper Seneca V?",
+    "options": [
+      "Constant Speed, Pneumatic Activated, Full Feathering",
+      "Variable Speed, Hydraulically Activated, Full Feathering",
+      "Constant Speed, Hydraulically Activated, Half Feathering",
+      "Constant Speed, Hydraulically Activated, Full Feathering"
+    ],
+    "correct": 3,
+    "exp": "Tipe propeller adalah Constant Speed, diaktifkan secara hidrolik (tekanan oli mesin), dan Full Feathering."
+  },
+  {
+    "id": "SENECA-105",
+    "q": "What is Rated HP for Piper Seneca V?",
+    "options": [
+      "180 BHP",
+      "220 BHP",
+      "160 BHP",
+      "360 BHP"
+    ],
+    "correct": 1,
+    "exp": "Setiap mesin menghasilkan daya terukur sebesar 220 BHP (Brake Horsepower)."
+  },
+  {
+    "id": "SENECA-106",
+    "q": "What is Rated Speed (RPM) for Piper Seneca V?",
+    "options": [
+      "2200",
+      "2400",
+      "2600",
+      "2800"
+    ],
+    "correct": 2,
+    "exp": "Kecepatan putar maksimum terukur (rated RPM) adalah 2600 RPM."
+  },
+  {
+    "id": "SENECA-107",
+    "q": "What is Compression Ratio for Piper Seneca V?",
+    "options": [
+      "7.5:1",
+      "8:1",
+      "11:1",
+      "6.5:1"
+    ],
+    "correct": 0,
+    "exp": "Rasio kompresi silinder mesin TSIO-360-RB adalah 7.5:1."
+  },
+  {
+    "id": "SENECA-108",
+    "q": "Fuel Capacity for Piper Seneca V?",
+    "options": [
+      "68 (U.S. gal.)",
+      "44 (U.S. gal.)",
+      "128 (U.S. gal.)",
+      "240 (U.S. gal.)"
+    ],
+    "correct": 2,
+    "exp": "Total kapasitas tangki bahan bakar Piper Seneca V adalah 128 U.S. gallons."
+  },
+  {
+    "id": "SENECA-109",
+    "q": "Oil capacity for Piper Seneca V?",
+    "options": [
+      "6 Quarts",
+      "10 Quarts",
+      "12 Quarts",
+      "8 Quarts"
+    ],
+    "correct": 3,
+    "exp": "Kapasitas oli pada setiap mesin adalah 8 U.S. quarts."
+  },
+  {
+    "id": "SENECA-110",
+    "q": "What is Aviation Grade for Oil Viscosity Below 40⁰F?",
+    "options": [
+      "1027",
+      "1040",
+      "1100",
+      "1065"
+    ],
+    "correct": 3,
+    "exp": "Untuk suhu udara di bawah 40°F, viskositas oli penerbangan yang direkomendasikan adalah SAE 30 / Aviation Grade 1065."
+  },
+  {
+    "id": "SENECA-111",
+    "q": "What is VMCA?",
+    "options": [
+      "Ground minimum control speed with one engine inoperative",
+      "Lowest airspeed at which airplane is controllable with one engine operating at takeoff power & no flaps",
+      "Maximum Landing Gear Operating Speed",
+      "Maximum Landing Gear Extended Speed"
+    ],
+    "correct": 1,
+    "exp": "VMCA adalah kecepatan udara terendah di mana pesawat masih dapat dikendalikan secara lurus saat satu mesin mati mendadak dan mesin lainnya pada daya takeoff penuh."
+  },
+  {
+    "id": "SENECA-112",
+    "q": "TIT stands for?",
+    "options": [
+      "Turbine Inlet Temperature",
+      "Turbine Outlet Temperature",
+      "Torque Inlet Temperature",
+      "Torque Outlet Temperature"
+    ],
+    "correct": 0,
+    "exp": "TIT adalah singkatan dari Turbine Inlet Temperature (suhu gas masuk turbocharger)."
+  },
+  {
+    "id": "SENECA-113",
+    "q": "Maximum Operating Maneuvering Speed (VO) for 4407 lbs.:",
+    "options": [
+      "122 KIAS",
+      "135 KIAS",
+      "128 KIAS",
+      "204 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Pada berat 4,407 lbs, Operating Maneuvering Speed (VO) adalah 135 KIAS."
+  },
+  {
+    "id": "SENECA-114",
+    "q": "One Engine Inoperative Best Rate of Climb Speed (VYSE):",
+    "options": [
+      "66 KIAS",
+      "88 KIAS",
+      "128 KIAS",
+      "135 KIAS"
+    ],
+    "correct": 1,
+    "exp": "VYSE (Blue Line Speed) untuk laju tanjak terbaik satu mesin mati adalah 88 KIAS."
+  },
+  {
+    "id": "SENECA-115",
+    "q": "Air Minimum Control Speed (VMCA):",
+    "options": [
+      "128 KIAS",
+      "88 KIAS",
+      "66 KIAS",
+      "135 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Kecepatan kontrol minimum di udara (VMCA / Red Line) pada Piper Seneca V adalah 66 KIAS."
+  },
+  {
+    "id": "SENECA-116",
+    "q": "Maximum Gear Extended Speed (VLE):",
+    "options": [
+      "135 KIAS",
+      "107 KIAS",
+      "128 KIAS",
+      "204 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Kecepatan maksimum dengan roda pendaratan terkunci di bawah (VLE) adalah 128 KIAS."
+  },
+  {
+    "id": "SENECA-117",
+    "q": "Maximum Cylinder Head Temperature:",
+    "options": [
+      "240⁰C",
+      "460⁰C",
+      "240⁰F",
+      "460⁰F"
+    ],
+    "correct": 3,
+    "exp": "Batas suhu kepala silinder maksimum (CHT) adalah 460°F."
+  },
+  {
+    "id": "SENECA-118",
+    "q": "Maximum Oil Temperature:",
+    "options": [
+      "460⁰C",
+      "460⁰F",
+      "240⁰C",
+      "240⁰F"
+    ],
+    "correct": 3,
+    "exp": "Batas suhu oli maksimum adalah 240°F."
+  },
+  {
+    "id": "SENECA-119",
+    "q": "Minimum Oil Pressure (red line):",
+    "options": [
+      "10 Psi",
+      "50 Psi",
+      "100 Psi",
+      "80 Psi"
+    ],
+    "correct": 0,
+    "exp": "Batas tekanan oli minimum (garis merah bawah) adalah 10 psi."
+  },
+  {
+    "id": "SENECA-120",
+    "q": "Maximum Oil Pressure (red line):",
+    "options": [
+      "10 Psi",
+      "50 Psi",
+      "100 Psi",
+      "80 Psi"
+    ],
+    "correct": 2,
+    "exp": "Batas tekanan oli maksimum (garis merah atas) adalah 100 psi."
+  },
+  {
+    "id": "SENECA-121",
+    "q": "Maximum Turbine Inlet Temperature:",
+    "options": [
+      "1200⁰F",
+      "1650⁰F",
+      "1100⁰F",
+      "1600⁰F"
+    ],
+    "correct": 1,
+    "exp": "Suhu maksimum Turbine Inlet Temperature (TIT) adalah 1650°F."
+  },
+  {
+    "id": "SENECA-122",
+    "q": "Oil Pressure on Green Arc:",
+    "options": [
+      "80 Psi to 100 Psi",
+      "10 Psi to 30 Psi",
+      "10 Psi to 100 Psi",
+      "30 Psi to 80 Psi"
+    ],
+    "correct": 3,
+    "exp": "Tekanan oli operasi normal (busur hijau) berada antara 30 psi hingga 80 psi."
+  },
+  {
+    "id": "SENECA-123",
+    "q": "Usable Fuel for Piper Seneca V:",
+    "options": [
+      "24 U.S. gal.",
+      "6 U.S. gal.",
+      "122 U.S. gal.",
+      "128 U.S. gal"
+    ],
+    "correct": 2,
+    "exp": "Total bahan bakar yang dapat digunakan (usable fuel) adalah 122 U.S. gallons (dari total kapasitas 128 gallons)."
+  },
+  {
+    "id": "SENECA-124",
+    "q": "Unusable Fuel for Piper Seneca V:",
+    "options": [
+      "24 U.S. gal.",
+      "6 U.S. gal.",
+      "122 U.S. gal.",
+      "128 U.S. gal"
+    ],
+    "correct": 1,
+    "exp": "Bahan bakar yang tidak dapat digunakan (unusable fuel) adalah 6 U.S. gallons (3 gallons per sayap)."
+  },
+  {
+    "id": "SENECA-125",
+    "q": "Maximum Ramp Weight:",
+    "options": [
+      "4430 lb",
+      "4407 lb",
+      "2009 lb",
+      "1999 lb"
+    ],
+    "correct": 0,
+    "exp": "Maximum Ramp Weight untuk Piper Seneca V adalah 4,430 lbs."
+  },
+  {
+    "id": "SENECA-126",
+    "q": "Maximum Takeoff Weight:",
+    "options": [
+      "4430 lb",
+      "4407 lb",
+      "2009 lb",
+      "1999 lb"
+    ],
+    "correct": 1,
+    "exp": "Maximum Takeoff Weight untuk Piper Seneca V adalah 4,407 lbs."
+  },
+  {
+    "id": "SENECA-127",
+    "q": "Maximum Weights in Forward Baggage Compartment:",
+    "options": [
+      "10 lb",
+      "45 lb",
+      "100 lb",
+      "1000 lb"
+    ],
+    "correct": 2,
+    "exp": "Batas berat maksimum pada kompartemen bagasi depan (nose baggage) adalah 100 lbs."
+  },
+  {
+    "id": "SENECA-128",
+    "q": "Maximum Weights in Aft Baggage Compartment:",
+    "options": [
+      "10 lb",
+      "45 lb",
+      "1000 lb",
+      "100 lb"
+    ],
+    "correct": 3,
+    "exp": "Batas berat maksimum pada kompartemen bagasi belakang (aft baggage) adalah 100 lbs."
+  },
+  {
+    "id": "SENECA-129",
+    "q": "Maximum number of adult persons on board:",
+    "options": [
+      "2 POB",
+      "4 POB",
+      "6 POB",
+      "8 POB"
+    ],
+    "correct": 2,
+    "exp": "Kapasitas maksimum penumpang dewasa di dalam pesawat (POB) adalah 6 orang."
+  },
+  {
+    "id": "SENECA-130",
+    "q": "Maximum Structural Cruising Speed (VNO):",
+    "options": [
+      "164 KIAS",
+      "204 KIAS",
+      "135 KIAS",
+      "128 KIAS"
+    ],
+    "correct": 0,
+    "exp": "Maximum Structural Cruising Speed (VNO / batas atas busur hijau) adalah 164 KIAS."
+  },
+  {
+    "id": "SENECA-131",
+    "q": "What is maximum altitude for Piper Seneca V if equipped with oxygen?",
+    "options": [
+      "25.000 ft",
+      "10.000 ft",
+      "30.000 ft",
+      "15.000 ft"
+    ],
+    "correct": 0,
+    "exp": "Ketinggian operasi maksimum yang disertifikasi untuk Piper Seneca V adalah 25,000 ft MSL."
+  },
+  {
+    "id": "SENECA-132",
+    "q": "PFD stands for:",
+    "options": [
+      "Primary Flight Directory",
+      "Primary Flight Display",
+      "Pilot Flight Display",
+      "Pilot Flight Directory"
+    ],
+    "correct": 1,
+    "exp": "PFD adalah singkatan dari Primary Flight Display."
+  },
+  {
+    "id": "SENECA-133",
+    "q": "MFD stands for:",
+    "options": [
+      "Multifunction Flight Directory",
+      "Management Flight Display",
+      "Multifunction Flight Display",
+      "Management Flight Directory"
+    ],
+    "correct": 2,
+    "exp": "MFD adalah singkatan dari Multifunction Display."
+  },
+  {
+    "id": "SENECA-134",
+    "q": "AHRS stands for:",
+    "options": [
+      "Altitude Heading Reference Synchronize",
+      "Attitude Hearing Reference System",
+      "Altitude Heading Reference System",
+      "Attitude Heading Reference System"
+    ],
+    "correct": 3,
+    "exp": "AHRS adalah singkatan dari Attitude and Heading Reference System."
+  },
+  {
+    "id": "SENECA-135",
+    "q": "ADC stands for:",
+    "options": [
+      "Attitude Data Computer",
+      "Altitude Data Computer",
+      "Air Data Control",
+      "Air Data Computer"
+    ],
+    "correct": 3,
+    "exp": "ADC adalah singkatan dari Air Data Computer."
+  },
+  {
+    "id": "SENECA-136",
+    "q": "GPS stands for:",
+    "options": [
+      "General Positioning System",
+      "Ground Positioning System",
+      "Global Positioning System",
+      "Global Positioning Synchronize"
+    ],
+    "correct": 2,
+    "exp": "GPS adalah singkatan dari Global Positioning System."
+  },
+  {
+    "id": "SENECA-137",
+    "q": "Weather Information displayed on:",
+    "options": [
+      "PFD",
+      "MFD",
+      "Standby Instrument",
+      "Checklist"
+    ],
+    "correct": 1,
+    "exp": "Informasi radar cuaca / datalink weather ditampilkan pada layar Multifunction Display (MFD)."
+  },
+  {
+    "id": "SENECA-138",
+    "q": "RAIM stands for:",
+    "options": [
+      "Receiver Autonomous Integrity Monitor",
+      "Receiver Altitude Integrity Monitor",
+      "Receiver Attitude Integrity Monitor",
+      "Transceiver Altitude Integrity Monitor"
+    ],
+    "correct": 0,
+    "exp": "RAIM adalah singkatan dari Receiver Autonomous Integrity Monitoring."
+  },
+  {
+    "id": "SENECA-139",
+    "q": "GMA is a component that identified:",
+    "options": [
+      "Magnetometer Unit",
+      "Integrated Avionics Unit",
+      "Air Data Computer",
+      "Audio Panel"
+    ],
+    "correct": 3,
+    "exp": "GMA (Garmin Marker/Audio) adalah unit Audio Panel pada sistem G1000."
+  },
+  {
+    "id": "SENECA-140",
+    "q": "GRS is a component that identified:",
+    "options": [
+      "Audio Panel",
+      "Attitude and Heading Reference System",
+      "Air Data Computer",
+      "Integrated Avionics Unit"
+    ],
+    "correct": 1,
+    "exp": "GRS 77 adalah unit Attitude and Heading Reference System (AHRS)."
+  },
+  {
+    "id": "SENECA-141",
+    "q": "GDC is a component that identified:",
+    "options": [
+      "Magnetometer Unit",
+      "Integrated Avionics Unit",
+      "Air Data Computer",
+      "Audio Panel"
+    ],
+    "correct": 2,
+    "exp": "GDC 74A adalah unit Air Data Computer (ADC)."
+  },
+  {
+    "id": "SENECA-142",
+    "q": "GIA is a component that identified:",
+    "options": [
+      "Audio Panel",
+      "Integrated Avionics Unit",
+      "Magnetometer Unit",
+      "Air Data Computer"
+    ],
+    "correct": 1,
+    "exp": "GIA 63W adalah Integrated Avionics Unit (berisi COM/NAV/GPS)."
+  },
+  {
+    "id": "SENECA-143",
+    "q": "GEA is a component that identified:",
+    "options": [
+      "Magnetometer Unit",
+      "Air Data Computer",
+      "Engine Airframe Interface Unit",
+      "Audio Panel"
+    ],
+    "correct": 2,
+    "exp": "GEA 71 adalah Engine/Airframe Interface Unit."
+  },
+  {
+    "id": "SENECA-144",
+    "q": "GMU is a component that identified:",
+    "options": [
+      "Magnetometer Unit",
+      "Audio Panel",
+      "Engine Airframe Interface Unit",
+      "Air Data Computer"
+    ],
+    "correct": 0,
+    "exp": "GMU 44 adalah unit Magnetometer."
+  },
+  {
+    "id": "SENECA-145",
+    "q": "TSIO-360RB. ‘T’ is for:",
+    "options": [
+      "Torque",
+      "Temperature",
+      "Turbine",
+      "Turbocharger"
+    ],
+    "correct": 3,
+    "exp": "Huruf ‘T’ pada kode mesin Continental TSIO-360-RB menandakan mesin dilengkapi Turbocharger."
+  },
+  {
+    "id": "SENECA-146",
+    "q": "TSIO-360RB. ‘I’ is for:",
+    "options": [
+      "Integrated",
+      "Instrument",
+      "Infected",
+      "Injection"
+    ],
+    "correct": 3,
+    "exp": "Huruf ‘I’ pada TSIO-360-RB menandakan Fuel Injection."
+  },
+  {
+    "id": "SENECA-147",
+    "q": "TSIO-360RB. ‘O’ is for:",
+    "options": [
+      "Overbore Cylinder",
+      "Vertical Cylinder",
+      "Opposed Cylinder",
+      "Outside Cylinder"
+    ],
+    "correct": 2,
+    "exp": "Huruf ‘O’ pada TSIO-360-RB menandakan konfigurasi silinder berlawanan mendatar (Horizontally Opposed)."
+  },
+  {
+    "id": "SENECA-148",
+    "q": "LTSIO-360RB. ‘L’ means:",
+    "options": [
+      "The engine is Lightweight",
+      "Engine position on the left",
+      "Left Hand Rotation Crankshaft",
+      "Low consumption"
+    ],
+    "correct": 2,
+    "exp": "Huruf ‘L’ pada LTSIO-360-RB (mesin kanan) menandakan arah putaran poros engkol ke kiri (Left-hand rotation crankshaft / counter-rotating)."
+  },
+  {
+    "id": "SENECA-149",
+    "q": "For instrument, Piper Seneca V equipped with:",
+    "options": [
+      "Garmin 430",
+      "Garmin G1000",
+      "Garmin GTN 650",
+      "Garmin Fenix 5"
+    ],
+    "correct": 1,
+    "exp": "Kokpit Piper Seneca V dilengkapi rangkaian avionik terintegrasi Garmin G1000."
+  },
+  {
+    "id": "SENECA-150",
+    "q": "How many PFD installed on Piper Seneca V?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "exp": "Piper Seneca V dilengkapi dengan 2 layar Primary Flight Display (untuk Pilot dan Copilot)."
+  }
+]

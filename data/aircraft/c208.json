@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "C208-001",
+    "q": "What is the engine model installed on the Cessna 208B Grand Caravan?",
+    "options": [
+      "Pratt & Whitney PT6A-114A",
+      "Pratt & Whitney PT6A-42",
+      "Garrett TPE331-12",
+      "Continental TSIO-360RB"
+    ],
+    "correct": 0,
+    "exp": "Cessna 208B Grand Caravan menggunakan mesin turboprop Pratt & Whitney Canada PT6A-114A bertenaga 675 SHP."
+  },
+  {
+    "id": "C208-002",
+    "q": "What is the maximum rated shaft horsepower (SHP) of the PT6A-114A engine?",
+    "options": [
+      "600 SHP",
+      "675 SHP",
+      "750 SHP",
+      "850 SHP"
+    ],
+    "correct": 1,
+    "exp": "PT6A-114A menghasilkan daya maksimum 675 SHP pada 1900 RPM propeller."
+  },
+  {
+    "id": "C208-003",
+    "q": "What is the maximum takeoff weight (MTOW) of the standard Cessna 208B Grand Caravan?",
+    "options": [
+      "8,000 lbs",
+      "8,750 lbs",
+      "8,807 lbs",
+      "9,062 lbs"
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan POH Cessna 208B standar, Maximum Takeoff Weight adalah 8,750 lbs (Maximum Ramp Weight 8,785 lbs)."
+  },
+  {
+    "id": "C208-004",
+    "q": "What is the maximum ramp weight of the standard Cessna 208B Grand Caravan?",
+    "options": [
+      "8,750 lbs",
+      "8,785 lbs",
+      "8,500 lbs",
+      "9,062 lbs"
+    ],
+    "correct": 1,
+    "exp": "Maximum Ramp Weight untuk Cessna 208B standar adalah 8,785 lbs (menyediakan 35 lbs untuk taxi dan run-up)."
+  },
+  {
+    "id": "C208-005",
+    "q": "What is the maximum landing weight of the Cessna 208B Grand Caravan?",
+    "options": [
+      "8,500 lbs",
+      "8,750 lbs",
+      "8,000 lbs",
+      "7,800 lbs"
+    ],
+    "correct": 0,
+    "exp": "Maximum Landing Weight untuk Cessna 208B adalah 8,500 lbs."
+  },
+  {
+    "id": "C208-006",
+    "q": "What is the maximum zero fuel weight (MZFW) of the Cessna 208B?",
+    "options": [
+      "7,500 lbs",
+      "8,100 lbs",
+      "8,500 lbs",
+      "8,750 lbs"
+    ],
+    "correct": 1,
+    "exp": "Maximum Zero Fuel Weight pada Cessna 208B standar adalah 8,100 lbs."
+  },
+  {
+    "id": "C208-007",
+    "q": "What is the Never Exceed Speed (VNE) / Maximum Operating Speed (VMO) for the Cessna 208B?",
+    "options": [
+      "165 KIAS",
+      "175 KIAS",
+      "185 KIAS",
+      "195 KIAS"
+    ],
+    "correct": 1,
+    "exp": "VMO (Maximum Operating Speed) untuk Cessna 208B adalah 175 KIAS."
+  },
+  {
+    "id": "C208-008",
+    "q": "What is the Maximum Flaps Extended Speed (VFE) for 10° flaps on the Cessna 208B?",
+    "options": [
+      "175 KIAS",
+      "150 KIAS",
+      "125 KIAS",
+      "115 KIAS"
+    ],
+    "correct": 0,
+    "exp": "Pada posisi flaps 10° (Approach), kecepatan maksimum ekstensi flaps (VFE) adalah 175 KIAS."
+  },
+  {
+    "id": "C208-009",
+    "q": "What is the Maximum Flaps Extended Speed (VFE) for 20° flaps on the Cessna 208B?",
+    "options": [
+      "175 KIAS",
+      "150 KIAS",
+      "125 KIAS",
+      "115 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Pada posisi flaps 20°, kecepatan maksimum ekstensi flaps (VFE) adalah 150 KIAS."
+  },
+  {
+    "id": "C208-010",
+    "q": "What is the Maximum Flaps Extended Speed (VFE) for full flaps (30°) on the Cessna 208B?",
+    "options": [
+      "175 KIAS",
+      "150 KIAS",
+      "125 KIAS",
+      "115 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Pada posisi flaps penuh 30° (Land), kecepatan maksimum yang diizinkan adalah 125 KIAS."
+  },
+  {
+    "id": "C208-011",
+    "q": "What is the Maneuvering Speed (VA) at 8,750 lbs on the Cessna 208B?",
+    "options": [
+      "148 KIAS",
+      "137 KIAS",
+      "125 KIAS",
+      "112 KIAS"
+    ],
+    "correct": 0,
+    "exp": "Pada berat maksimum 8,750 lbs, Maneuvering Speed (VA) adalah 148 KIAS (berkurang seiring berkurangnya berat pesawat)."
+  },
+  {
+    "id": "C208-012",
+    "q": "What is the maximum operating altitude for the Cessna 208B?",
+    "options": [
+      "20,000 ft",
+      "25,000 ft",
+      "28,000 ft",
+      "30,000 ft"
+    ],
+    "correct": 1,
+    "exp": "Ketinggian operasi maksimum yang disertifikasi untuk Cessna 208B adalah 25,000 ft MSL."
+  },
+  {
+    "id": "C208-013",
+    "q": "What is the maximum takeoff and landing tailwind component limit on the Cessna 208B?",
+    "options": [
+      "5 knots",
+      "10 knots",
+      "15 knots",
+      "20 knots"
+    ],
+    "correct": 1,
+    "exp": "Batas maksimum komponen angin ekor (tailwind) saat lepas landas dan mendarat adalah 10 knots."
+  },
+  {
+    "id": "C208-014",
+    "q": "What is the maximum demonstrated crosswind velocity for the Cessna 208B?",
+    "options": [
+      "15 knots",
+      "20 knots",
+      "25 knots",
+      "30 knots"
+    ],
+    "correct": 1,
+    "exp": "Maximum demonstrated crosswind pada Cessna 208B adalah 20 knots."
+  },
+  {
+    "id": "C208-015",
+    "q": "What is the total fuel capacity of the Cessna 208B Grand Caravan?",
+    "options": [
+      "332.0 U.S. gallons",
+      "335.6 U.S. gallons",
+      "320.0 U.S. gallons",
+      "350.0 U.S. gallons"
+    ],
+    "correct": 1,
+    "exp": "Total kapasitas bahan bakar pada dua tangki sayap Cessna 208B adalah 335.6 U.S. gallons."
+  },
+  {
+    "id": "C208-016",
+    "q": "What is the total usable fuel quantity on the Cessna 208B?",
+    "options": [
+      "332.0 U.S. gallons",
+      "335.6 U.S. gallons",
+      "325.0 U.S. gallons",
+      "318.0 U.S. gallons"
+    ],
+    "correct": 0,
+    "exp": "Total bahan bakar yang dapat digunakan (usable fuel) adalah 332.0 U.S. gallons (166 gal per sayap), sedangkan 3.6 gal adalah unusable fuel."
+  },
+  {
+    "id": "C208-017",
+    "q": "What is the maximum allowable fuel imbalance between the left and right wing tanks on the Cessna 208B?",
+    "options": [
+      "100 lbs",
+      "150 lbs",
+      "200 lbs",
+      "300 lbs"
+    ],
+    "correct": 2,
+    "exp": "Ketidakseimbangan bahan bakar maksimum antara tangki kiri dan kanan yang diizinkan adalah 200 lbs."
+  },
+  {
+    "id": "C208-018",
+    "q": "What is the purpose of the Fuel Reservoir Tank located under the cabin floor?",
+    "options": [
+      "To store extra cruise fuel",
+      "To provide a constant head of fuel to the engine-driven fuel pump and house the boost pump and low-fuel float switch",
+      "To cool the engine oil",
+      "To collect water drain from wings"
+    ],
+    "correct": 1,
+    "exp": "Reservoir tank menampung bahan bakar dari kedua sayap sebelum dipompa ke mesin dan dilengkapi electric boost pump serta sensor low fuel."
+  },
+  {
+    "id": "C208-019",
+    "q": "When does the 'FUEL SELECT OFF' annunciator illuminate?",
+    "options": [
+      "When one fuel tank selector is turned OFF",
+      "When both left and right fuel tank selectors are turned OFF, or when the fuel shutoff valve is pulled",
+      "When fuel quantity drops below 25 gallons",
+      "When boost pump fails"
+    ],
+    "correct": 1,
+    "exp": "Peringatan merah FUEL SELECT OFF menyala jika kedua selector tangki ditutup atau emergency fuel shutoff firewall valve ditarik."
+  },
+  {
+    "id": "C208-020",
+    "q": "When does the 'RSVR FUEL LOW' warning annunciator illuminate?",
+    "options": [
+      "When reservoir tank quantity drops below approximately half full (around 1.75 gallons)",
+      "When wing tanks are empty",
+      "When boost pump is OFF",
+      "When fuel filter is clogged"
+    ],
+    "correct": 0,
+    "exp": "Peringatan merah RSVR FUEL LOW menyala ketika level bahan bakar di tangki reservoir turun di bawah sekitar setengah penuh."
+  },
+  {
+    "id": "C208-021",
+    "q": "What is the function of the Auxiliary Fuel Boost Pump on the Cessna 208B?",
+    "options": [
+      "Used only during engine start",
+      "Provides fuel pressure for starting, prevents vapor lock at high altitude, and backs up the engine-driven low-pressure pump",
+      "Transfers fuel between wing tanks",
+      "Drains water from the fuel system"
+    ],
+    "correct": 1,
+    "exp": "Electric auxiliary boost pump digunakan saat engine start, serta otomatis menyala (jika pada posisi NORM) apabila tekanan pompa bahan bakar mesin turun."
+  },
+  {
+    "id": "C208-022",
+    "q": "What is the primary aircraft electrical system voltage on the Cessna 208B?",
+    "options": [
+      "12 VDC",
+      "24 VDC battery / 28 VDC nominal system",
+      "115 VAC",
+      "48 VDC"
+    ],
+    "correct": 1,
+    "exp": "Cessna 208B menggunakan sistem kelistrikan DC 28-volt dengan baterai utama 24-volt dan starter-generator 200-ampere (atau 300A)."
+  },
+  {
+    "id": "C208-023",
+    "q": "What is the rated output of the standard Starter-Generator on the Cessna 208B?",
+    "options": [
+      "100 Amps",
+      "150 Amps",
+      "200 Amps",
+      "300 Amps"
+    ],
+    "correct": 2,
+    "exp": "Starter-generator standar menghasilkan arus hingga 200 Amps (300 Amps pada konfigurasi opsi tertentu/EX)."
+  },
+  {
+    "id": "C208-024",
+    "q": "What is the maximum continuous load limit on the Standby Alternator in flight?",
+    "options": [
+      "50 Amps",
+      "75 Amps",
+      "95 Amps",
+      "120 Amps"
+    ],
+    "correct": 1,
+    "exp": "Standby alternator pada Cessna 208B memiliki kapasitas maksimum 75 Amps di udara (dan lebih rendah di darat pada idle)."
+  },
+  {
+    "id": "C208-025",
+    "q": "What is the starter duty cycle limitation for the PT6A-114A starter-generator?",
+    "options": [
+      "30 sec ON, 1 min OFF; 30 sec ON, 1 min OFF; 30 sec ON, 30 min OFF",
+      "40 sec ON, 1 min OFF; 40 sec ON, 1 min OFF; 40 sec ON, 30 min OFF",
+      "1 min ON, 1 min OFF continuously",
+      "20 sec ON, 5 min OFF"
+    ],
+    "correct": 1,
+    "exp": "Batas siklus kerja starter PT6A-114A adalah 40 detik ON, 1 menit OFF; 40 detik ON, 1 menit OFF; 40 detik ON, lalu pendinginan 30 menit."
+  },
+  {
+    "id": "C208-026",
+    "q": "What is the maximum allowable Interstage Turbine Temperature (ITT) during engine start?",
+    "options": [
+      "765°C",
+      "805°C",
+      "1,090°C (for max 2 seconds)",
+      "850°C"
+    ],
+    "correct": 2,
+    "exp": "Batas maksimum ITT sesaat saat starting adalah 1,090°C selama maksimal 2 detik."
+  },
+  {
+    "id": "C208-027",
+    "q": "What is the maximum continuous ITT limit for Takeoff and Maximum Continuous Power?",
+    "options": [
+      "740°C",
+      "765°C",
+      "805°C",
+      "850°C"
+    ],
+    "correct": 2,
+    "exp": "Batas maksimum ITT untuk Takeoff dan Maximum Continuous pada PT6A-114A adalah 805°C (Max Cruise 765°C)."
+  },
+  {
+    "id": "C208-028",
+    "q": "What is the maximum permissible Torque limit on the PT6A-114A at 1900 RPM?",
+    "options": [
+      "1,750 ft-lbs",
+      "1,865 ft-lbs",
+      "1,970 ft-lbs",
+      "2,000 ft-lbs"
+    ],
+    "correct": 1,
+    "exp": "Pada 1900 RPM, torsi maksimum yang diizinkan untuk menghasilkan 675 SHP adalah 1,865 ft-lbs."
+  },
+  {
+    "id": "C208-029",
+    "q": "What is the maximum allowable Gas Generator Speed (Ng) on the PT6A-114A?",
+    "options": [
+      "100.0%",
+      "101.6%",
+      "104.0%",
+      "98.5%"
+    ],
+    "correct": 1,
+    "exp": "Batas maksimum kecepatan putar kompresor/gas generator (Ng) adalah 101.6% (38,100 RPM)."
+  },
+  {
+    "id": "C208-030",
+    "q": "What is the normal operating Propeller RPM (Np) range for Takeoff and Maximum Continuous?",
+    "options": [
+      "1600 - 1900 RPM",
+      "1750 - 1900 RPM",
+      "1900 RPM",
+      "2000 RPM"
+    ],
+    "correct": 2,
+    "exp": "Kecepatan putar propeller maksimum untuk takeoff adalah 1900 RPM (rentang operasi normal 1600–1900 RPM)."
+  },
+  {
+    "id": "C208-031",
+    "q": "What is the minimum Ng RPM required before introducing fuel during a normal battery start?",
+    "options": [
+      "10% Ng",
+      "12% Ng",
+      "15% Ng",
+      "20% Ng"
+    ],
+    "correct": 1,
+    "exp": "Pada battery start, tunggu hingga Ng stabil di atas minimum 12% (disarankan 13–15% atau lebih) sebelum memindahkan fuel condition lever ke LOW IDLE."
+  },
+  {
+    "id": "C208-032",
+    "q": "How many compressor stages does the PT6A-114A engine have?",
+    "options": [
+      "2 axial, 1 centrifugal",
+      "3 axial, 1 centrifugal",
+      "4 axial, 1 centrifugal",
+      "1 centrifugal only"
+    ],
+    "correct": 1,
+    "exp": "Kompresor PT6A-114A terdiri dari 3 tingkat axial dan 1 tingkat centrifugal."
+  },
+  {
+    "id": "C208-033",
+    "q": "What type of turbine configuration is used in the PT6A-114A engine?",
+    "options": [
+      "Single-shaft fixed turbine",
+      "Reverse-flow, free-turbine (1 compressor turbine and 1 independent power turbine)",
+      "2 compressor turbines and 2 power turbines",
+      "Direct-drive axial turbine"
+    ],
+    "correct": 1,
+    "exp": "PT6A adalah mesin reverse-flow free-turbine di mana compressor turbine dan power turbine tidak terhubung secara mekanis."
+  },
+  {
+    "id": "C208-034",
+    "q": "What is the purpose of the Inertial Separator on the Cessna 208B?",
+    "options": [
+      "To increase ram air pressure at high altitude",
+      "To deflect moisture, ice particles, and foreign objects away from the engine compressor inlet",
+      "To cool the engine oil",
+      "To regulate cabin bleed air"
+    ],
+    "correct": 1,
+    "exp": "Inertial separator membelokkan aliran udara masuk sehingga partikel air, es, atau debu terlempar keluar melalui bypass duct dan tidak masuk ke kompresor."
+  },
+  {
+    "id": "C208-035",
+    "q": "When should the Inertial Separator be placed in the BYPASS position?",
+    "options": [
+      "Only above 15,000 ft",
+      "During ground operations on unpaved/dusty runways, visible moisture at +5°C or below, and in icing conditions",
+      "Only during cruise in clear air",
+      "Never during takeoff"
+    ],
+    "correct": 1,
+    "exp": "Inertial separator wajib pada posisi BYPASS saat beroperasi di landasan berdebu/kerikil, dalam kelembapan terlihat pada suhu +5°C ke bawah, atau kondisi icing."
+  },
+  {
+    "id": "C208-036",
+    "q": "What is the normal engine oil pressure range during flight at Ng above 72%?",
+    "options": [
+      "40 - 60 psi",
+      "60 - 85 psi",
+      "85 - 105 psi",
+      "105 - 120 psi"
+    ],
+    "correct": 2,
+    "exp": "Tekanan oli normal PT6A-114A pada putaran operasi di atas 72% Ng adalah 85 hingga 105 psi."
+  },
+  {
+    "id": "C208-037",
+    "q": "What is the minimum engine oil pressure at low idle (Ng < 72%)?",
+    "options": [
+      "40 psi",
+      "60 psi",
+      "85 psi",
+      "25 psi"
+    ],
+    "correct": 1,
+    "exp": "Tekanan oli minimum yang diizinkan pada putaran rendah (low idle) adalah 60 psi."
+  },
+  {
+    "id": "C208-038",
+    "q": "What is the operating oil temperature range on the Cessna 208B?",
+    "options": [
+      "0°C to 99°C (104°C max transient)",
+      "-40°C to 99°C",
+      "10°C to 85°C",
+      "20°C to 110°C"
+    ],
+    "correct": 0,
+    "exp": "Suhu oli operasi normal berada antara 0°C hingga 99°C (batas maksimum sesaat 104°C)."
+  },
+  {
+    "id": "C208-039",
+    "q": "What happens if the primary propeller governor fails in flight?",
+    "options": [
+      "The propeller immediately feathers",
+      "The overspeed governor limits propeller RPM to approximately 1980 - 2010 RPM",
+      "The engine shuts down automatically",
+      "Propeller pitch locks in reverse"
+    ],
+    "correct": 1,
+    "exp": "Overspeed governor akan mengambil alih pembatasan putaran baling-baling sekitar 1980–2010 RPM jika primary governor gagal."
+  },
+  {
+    "id": "C208-040",
+    "q": "What is the function of the Beta Range during propeller operation?",
+    "options": [
+      "To increase cruise speed",
+      "Allows direct control of propeller blade angle by the power lever for taxiing and braking",
+      "To feather the propeller in flight",
+      "To synchronize dual engines"
+    ],
+    "correct": 1,
+    "exp": "Pada rentang Beta (di belakang flight idle), pergerakan power lever secara langsung mengatur sudut bilah baling-baling untuk mengontrol kecepatan taxi dan perlambatan."
+  },
+  {
+    "id": "C208-041",
+    "q": "When does the 'BETA' annunciator light illuminate?",
+    "options": [
+      "Whenever the power lever is moved into the reverse range only",
+      "When the propeller blades move into the Beta or Reverse pitch angle",
+      "When the overspeed governor activates",
+      "When oil pressure drops below 60 psi"
+    ],
+    "correct": 1,
+    "exp": "Lampu hijau BETA menyala ketika sudut bilah propeller memasuki rentang Beta maupun Reverse."
+  },
+  {
+    "id": "C208-042",
+    "q": "What prevents accidental movement of the Power Lever into Beta/Reverse range in flight?",
+    "options": [
+      "A mechanical gate/detent requiring the pilot to lift the power lever over the Flight Idle stop",
+      "An electrical solenoid locked by weight-on-wheels",
+      "The fuel condition lever",
+      "The flap position switch"
+    ],
+    "correct": 0,
+    "exp": "Terdapat mechanical gate pada posisi Flight Idle; pilot harus mengangkat tuas power lever untuk melewati batas menuju Beta/Reverse."
+  },
+  {
+    "id": "C208-043",
+    "q": "How is the propeller feathered on the Cessna 208B?",
+    "options": [
+      "By pulling the Power Lever full aft",
+      "By pulling the Propeller Control Lever full aft into the FEATHER detent (and/or pulling Fuel Condition Lever to CUTOFF)",
+      "By turning off the generator",
+      "By pressing the feather button"
+    ],
+    "correct": 1,
+    "exp": "Menarik Propeller Control Lever penuh ke belakang melewati detent FEATHER membuang tekanan oli governor sehingga pegas dan counterweight memutar bilah ke posisi feather."
+  },
+  {
+    "id": "C208-044",
+    "q": "What is the approximate best glide speed (clean configuration) at 8,750 lbs on the Cessna 208B?",
+    "options": [
+      "75 KIAS",
+      "85 KIAS",
+      "95 KIAS",
+      "110 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Kecepatan meluncur terbaik (Best Glide Speed) pada berat maksimum 8,750 lbs dengan flaps up dan propeller feathered adalah 95 KIAS."
+  },
+  {
+    "id": "C208-045",
+    "q": "What is the best rate-of-climb speed (Vy) at sea level and 8,750 lbs?",
+    "options": [
+      "87 KIAS",
+      "95 KIAS",
+      "104 KIAS",
+      "115 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Vy (Best Rate of Climb Speed) pada permukaan laut dan berat maksimum adalah 104 KIAS (Vx adalah 87 KIAS)."
+  },
+  {
+    "id": "C208-046",
+    "q": "What is the best angle-of-climb speed (Vx) at sea level and 8,750 lbs?",
+    "options": [
+      "75 KIAS",
+      "87 KIAS",
+      "95 KIAS",
+      "104 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Vx (Best Angle of Climb Speed) pada permukaan laut adalah 87 KIAS."
+  },
+  {
+    "id": "C208-047",
+    "q": "How are the wing flaps actuated on the Cessna 208B?",
+    "options": [
+      "Hydraulically",
+      "Electrically by a 28-VDC flap motor driving jackscrews",
+      "Pneumatically",
+      "Manually via mechanical lever"
+    ],
+    "correct": 1,
+    "exp": "Flaps digerakkan oleh motor listrik 28 VDC melalui sistem kabel dan jackscrew."
+  },
+  {
+    "id": "C208-048",
+    "q": "What happens if a flap asymmetry occurs during flap extension or retraction?",
+    "options": [
+      "Nothing, flaps continue moving",
+      "The standby flap motor takes over automatically",
+      "A flap asymmetry sensing system interrupts power to the primary flap motor",
+      "The ailerons automatically compensate"
+    ],
+    "correct": 2,
+    "exp": "Sistem proteksi asimetri flaps memutus suplai listrik ke motor utama jika perbedaan posisi flaps kiri dan kanan melebihi batas."
+  },
+  {
+    "id": "C208-049",
+    "q": "How is roll control achieved on the Cessna 208B?",
+    "options": [
+      "Ailerons only",
+      "Spoilers only",
+      "Conventional ailerons assisted by slot-lip spoilers on each wing",
+      "Differential stabilator"
+    ],
+    "correct": 2,
+    "exp": "Kontrol roll menggunakan kombinasi aileron konvensional dan slot-lip spoilers yang terpasang di depan outboard flaps untuk meningkatkan efektivitas roll pada kecepatan rendah."
+  },
+  {
+    "id": "C208-050",
+    "q": "How is cabin heating provided on the Cessna 208B?",
+    "options": [
+      "Electric resistance heaters",
+      "A combustion heater burning jet fuel",
+      "Engine compressor bleed air mixed with ambient air",
+      "Exhaust shroud heat exchanger"
+    ],
+    "correct": 2,
+    "exp": "Pemanas kabin menggunakan compressor bleed air panas yang dicampur dengan udara luar melalui mixing valve."
+  },
+  {
+    "id": "C208-051",
+    "q": "What should the pilot do immediately if the 'BLEED AIR O'HEAT' warning annunciator illuminates?",
+    "options": [
+      "Increase engine power",
+      "Turn the BLEED AIR HEAT switch to OFF",
+      "Open the inertial separator",
+      "Turn off the standby alternator"
+    ],
+    "correct": 1,
+    "exp": "Jika suhu bleed air terlalu panas dan menyalakan peringatan BLEED AIR O'HEAT, segera matikan sakelar BLEED AIR HEAT ke posisi OFF."
+  },
+  {
+    "id": "C208-052",
+    "q": "What type of landing gear is installed on the Cessna 208B Grand Caravan?",
+    "options": [
+      "Retractable tricycle gear",
+      "Fixed tricycle gear with tubular spring steel main gear legs and an oleo-pneumatic nose strut",
+      "Tailwheel gear",
+      "Hydraulic retractable gear"
+    ],
+    "correct": 1,
+    "exp": "Cessna 208B menggunakan roda pendaratan tetap (fixed tricycle gear) dengan main gear pegas baja tubular dan nose gear oleo-pneumatic."
+  },
+  {
+    "id": "C208-053",
+    "q": "How is nosewheel steering accomplished on the Cessna 208B?",
+    "options": [
+      "Hydraulically via tiller",
+      "Mechanically through rudder pedal linkage (up to 15° either side, and up to 50° via differential braking)",
+      "Electrically via servo",
+      "Free-castering only"
+    ],
+    "correct": 1,
+    "exp": "Roda hidung terhubung langsung ke pedal rudder melalui pegas kemudi (hingga ±15° dengan pedal, dan hingga ±50° dengan bantuan differential braking)."
+  },
+  {
+    "id": "C208-054",
+    "q": "What is the pitot-static system configuration on a Garmin G1000 equipped Cessna 208B?",
+    "options": [
+      "Single pitot tube and single static port",
+      "Dual heated pitot tubes and dual static ports (one set for Pilot ADC, one set for Copilot/Standby)",
+      "Unheated pitot tube",
+      "Pitot tube on the vertical stabilizer"
+    ],
+    "correct": 1,
+    "exp": "C208B G1000 dilengkapi dua pitot tube berpemanas (kiri & kanan) serta port statis terpisah untuk sistem PFD1, PFD2, dan instrumen cadangan."
+  },
+  {
+    "id": "C208-055",
+    "q": "When does the 'STALL HEAT' or 'PITOT HEAT' caution annunciator illuminate?",
+    "options": [
+      "Whenever pitot heat is turned ON",
+      "When the pitot/stall heat switch is OFF, or when a heater element fails while switched ON",
+      "Only on the ground",
+      "When outside air temperature is above 20°C"
+    ],
+    "correct": 1,
+    "exp": "Annunciator menyala sebagai pengingat bila sakelar pemanas belum dinyalakan atau jika terjadi kegagalan elemen pemanas saat dinyalakan."
+  },
+  {
+    "id": "C208-056",
+    "q": "In the Garmin G1000 avionics suite on the C208B, what does the GIA 63W unit do?",
+    "options": [
+      "Measures magnetic heading only",
+      "Integrated Avionics Unit housing VHF Com/Nav, GPS/WAAS receiver, and flight director/system processing",
+      "Controls cabin pressurization",
+      "Measures fuel flow"
+    ],
+    "correct": 1,
+    "exp": "GIA 63W (Garmin Integrated Avionics) adalah unit pemroses utama yang berisi radio VHF COM/NAV, GPS/WAAS, serta pemrosesan data avionik."
+  },
+  {
+    "id": "C208-057",
+    "q": "What does the GEA 71 unit do in the Garmin G1000 system?",
+    "options": [
+      "Provides attitude and heading data",
+      "Engine/Airframe Unit that receives and processes engine parameters, fuel quantity, and airframe sensor signals",
+      "Displays weather radar",
+      "Provides audio panel functions"
+    ],
+    "correct": 1,
+    "exp": "GEA 71 mengumpulkan seluruh sinyal sensor mesin (ITT, Torque, Ng, Np, Oil) dan sistem rangka pesawat untuk ditampilkan pada EIS di MFD."
+  },
+  {
+    "id": "C208-058",
+    "q": "What happens in the Garmin G1000 system if the MFD fails in flight?",
+    "options": [
+      "All engine instruments are lost",
+      "The system automatically enters Reversionary Mode (or can be manually selected via red DISPLAY BACKUP button), displaying EIS and MFD pages on the PFD",
+      "The autopilot disconnects permanently",
+      "The GPS stops working"
+    ],
+    "correct": 1,
+    "exp": "Saat MFD gagal atau tombol merah DISPLAY BACKUP ditekan, PFD otomatis masuk ke Reversionary Mode yang menampilkan Engine Indication System (EIS) bersama instrumen terbang utama."
+  },
+  {
+    "id": "C208-059",
+    "q": "What is the function of the Ignition Switch when placed in the 'NORM' position?",
+    "options": [
+      "Igniters fire continuously throughout flight",
+      "Igniters operate automatically during engine start and whenever auto-ignition is triggered by low torque/power loss",
+      "Igniters are completely disabled",
+      "Igniters fire only in reverse thrust"
+    ],
+    "correct": 1,
+    "exp": "Pada posisi NORM, igniter menyala otomatis saat proses start dan dapat aktif otomatis untuk mencegah flameout pada kondisi tertentu."
+  },
+  {
+    "id": "C208-060",
+    "q": "What is the maximum allowable tailwind for starting the PT6A-114A engine?",
+    "options": [
+      "No limit",
+      "10 knots (or point aircraft into wind if tailpipe temperature rises rapidly)",
+      "25 knots",
+      "5 knots"
+    ],
+    "correct": 1,
+    "exp": "Angin belakang kencang saat start dapat menghambat aliran udara masuk dan memicu hot start; arahkan hidung pesawat menghadap angin bila angin kencang."
+  },
+  {
+    "id": "C208-061",
+    "q": "During an engine fire in flight on the Cessna 208B, what is the immediate memory action?",
+    "options": [
+      "Increase power to blow out the fire",
+      "Power Lever IDLE, Propeller FEATHER, Fuel Condition Lever CUTOFF, Fuel Tank Selectors OFF, Firewall Fuel Shutoff PULL",
+      "Turn on Bleed Air Heat",
+      "Deploy flaps to 30°"
+    ],
+    "correct": 1,
+    "exp": "Prosedur darurat Engine Fire in Flight: Power Lever IDLE, Prop FEATHER, Condition Lever CUTOFF, Fuel Selectors OFF, Firewall Shutoff PULL, dan matikan sistem kelistrikan non-esensial."
+  },
+  {
+    "id": "C208-062",
+    "q": "What is the normal voltage indication on the bus when the Starter-Generator is online?",
+    "options": [
+      "24.0 volts",
+      "28.0 to 28.5 volts",
+      "32.0 volts",
+      "14.0 volts"
+    ],
+    "correct": 1,
+    "exp": "Saat starter-generator beroperasi normal, tegangan bus utama diatur pada 28.0 hingga 28.5 VDC."
+  },
+  {
+    "id": "C208-063",
+    "q": "Why must the Fuel Condition Lever be kept in CUTOFF until Ng reaches at least 12% during start?",
+    "options": [
+      "To save battery power",
+      "To ensure sufficient airflow through the combustion chamber so fuel burns coolly without exceeding ITT limits (preventing hot start)",
+      "To pressurize the hydraulic brakes",
+      "To warm up the oil"
+    ],
+    "correct": 1,
+    "exp": "Aliran udara kompresor yang cukup sebelum penyemprotan bahan bakar sangat penting agar suhu pembakaran tetap terkendali dan mencegah hot start."
+  },
+  {
+    "id": "C208-064",
+    "q": "What is the maximum speed with the cargo pod installed on the Cessna 208B?",
+    "options": [
+      "150 KIAS",
+      "165 KIAS",
+      "175 KIAS (VMO remains 175 KIAS)",
+      "140 KIAS"
+    ],
+    "correct": 2,
+    "exp": "VMO Cessna 208B tetap 175 KIAS baik dengan maupun tanpa cargo pod terpasang."
+  },
+  {
+    "id": "C208-065",
+    "q": "What is the purpose of the Chip Detector on the PT6A-114A engine?",
+    "options": [
+      "Detects ice on the propeller",
+      "Detects ferrous metal particles in the engine oil and illuminates the 'CHIP DETECT' caution annunciator",
+      "Measures fuel contamination",
+      "Monitors exhaust gas temperature"
+    ],
+    "correct": 1,
+    "exp": "Magnetic chip detector mendeteksi serpihan logam di dalam sistem pelumas mesin/reduction gearbox dan menyalakan peringatan CHIP DETECT."
+  },
+  {
+    "id": "C208-066",
+    "q": "If the 'CHIP DETECT' annunciator illuminates in flight, what is the recommended pilot action?",
+    "options": [
+      "Shut down the engine immediately over any terrain",
+      "Monitor engine instruments closely (oil pressure, oil temp, torque, ITT) and land as soon as practicable",
+      "Increase power to maximum",
+      "Turn off the generator"
+    ],
+    "correct": 1,
+    "exp": "Jika CHIP DETECT menyala tanpa indikasi kerusakan mesin lain, pantau parameter oli/mesin secara ketat dan mendarat sesegera mungkin (land as soon as practicable)."
+  },
+  {
+    "id": "C208-067",
+    "q": "What is the minimum battery voltage required prior to initiating a battery start?",
+    "options": [
+      "18 volts",
+      "20 volts",
+      "24 volts",
+      "28 volts"
+    ],
+    "correct": 2,
+    "exp": "Tegangan baterai minimum sebelum memulai battery start adalah 24 VDC untuk memastikan putaran starter cukup cepat."
+  },
+  {
+    "id": "C208-068",
+    "q": "Where is the Emergency Power Lever located and what is its function?",
+    "options": [
+      "On the overhead panel; controls cabin lights",
+      "To the right of the Power Lever; bypasses the pneumatic section of the FCU to meter fuel manually in case of FCU pneumatic failure",
+      "Under the pilot seat; extends flaps",
+      "On the left sidewall; controls trim"
+    ],
+    "correct": 1,
+    "exp": "Emergency Power Lever berada di sebelah kanan Power Lever dan berfungsi mengatur aliran bahan bakar secara manual jika terjadi kegagalan sistem pneumatik Fuel Control Unit (FCU)."
+  },
+  {
+    "id": "C208-069",
+    "q": "When using the Emergency Power Lever, why must the pilot advance it very slowly and carefully?",
+    "options": [
+      "It directly meters fuel without automatic acceleration scheduling, which can easily cause compressor stall or ITT over-temperature",
+      "It controls the rudder trim",
+      "It disconnects the battery",
+      "It feathers the propeller"
+    ],
+    "correct": 0,
+    "exp": "Karena Emergency Power Lever melewati pembatas otomatis FCU, gerakan yang terlalu cepat dapat menyebabkan lonjakan bahan bakar, ITT over-temp, atau compressor stall."
+  },
+  {
+    "id": "C208-070",
+    "q": "What is the maximum baggage weight allowed in the nose/forward cabin area or cargo pod zones?",
+    "options": [
+      "Strictly governed by the Weight & Balance loading graph and zone placards",
+      "Unlimited as long as total weight is under 8,750 lbs",
+      "500 lbs maximum total",
+      "100 lbs maximum"
+    ],
+    "correct": 0,
+    "exp": "Pemuatan kargo wajib mematuhi batas beban lantai dan kompartemen cargo pod sesuai POH Section 6 (Weight & Balance) agar CG tetap dalam amplop aman."
+  },
+  {
+    "id": "C208-071",
+    "q": "What is the stall speed (VSO) in landing configuration (flaps 30°, power idle) at 8,750 lbs?",
+    "options": [
+      "55 KIAS",
+      "61 KIAS",
+      "70 KIAS",
+      "78 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Pada berat maksimum 8,750 lbs dengan flaps 30° dan daya idle, kecepatan stall (VSO) adalah sekitar 61 KIAS (VS1 clean sekitar 74 KIAS)."
+  },
+  {
+    "id": "C208-072",
+    "q": "What is the function of the rudder-aileron interconnect system on the Cessna 208B?",
+    "options": [
+      "Prevents rudder movement in flight",
+      "Applies automatic rudder deflection when ailerons are deflected to counteract adverse yaw",
+      "Locks the nosewheel in flight",
+      "Controls pitch trim"
+    ],
+    "correct": 1,
+    "exp": "Sistem pegas interkoneksi aileron-rudder membantu mengimbangi adverse yaw secara otomatis saat pilot membelokkan aileron."
+  },
+  {
+    "id": "C208-073",
+    "q": "How is pitch trim controlled on the Cessna 208B?",
+    "options": [
+      "Manual trim wheel only",
+      "Dual-switch electric pitch trim on the control yoke plus a manual pitch trim wheel on the pedestal",
+      "Hydraulic actuator only",
+      "Automatic Mach trim only"
+    ],
+    "correct": 1,
+    "exp": "Pitch trim dapat dioperasikan secara elektrik melalui sakelar terpisah (split switch) di yoke maupun secara manual melalui roda trim di pedestal."
+  },
+  {
+    "id": "C208-074",
+    "q": "What is the minimum flight crew required for the Cessna 208B Grand Caravan under standard certification?",
+    "options": [
+      "One pilot",
+      "Two pilots",
+      "One pilot and one flight engineer",
+      "Two pilots for VFR only"
+    ],
+    "correct": 0,
+    "exp": "Cessna 208B disertifikasi untuk operasi satu pilot (Single Pilot) sesuai AFM/POH."
+  },
+  {
+    "id": "C208-075",
+    "q": "What happens when the 'FUEL BOOST' switch is in the 'NORM' position?",
+    "options": [
+      "The boost pump runs continuously at all times",
+      "The boost pump is armed and automatically turns ON if low fuel pressure is sensed, and turns ON during engine start",
+      "The boost pump is completely OFF",
+      "The boost pump runs only on the ground"
+    ],
+    "correct": 1,
+    "exp": "Pada posisi NORM, pompa penguat bahan bakar dalam keadaan siap (armed) dan menyala otomatis bila tekanan bahan bakar mesin turun atau saat starting."
+  },
+  {
+    "id": "C208-076",
+    "q": "What is the purpose of the Firewall Fuel Shutoff Valve?",
+    "options": [
+      "Selects between left and right wing tanks",
+      "Shuts off all fuel flow forward of the firewall in the event of an engine fire or emergency landing",
+      "Drains water from the reservoir",
+      "Increases fuel pressure for takeoff"
+    ],
+    "correct": 1,
+    "exp": "Firewall Fuel Shutoff Valve memutus seluruh aliran bahan bakar menuju kompartemen mesin di depan firewall saat terjadi kebakaran mesin."
+  },
+  {
+    "id": "C208-077",
+    "q": "How many fuel drains (sumps) are typically checked during the Cessna 208B preflight inspection?",
+    "options": [
+      "2",
+      "3",
+      "5 (left wing, right wing, reservoir tank, fuel filter, and selector/manifold)",
+      "1"
+    ],
+    "correct": 2,
+    "exp": "Pemeriksaan preflight mencakup pengurasan sampel bahan bakar dari kedua tangki sayap, reservoir tank, fuel filter bowl, dan area katup pemilih."
+  },
+  {
+    "id": "C208-078",
+    "q": "What is the effect of turning ON the Inertial Separator on engine torque/ITT?",
+    "options": [
+      "Torque increases and ITT decreases",
+      "Torque decreases slightly and ITT increases slightly due to reduced ram air recovery",
+      "No change in engine parameters",
+      "Propeller RPM drops to 1200"
+    ],
+    "correct": 1,
+    "exp": "Saat Inertial Separator berada pada posisi BYPASS, tekanan udara masuk sedikit berkurang sehingga ITT sedikit naik dan torsi sedikit turun untuk pengaturan power lever yang sama."
+  },
+  {
+    "id": "C208-079",
+    "q": "What is the maximum wind speed for opening or closing the cabin doors safely?",
+    "options": [
+      "15 knots",
+      "25 knots",
+      "40 knots",
+      "60 knots"
+    ],
+    "correct": 2,
+    "exp": "Batas angin maksimum saat membuka atau menutup pintu kabin/kargo adalah sekitar 40 knots agar engsel pintu tidak rusak."
+  },
+  {
+    "id": "C208-080",
+    "q": "What does the 'STARTER ON' annunciator indicate?",
+    "options": [
+      "The ignition exciters are firing",
+      "Electrical power is currently being applied to the starter-generator in start mode",
+      "The generator is charging the battery",
+      "The engine has reached idle speed"
+    ],
+    "correct": 1,
+    "exp": "Lampu hijau/amber STARTER ON menandakan arus listrik sedang mengalir ke starter-generator untuk memutar mesin."
+  },
+  {
+    "id": "C208-081",
+    "q": "When should the Starter switch be turned OFF after a normal engine start?",
+    "options": [
+      "At 12% Ng",
+      "Once Ng stabilizes at idle (minimum 52% Ng)",
+      "Only after takeoff",
+      "At 30% Ng"
+    ],
+    "correct": 1,
+    "exp": "Starter diputus (OFF) setelah mesin menyala stabil dan mencapai putaran idle normal (minimal 52% Ng)."
+  },
+  {
+    "id": "C208-082",
+    "q": "What is the normal Low Idle Ng speed range on the PT6A-114A?",
+    "options": [
+      "40% - 45% Ng",
+      "52% - 56% Ng",
+      "65% - 70% Ng",
+      "80% - 85% Ng"
+    ],
+    "correct": 1,
+    "exp": "Putaran Low Idle normal PT6A-114A adalah sekitar 52% hingga 56% Ng (High Idle sekitar 68%–70% Ng)."
+  },
+  {
+    "id": "C208-083",
+    "q": "What is the purpose of the Compressor Bleed Valve on the PT6A-114A?",
+    "options": [
+      "Supplies air to the cabin heater",
+      "Vents excess interstage compressor air at low Ng to prevent compressor surge/stall, and closes at higher Ng",
+      "Cools the turbine blades",
+      "Pressurizes the fuel tanks"
+    ],
+    "correct": 1,
+    "exp": "Compressor bleed valve terbuka pada putaran rendah untuk membuang sebagian udara kompresor dan mencegah compressor stall, lalu menutup penuh pada putaran tinggi."
+  },
+  {
+    "id": "C208-084",
+    "q": "What is the standard aviation turbine fuel approved for the Cessna 208B?",
+    "options": [
+      "100LL Avgas only",
+      "Jet A, Jet A-1, Jet B, JP-4, JP-5, JP-8 (with emergency limited use of Avgas per POH)",
+      "92 Octane Mogas",
+      "Diesel No. 2"
+    ],
+    "correct": 1,
+    "exp": "Bahan bakar utama adalah turbine fuel (Jet A, Jet A-1, JP-5, JP-8); Avgas hanya diizinkan sebagai bahan bakar darurat terbatas sesuai batasan jam di POH."
+  },
+  {
+    "id": "C208-085",
+    "q": "If Avgas is used as an emergency fuel in the PT6A-114A, what is the maximum cumulative operating time allowed between overhauls?",
+    "options": [
+      "10 hours",
+      "50 hours",
+      "150 hours",
+      "500 hours"
+    ],
+    "correct": 2,
+    "exp": "Penggunaan Avgas sebagai bahan bakar darurat dibatasi maksimal 150 jam kumulatif selama periode antar-overhaul mesin karena kandungan timbal (lead)."
+  },
+  {
+    "id": "C208-086",
+    "q": "What is the function of the Generator Control Unit (GCU)?",
+    "options": [
+      "Controls propeller pitch",
+      "Regulates starter-generator output voltage to 28.5 VDC and provides overvoltage/reverse-current protection",
+      "Controls fuel flow to the nozzles",
+      "Operates the landing lights"
+    ],
+    "correct": 1,
+    "exp": "GCU mengatur tegangan keluaran generator pada 28.5 VDC serta memutus generator secara otomatis bila terjadi overvoltage atau reverse current."
+  },
+  {
+    "id": "C208-087",
+    "q": "If the main Starter-Generator fails in flight, what should the pilot do to activate the Standby Alternator?",
+    "options": [
+      "Nothing, it activates automatically if the STBY ALT switch is ON, or switch STBY ALT ON and shed non-essential electrical loads to stay within 75A",
+      "Feather the propeller",
+      "Pull the battery circuit breaker",
+      "Descend immediately to 1,000 ft"
+    ],
+    "correct": 0,
+    "exp": "Pastikan sakelar STBY ALT ON dan kurangi beban listrik non-esensial agar arus tidak melebihi batas kontinu 75 Amps."
+  },
+  {
+    "id": "C208-088",
+    "q": "Where is the main battery located on the Cessna 208B?",
+    "options": [
+      "In the tailcone",
+      "In the forward left side of the engine firewall / lower nose compartment",
+      "Under the pilot seat",
+      "In the right wing root"
+    ],
+    "correct": 1,
+    "exp": "Baterai utama 24V terletak di kompartemen bagian depan bawah dekat firewall mesin."
+  },
+  {
+    "id": "C208-089",
+    "q": "What is the purpose of the Ventral Fin on the Cessna 208B?",
+    "options": [
+      "Houses the VHF antenna",
+      "Enhances directional stability and rudder effectiveness, especially at high angles of attack",
+      "Stores emergency oxygen",
+      "Supports the tail tie-down ring"
+    ],
+    "correct": 1,
+    "exp": "Ventral fin di bagian bawah ekor meningkatkan stabilitas arah (directional stability) pada sudut serang tinggi."
+  },
+  {
+    "id": "C208-090",
+    "q": "What is the recommended approach speed (VREF) with full flaps (30°) at 8,500 lbs?",
+    "options": [
+      "65 KIAS",
+      "75 KIAS",
+      "85 KIAS",
+      "95 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Pada berat pendaratan maksimum 8,500 lbs dengan flaps 30°, kecepatan pendekatan normal (VREF) adalah sekitar 78–85 KIAS (umumnya 80–85 KIAS)."
+  },
+  {
+    "id": "C208-091",
+    "q": "What is the purpose of the 'AUX FUEL PUMP ON' advisory annunciator?",
+    "options": [
+      "Indicates a fuel leak",
+      "Indicates that the electric auxiliary fuel boost pump is currently running",
+      "Indicates water in the fuel",
+      "Indicates the crossfeed valve is open"
+    ],
+    "correct": 1,
+    "exp": "Annunciator amber/putih AUX FUEL PUMP ON memberi tahu pilot bahwa pompa bahan bakar elektrik sedang aktif beroperasi."
+  },
+  {
+    "id": "C208-092",
+    "q": "How is braking applied on the Cessna 208B?",
+    "options": [
+      "Hand brake lever only",
+      "Toe brakes on both the pilot and copilot rudder pedals actuating hydraulic disc brakes on the main wheels",
+      "Air brakes on the fuselage",
+      "Automatic antiskid brakes"
+    ],
+    "correct": 1,
+    "exp": "Sistem rem menggunakan rem cakram hidrolik independen pada roda utama kiri dan kanan yang dioperasikan melalui toe brakes pada pedal rudder."
+  },
+  {
+    "id": "C208-093",
+    "q": "What is the function of the Stall Warning System on the Cessna 208B?",
+    "options": [
+      "Automatically pushes the control column forward",
+      "A pneumatic reed/vane sensor on the left wing leading edge activates a warning horn in the cockpit 5 to 10 knots above stall speed",
+      "Retracts the flaps automatically",
+      "Increases engine power"
+    ],
+    "correct": 1,
+    "exp": "Sensor stall warning pada leading edge sayap kiri membunyikan klakson peringatan di kokpit sekitar 5–10 knots sebelum pesawat mengalami stall."
+  },
+  {
+    "id": "C208-094",
+    "q": "When the 'DOOR WARNING' annunciator is illuminated, what does it indicate?",
+    "options": [
+      "The oxygen bottle is empty",
+      "One or more cabin, crew, or cargo pod doors are not properly latched",
+      "The flaps are extended",
+      "The parking brake is set"
+    ],
+    "correct": 1,
+    "exp": "Peringatan DOOR WARNING menyala bila ada pintu kokpit, pintu kabin/kargo, atau pintu cargo pod yang belum terkunci sempurna."
+  },
+  {
+    "id": "C208-095",
+    "q": "What is the function of the Air Data Computer (ADC) in the G1000 system?",
+    "options": [
+      "Processes pitot-static and OAT inputs to provide airspeed, altitude, vertical speed, and true airspeed data",
+      "Calculates fuel remaining",
+      "Provides GPS position",
+      "Controls the audio panel"
+    ],
+    "correct": 0,
+    "exp": "GDC 74A (Air Data Computer) mengolah tekanan pitot, statis, dan suhu udara luar (OAT) untuk menghitung IAS, TAS, Altitude, Vertical Speed, dan Density Altitude."
+  },
+  {
+    "id": "C208-096",
+    "q": "What is the function of the AHRS (GRS 77) in the G1000 system?",
+    "options": [
+      "Provides attitude (pitch/roll), rate of turn, slip/skid, and stabilized magnetic heading information",
+      "Measures engine oil pressure",
+      "Controls cabin temperature",
+      "Transmits ADS-B signals"
+    ],
+    "correct": 0,
+    "exp": "GRS 77 (AHRS) bersama magnetometer GMU 44 menyediakan informasi sikap pesawat (pitch & roll), laju belok, slip/skid, dan arah magnetik pada PFD."
+  },
+  {
+    "id": "C208-097",
+    "q": "What is the purpose of the Magnetometer (GMU 44) in the G1000?",
+    "options": [
+      "Measures engine RPM",
+      "Senses the Earth's magnetic field to provide magnetic heading reference to the AHRS",
+      "Detects lightning strikes",
+      "Measures static pressure"
+    ],
+    "correct": 1,
+    "exp": "GMU 44 (terpasang di sayap jauh dari gangguan magnetik kabin) mengukur medan magnet bumi untuk referensi arah kompas pada AHRS."
+  },
+  {
+    "id": "C208-098",
+    "q": "During a rejected takeoff on the Cessna 208B, what is the correct procedure?",
+    "options": [
+      "Power Lever IDLE (then Reverse as required), apply maximum braking, and retract flaps if necessary for brake effectiveness",
+      "Feather the propeller immediately",
+      "Pull the firewall fuel shutoff valve",
+      "Turn off the battery switch"
+    ],
+    "correct": 0,
+    "exp": "Saat membatalkan lepas landas (Rejected Takeoff): tutup Power Lever ke IDLE, gunakan Reverse thrust dan pengereman maksimal sesuai kebutuhan untuk menghentikan pesawat di landasan."
+  },
+  {
+    "id": "C208-099",
+    "q": "What is the purpose of the Emergency Oxygen System (when installed) on the Cessna 208B?",
+    "options": [
+      "Used to boost engine combustion",
+      "Provides supplemental breathing oxygen for crew and passengers when flying above 10,000–12,500 ft MSL",
+      "Pressurizes the cabin",
+      "Extinguishes cabin fires"
+    ],
+    "correct": 1,
+    "exp": "Karena kabin C208B tidak bertekanan (unpressurized), sistem oksigen tambahan digunakan saat terbang di ketinggian tinggi sesuai regulasi penerbangan."
+  },
+  {
+    "id": "C208-100",
+    "q": "Why should the pilot avoid prolonged operation with the propeller in Reverse at low ground speeds on gravel or loose surfaces?",
+    "options": [
+      "It overheats the battery",
+      "High-velocity reverse airflow can kick up stones and debris, causing Foreign Object Damage (FOD) to the propeller blades and engine",
+      "It drains the fuel reservoir",
+      "It locks the nosewheel"
+    ],
+    "correct": 1,
+    "exp": "Penggunaan reverse thrust pada kecepatan rendah di permukaan berkerikil/berpasir dapat mengisap batu ke baling-baling dan merusak bilah propeller (FOD)."
+  }
+]

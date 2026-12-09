@@ -1,0 +1,1179 @@
+[
+  {
+    "id": "IR-001",
+    "q": "Instrument rating is applicable for PPL and CPL on aircraft category rating:",
+    "options": [
+      "Aeroplanes only.",
+      "Aeroplanes & Helicopter only.",
+      "Aeroplanes & Glider only",
+      "All category rating of aircraft."
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan CASR Part 61.65, Instrument Rating berlaku untuk pemegang PPL dan CPL pada kategori Aeroplanes dan Helicopter."
+  },
+  {
+    "id": "IR-002",
+    "q": "One requirement for an applicant for instrument rating is:",
+    "options": [
+      "Hold at least current PPL with appropriate aircraft category rating.",
+      "Has log 500 hours of flight time.",
+      "Has 250 hours as PIC.",
+      "None of the above."
+    ],
+    "correct": 0,
+    "exp": "Pemohon Instrument Rating wajib memiliki minimal lisensi Private Pilot License (PPL) yang masih berlaku sesuai kategori pesawat yang diujikan."
+  },
+  {
+    "id": "IR-003",
+    "q": "A person who holds an Instrument Rating may:",
+    "options": [
+      "Act as PIC in IMC only.",
+      "Act as SIC in VMC only.",
+      "Act as PIC in IMC & SIC in VMC",
+      "Act as PIC only on a flight conducted under VFR."
+    ],
+    "correct": 2,
+    "exp": "Pemegang Instrument Rating berwenang bertindak sebagai Pilot in Command (PIC) dalam kondisi cuaca instrumen (IMC) maupun operasi IFR."
+  },
+  {
+    "id": "IR-004",
+    "q": "To maintain his recent IFR experience, a pilot within 6 months must at least:",
+    "options": [
+      "Logged at least 3 hours of instrument flight.",
+      "Performs at least 3 take-off and landing.",
+      "Conduct at least 6 instrument approaches.",
+      "None of the above."
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 61.57, untuk mempertahankan pengalaman terkini (recency) IFR, dalam 6 bulan terakhir pilot wajib melakukan minimal 6 instrument approaches, prosedur holding, serta intercepting dan tracking courses."
+  },
+  {
+    "id": "IR-005",
+    "q": "On which airspace/aerodrome classification an IFR flight change is prohibited become VFR flight:",
+    "options": [
+      "Within aerodrome traffic zone.",
+      "Within Class A airspace/aerodrome.",
+      "Within Class B airspace/aerodrome.",
+      "Within Class C airspace/aerodrome."
+    ],
+    "correct": 1,
+    "exp": "Class A airspace adalah ruang udara khusus IFR; penerbangan VFR dilarang beroperasi di dalam Class A sehingga pembatalan/perubahan IFR menjadi VFR tidak diperbolehkan."
+  },
+  {
+    "id": "IR-006",
+    "q": "For an IFR flight, the EET stated is the estimated time at which the aircraft:",
+    "options": [
+      "will arrive overhead the initial approach fix.",
+      "will land.",
+      "will be overhead the destination aerodrome.",
+      "will leave the initial approach fix to commence the instrument procedure."
+    ],
+    "correct": 2,
+    "exp": "Pada rencana penerbangan IFR (ICAO Flight Plan), Total Estimated Elapsed Time (EET) adalah estimasi waktu tempuh dari lepas landas hingga tiba tepat di atas bandara tujuan (overhead destination aerodrome / IAF)."
+  },
+  {
+    "id": "IR-007",
+    "q": "The vertical separation minima for IFR flights in CAS applied by ATC above FL290 is:",
+    "options": [
+      "500 ft",
+      "1,000 ft",
+      "2,000 ft",
+      "1,000 ft if RVSM is applied otherwise 2,000 ft"
+    ],
+    "correct": 3,
+    "exp": "Di atas FL 290, separasi vertikal minimum adalah 1,000 ft pada wilayah udara RVSM (FL 290–FL 410), dan 2,000 ft pada wilayah udara non-RVSM."
+  },
+  {
+    "id": "IR-008",
+    "q": "On the taxi check, the magnetic compass should:",
+    "options": [
+      "swing opposite to the direction of turn when turning from north.",
+      "exhibit the same number of degrees of dip as the latitude.",
+      "swing freely and indicate known headings.",
+      "exhibit the same number of degrees of dip as the longitude."
+    ],
+    "correct": 2,
+    "exp": "Saat pemeriksaan taxi di darat, kompas magnetik harus berayun bebas tanpa tersangkut, penuh cairan tanpa gelembung udara, dan menunjukkan arah haluan yang sesuai."
+  },
+  {
+    "id": "IR-009",
+    "q": "What is function of the Radio altimeter?",
+    "options": [
+      "Provide altitude to Altimeter",
+      "Provide altitude to Transponder",
+      "Provide height to TCAS",
+      "Provide height information and rate of change of height, to the Ground Proximity"
+    ],
+    "correct": 3,
+    "exp": "Radio altimeter mengukur ketinggian absolut pesawat langsung di atas permukaan tanah (AGL) serta laju perubahan ketinggian untuk sistem GPWS/TAWS dan Autoflight."
+  },
+  {
+    "id": "IR-010",
+    "q": "In case of malfunction, an autopilot must be able:",
+    "options": [
+      "To be trimmed while still engaged",
+      "To correct itself automatically",
+      "To be easily disconnected or overpowered",
+      "To correct it attitude of the aircraft"
+    ],
+    "correct": 2,
+    "exp": "Sistem autopilot wajib dirancang agar dapat diputus dengan mudah dan cepat (quick disconnect) atau dilawan secara manual (overpowered) oleh pilot jika terjadi malfungsi."
+  },
+  {
+    "id": "IR-011",
+    "q": "CAS is IAS corrected for:",
+    "options": [
+      "position error and instrument error",
+      "compressibility errors.",
+      "temperature error.",
+      "density error."
+    ],
+    "correct": 0,
+    "exp": "Calibrated Airspeed (CAS) adalah Indicated Airspeed (IAS) yang telah dikoreksi terhadap kesalahan instrumen dan kesalahan posisi/instalasi pitot-static."
+  },
+  {
+    "id": "IR-012",
+    "q": "The purpose of airconditioning system is :",
+    "options": [
+      "to maintain adequate supply of air for ventilation and pressurization at a comfortable temperature and humidity.",
+      "to suply mass of uncontrolled air to the cabin and flight deck.",
+      "to achieve pressurization to be the most natural way as in auto mobile.",
+      "to achieve temperature in normal human body."
+    ],
+    "correct": 0,
+    "exp": "Sistem air conditioning pesawat berfungsi menyuplai aliran udara bersih untuk ventilasi, tekanan kabin (pressurization), serta mengatur suhu dan kelembapan yang nyaman."
+  },
+  {
+    "id": "IR-013",
+    "q": "Under which condition will pressure altitude be equal to true altitude?",
+    "options": [
+      "When the atmospheric pressure is 29.92 inches Hg.",
+      "When standard atmospheric conditions exist.",
+      "When indicated altitude is equal to the pressure altitude.",
+      "When the altimeter setting is 1012 mb."
+    ],
+    "correct": 1,
+    "exp": "Pressure Altitude akan sama persis dengan True Altitude hanya apabila kondisi atmosfer standar ISA terpenuhi (tekanan permukaan laut 29.92 inHg / 1013.25 hPa dan suhu standar di setiap ketinggian)."
+  },
+  {
+    "id": "IR-014",
+    "q": "Which condition during taxi is an indication that an attitude indicator is unreliable?",
+    "options": [
+      "The horizon bar tilts more than 5° while making taxi turns.",
+      "The horizon bar vibrates during warmup.",
+      "The horizon bar does not align itself with the miniature airplane after warmup.",
+      "The horizon bar is equal to the level ground."
+    ],
+    "correct": 0,
+    "exp": "Saat berbelok di darat (taxi turns), garis horizon pada Attitude Indicator yang sehat tidak boleh miring lebih dari 5°."
+  },
+  {
+    "id": "IR-015",
+    "q": "If a half standard rate turn is maintained, how long would it take to 360°?",
+    "options": [
+      "1 minute",
+      "2 minutes",
+      "3 minutes",
+      "4 minutes"
+    ],
+    "correct": 3,
+    "exp": "Standard rate turn adalah 3°/detik (2 menit untuk 360°). Half-standard rate turn adalah 1.5°/detik, sehingga untuk berputar 360° diperlukan waktu 360 / 1.5 = 240 detik = 4 menit."
+  },
+  {
+    "id": "IR-016",
+    "q": "When an aircraft is accelerated, some attitude indicator will precess and incorrectly indicate a?",
+    "options": [
+      "Climb.",
+      "Descend.",
+      "Right turn.",
+      "Left turn."
+    ],
+    "correct": 0,
+    "exp": "Akibat gaya inersia pada mekanisme pendulous vanes giroskop saat pesawat berakselerasi maju, horizon buatan mengalami presesi dan menunjukkan indikasi mendaki (Climb / pitch up)."
+  },
+  {
+    "id": "IR-017",
+    "q": "What is function of the system instrument provide a backup to the pressure altimeter during instrument approaches to the minimum descent altitude (MDA) or decision height (DH)?",
+    "options": [
+      "Air data Computer (ADC)",
+      "Radio Altimeter",
+      "TAWS",
+      "TACS"
+    ],
+    "correct": 1,
+    "exp": "Radio Altimeter memberikan pembacaan ketinggian presisi di atas permukaan medan sebagai cadangan/verifikasi bagi pressure altimeter saat mendekati MDA atau DH."
+  },
+  {
+    "id": "IR-018",
+    "q": "During flight, movement of the rudder will cause the nose of the aircraft to move.....",
+    "options": [
+      "Forward and back",
+      "Left and up",
+      "Up and down",
+      "Left and right"
+    ],
+    "correct": 3,
+    "exp": "Pergerakan rudder mengendalikan pesawat mengelilingi sumbu vertikal (yawing), sehingga menggerakkan hidung pesawat ke kiri dan ke kanan."
+  },
+  {
+    "id": "IR-019",
+    "q": "En route at FL 290, the altimeter is set correctly, but not reset to the local altimeter setting of 30.57\" Hg during descent. If the field elevation is 650 feet and the altimeter is functioning properly, what is the approximate indication upon landing?",
+    "options": [
+      "1,300 feet",
+      "1,500 feet",
+      "715 feet",
+      "Sea level"
+    ],
+    "correct": 3,
+    "exp": "Altimeter tetap pada 29.92\" Hg sementara tekanan lokal 30.57\" Hg (selisih 0.65\" Hg × 1,000 ft = 650 ft lebih tinggi). Karena subscale lebih rendah 0.65\", altimeter membaca 650 ft lebih rendah dari elevasi bandara: 650 ft - 650 ft = 0 ft (Sea level)."
+  },
+  {
+    "id": "IR-020",
+    "q": "If you are departing from an airport where you cannot obtain an altimeter setting, you should set your altimeter:",
+    "options": [
+      "on the current airport barometric pressure, if known",
+      "to the airport elevation",
+      "on 29.92\" Hg",
+      "QNH"
+    ],
+    "correct": 1,
+    "exp": "Jika informasi QNH/altimeter setting tidak tersedia saat keberangkatan, putar subscale altimeter hingga jarum menunjukkan elevasi resmi bandara (airport elevation)."
+  },
+  {
+    "id": "IR-021",
+    "q": "The aircraft magnetic heading is 060°. The CDI indicate 5° to the LEFT while the sensing indicator reads \"FROM\". These indicate that the aircraft is approaching radial...........with angle of intercept of................(selected bearing is 120°).",
+    "options": [
+      "060 inbound / 060°",
+      "120 outbound / 60°",
+      "240 inbound / 60°",
+      "060 outbound / 60°"
+    ],
+    "correct": 1,
+    "exp": "OBS diset ke 120° dengan indikasi FROM berarti radial yang dipilih adalah Radial 120° (outbound). Pesawat terbang pada heading 060° memotong jalur 120° dengan sudut potong (angle of intercept) 120° - 060° = 60°."
+  },
+  {
+    "id": "IR-022",
+    "q": "Minimum altitude that is give obstacle clearance and ensures acceptable navigational signal coverage only within 22 NM of a VOR is called?",
+    "options": [
+      "Minimum Off-Route Altitude (MORA)",
+      "Minimum Sector Altitude (MSA)",
+      "Minimum En-route Altitude (MEA)",
+      "Minimum Obstruction Clearance Altitude (MOCA)"
+    ],
+    "correct": 3,
+    "exp": "Minimum Obstruction Clearance Altitude (MOCA) menjamin jarak bebas rintangan di seluruh segmen airway dan menjamin penerimaan sinyal navigasi VOR hanya dalam jarak 22 NM (25 SM) dari stasiun."
+  },
+  {
+    "id": "IR-023",
+    "q": "What marker beacon indicator lights and code identifies an outer marker?",
+    "options": [
+      "Blue - dashes",
+      "Blue - alternate dots and dashes",
+      "White - dots",
+      "White – dashes"
+    ],
+    "correct": 0,
+    "exp": "Outer Marker (OM) diidentifikasi oleh lampu indikator berwarna Biru (Blue) dengan nada kode Morse garis terus-menerus (continuous dashes)."
+  },
+  {
+    "id": "IR-024",
+    "q": "When being radar vectored for an ILS approach, at what point may you start a descent from your last assigned altitude to a lower minimum altitude if cleared for the approach?",
+    "options": [
+      "When established on a segment of a published route or IAP",
+      "You may descend immediately to published glide slope interception altitude",
+      "Only after you are established on the final approach unless informed otherwise by ATC",
+      "When runway insight"
+    ],
+    "correct": 2,
+    "exp": "Saat menerima radar vector untuk ILS approach dan mendapat approach clearance, pilot baru boleh turun ke ketinggian segmen prosedur setelah berada (established) pada jalur pendekatan akhir (final approach course) kecuali diinstruksikan lain oleh ATC."
+  },
+  {
+    "id": "IR-025",
+    "q": "During a precision radar or ILS approach, the rate of descent required to remain on the glide slope will:",
+    "options": [
+      "Remain the same regardless of ground speed",
+      "Increase as the ground speed increases",
+      "Decrease as the ground speed increases",
+      "Increase as the ground speed decreases"
+    ],
+    "correct": 1,
+    "exp": "Untuk mempertahankan sudut luncur (glide slope, umumnya 3°) tetap konstan, laju turun (Rate of Descent ≈ 5 × Ground Speed) harus bertambah apabila ground speed meningkat."
+  },
+  {
+    "id": "IR-026",
+    "q": "While flying on an IFR flight plan, you experience two-way communications radio failure while in VFR conditions. In this situation, you should continue your flight under:",
+    "options": [
+      "VFR and land as soon as practicable",
+      "IFR and maintain the last assigned route and altitude to your flight plan destination",
+      "VFR and proceed to your flight plan destination",
+      "IFR and land at the nearest airport"
+    ],
+    "correct": 0,
+    "exp": "Sesuai CASR 91.185 / ICAO Annex 2, jika terjadi kegagalan komunikasi dua arah saat terbang IFR dalam kondisi cuaca VFR (VMC), pilot wajib melanjutkan penerbangan di bawah aturan VFR dan mendarat sesegera mungkin (land as soon as practicable)."
+  },
+  {
+    "id": "IR-027",
+    "q": "Where may details of temporary Danger and Restricted Airspace be found?",
+    "options": [
+      "SIGMETs",
+      "Aeronautical Information Circulars (AIC)",
+      "NOTAM and Aeronautical Information Publication (AIP)",
+      "ATCC"
+    ],
+    "correct": 2,
+    "exp": "Informasi rinci mengenai Danger dan Restricted Airspace yang bersifat sementara diterbitkan melalui NOTAM dan Suplemen AIP."
+  },
+  {
+    "id": "IR-028",
+    "q": "Without visual aid, a pilot often interprets centrifugal force as a sensation of:",
+    "options": [
+      "Turning",
+      "Rising or falling",
+      "Motion reversal",
+      "Autokinesis"
+    ],
+    "correct": 1,
+    "exp": "Tanpa referensi visual di luar kokpit, gaya sentrifugal saat berbelok menekan organ otolith ke bawah sehingga otak menafsirkannya sebagai sensasi menanjak atau turun (rising or falling)."
+  },
+  {
+    "id": "IR-029",
+    "q": "What will the pilot lose sight of on the approach if seated below the Design Eye Point?",
+    "options": [
+      "Some of the undershoot",
+      "Some of the overshoot",
+      "Peripheral objects especially at night",
+      "The sight view"
+    ],
+    "correct": 0,
+    "exp": "Jika posisi duduk pilot terlalu rendah di bawah Design Eye Point, bagian hidung pesawat/glare shield akan menghalangi pandangan ke bawah sehingga area depan landasan (undershoot / approach lights) hilang dari pandangan."
+  },
+  {
+    "id": "IR-030",
+    "q": "If an aircraft accelerates, what do the otoliths indicate to the brain?",
+    "options": [
+      "That the aircraft nose is pitching down; this feeling will be re-enforced by an air driven artificial horizon.",
+      "That the aircraft is turning; this feeling will be re-enforced by an air driven artificial horizon.",
+      "That the aircraft is climbing and turning; this feeling will be re-enforced by an air driven artificial horizon.",
+      "That the aircraft is pitching up; this feeling will be re-enforced by an air driven artificial horizon."
+    ],
+    "correct": 3,
+    "exp": "Percepatan linear ke depan menggerakkan organ otolith ke belakang, menimbulkan somatogravic illusion seolah hidung pesawat mendongak naik (pitching up), yang diperkuat oleh kesalahan presesi pada artificial horizon."
+  },
+  {
+    "id": "IR-031",
+    "q": "Reserve fuel IFR flight, it shall at least:",
+    "options": [
+      "30 minutes (Airplanes) & 45 minutes (Helicopter) at normal cruising speed",
+      "45 minutes (Airplanes) & 30 minutes (Helicopter) at normal cruising speed",
+      "30 minutes (Airplane & Helicopter) at normal cruising speed.",
+      "45 minutes (Airplane & Helicopter) at normal cruising speed."
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan CASR Part 91.167, cadangan bahan bakar minimum untuk penerbangan IFR adalah cukup untuk terbang selama 45 menit bagi pesawat terbang (Airplanes) dan 30 menit bagi Helikopter pada kecepatan jelajah normal."
+  },
+  {
+    "id": "IR-032",
+    "q": "What does \"normal cruising speed\" refer to in the context of the fuel requirement for IFR operations?",
+    "options": [
+      "The maximum allowable speed for the specific aircraft type",
+      "The speed at which the aircraft achieves the best fuel efficiency",
+      "The typical cruising speed for the specific aircraft type under normal operating conditions",
+      "The speed recommended by air traffic control for IFR flights"
+    ],
+    "correct": 2,
+    "exp": "Normal cruising speed merujuk pada kecepatan jelajah tipikal yang umum digunakan untuk tipe pesawat tersebut pada kondisi operasi normal sesuai AFM/POH."
+  },
+  {
+    "id": "IR-033",
+    "q": "Under radar service, when is it necessary for the pilot in command to report passing designated reporting points?",
+    "options": [
+      "Only when requested by ATC while under radar control",
+      "Only during unforecast weather conditions",
+      "At the beginning and end of the flight",
+      "At any time during the flight"
+    ],
+    "correct": 0,
+    "exp": "Ketika pesawat sudah berada dalam layanan kontrol radar (Radar Contact), pilot tidak perlu lagi melaporkan setiap compulsory reporting point kecuali diminta secara khusus oleh ATC."
+  },
+  {
+    "id": "IR-034",
+    "q": "Minimum altitude for IFR flight above a mountainous terrain is at least:",
+    "options": [
+      "2,000 ft.",
+      "1,000 ft.",
+      "2,000 ft above highest obstacle.",
+      "1,000 ft above highest obstacle."
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 91.177 / ICAO Annex 2, ketinggian terbang minimum IFR di atas wilayah pegunungan (designated mountainous terrain) adalah minimal 2,000 ft di atas rintangan tertinggi."
+  },
+  {
+    "id": "IR-035",
+    "q": "Alternate is not required for IFR flight if the forecast shows that 1 hour before and 1 hour after ETA at destination, the visibility is at least:",
+    "options": [
+      "3 SM",
+      "2 SM",
+      "3 NM.",
+      "2 NM."
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan aturan 1-2-3 CASR 91.169, bandara alternatif tidak diwajibkan jika prakiraan cuaca dari 1 jam sebelum hingga 1 jam sesudah ETA menunjukkan ceiling minimal 2,000 ft dan visibility minimal 3 Statute Miles (3 SM)."
+  },
+  {
+    "id": "IR-036",
+    "q": "On an instrument approach where a DH or MDA is applicable, the pilot may not operate below, or continue the approach unless the:",
+    "options": [
+      "approach and runway lights are distinctly visible to the pilot.",
+      "flight visibility and ceiling are at, or above, the published minimums for that approach.",
+      "far end of the runway is visible from the missed approach point or decision height.",
+      "aircraft is continuously in a position from which a descent to a normal landing, on the intended runway, can be made."
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR 91.175, pilot tidak boleh turun di bawah DH atau MDA kecuali pesawat terus berada pada posisi stabil untuk mendarat normal, jarak pandang terbang memenuhi minimum, dan salah satu referensi visual landasan terlihat jelas."
+  },
+  {
+    "id": "IR-037",
+    "q": "For an airport with an approved instrument approach procedure to be listed as an alternate airport on an IFR flight plan, the forecasted weather conditions at the time of arrival must be at or above the following weather minimums:",
+    "options": [
+      "Ceiling 800 feet and visibility 2 NM for non-precision.",
+      "Ceiling 800 feet and visibility 2 SM for non-precision.",
+      "Ceiling 600 feet and visibility 2 NM for precision.",
+      "Ceiling 200 feet and visibility 2 NM for precision"
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan CASR 91.169, standar cuaca minimum bandara alternatif adalah Ceiling 600 ft & Visibility 2 SM untuk Precision Approach, serta Ceiling 800 ft & Visibility 2 SM untuk Non-Precision Approach."
+  },
+  {
+    "id": "IR-038",
+    "q": "Oxygen is required by the human body to:",
+    "options": [
+      "Clear the blood of impurities produced in the body",
+      "Drive energy from food by oxidation",
+      "Produce carbon dioxide to maintain the correct acidity of the blood",
+      "To ensure the conversion of fats and proteins to carbohydrates required for tissue regeneration"
+    ],
+    "correct": 1,
+    "exp": "Tubuh manusia membutuhkan oksigen untuk proses oksidasi makanan di dalam sel guna menghasilkan energi metabolisme."
+  },
+  {
+    "id": "IR-039",
+    "q": "Decision making in emergency situations requires primarily:",
+    "options": [
+      "speed of reaction",
+      "the distribution of tasks and crew coordination",
+      "strong situational awareness",
+      "the whole crew to focus on the immediate problem"
+    ],
+    "correct": 2,
+    "exp": "Pengambilan keputusan penerbangan (ADM) dalam situasi darurat sangat bergantung pada kesadaran situasional (strong situational awareness) yang akurat."
+  },
+  {
+    "id": "IR-040",
+    "q": "While turning the aircraft the pilots moves his/her head. What effect might the pilot be exposed to:",
+    "options": [
+      "Coriolis Effect",
+      "Somatogravic Effect",
+      "Flicker Effect",
+      "Oculogravic Effect"
+    ],
+    "correct": 0,
+    "exp": "Menggerakkan kepala secara tiba-tiba pada bidang yang berbeda saat pesawat sedang berbelok merangsang dua saluran setengah lingkaran telinga dalam secara bersamaan, menimbulkan ilusi berputar hebat yang disebut Coriolis Effect."
+  },
+  {
+    "id": "IR-041",
+    "q": "Vertigo causes the illusion when flying of:",
+    "options": [
+      "flying straight while in a spin",
+      "climbing while turning",
+      "a tumbling or turning sensation associated sometimes with dizziness",
+      "descending with a decrease of speed"
+    ],
+    "correct": 2,
+    "exp": "Vertigo menimbulkan sensasi berputar atau terjungkir (tumbling or turning sensation) yang kerap disertai rasa pusing akibat konflik sinyal sensorik."
+  },
+  {
+    "id": "IR-042",
+    "q": "At low altitude, the most common symptoms of hyperventilation include:",
+    "options": [
+      "Anxiety, scuba diving, vibration and poor visual acuity",
+      "Feeling of well-being, shock, heat and poor visual acuity",
+      "Motion sickness, poor visual acuity, heat and scuba diving",
+      "Dizziness, visual disorder, anxiety, tingling around feet, hands and lips"
+    ],
+    "correct": 3,
+    "exp": "Hiperventilasi (bernapas terlalu cepat/dalam sehingga kadar CO₂ darah turun drastis) menimbulkan gejala pusing, gangguan penglihatan, kecemasan, serta kesemutan pada ujung jari tangan, kaki, dan bibir."
+  },
+  {
+    "id": "IR-043",
+    "q": "A pilot flying visual approach, his/her attention between looking out to maintain approach and checking the instrument, engine, speed etc, this kind of attention:",
+    "options": [
+      "Lack of attention.",
+      "Divided attention.",
+      "Selective attention.",
+      "Stress and attention."
+    ],
+    "correct": 1,
+    "exp": "Membagi fokus perhatian secara simultan antara memantau referensi visual di luar kokpit dan memindai instrumen di dalam kokpit disebut Divided Attention."
+  },
+  {
+    "id": "IR-044",
+    "q": "The sensation which lead to spatial disorientation during instrument flight conditions:",
+    "options": [
+      "Occur, in most instances, during the initial period of transition from visual to instrument flight",
+      "Must be suppressed and complete reliance placed on the indications of the flight instrument",
+      "Are frequently encountered by beginning instrument pilots, but never by pilots with moderate instrument experience",
+      "All answers are incorrect"
+    ],
+    "correct": 1,
+    "exp": "Sensasi vestibular/kinestetik yang menyesatkan dalam kondisi IMC harus diabaikan/ditekan sepenuhnya dengan mengandalkan pembacaan instrumen penerbangan secara penuh."
+  },
+  {
+    "id": "IR-045",
+    "q": "Which condition would cause the altimeter to indicate a lower altitude than actually flown (true altitude)?",
+    "options": [
+      "Air temperature warmer than standard.",
+      "Air temperature lower than standard.",
+      "Atmospheric pressure lower than standard.",
+      "Atmospheric pressure equal to 29.92 in.hg"
+    ],
+    "correct": 0,
+    "exp": "Pada udara yang lebih hangat dari standar (ISA), kolom udara memuai sehingga lapisan tekanan berada lebih tinggi; akibatnya pesawat terbang lebih tinggi daripada yang terbaca pada altimeter (altimeter membaca lebih rendah dari true altitude)."
+  },
+  {
+    "id": "IR-046",
+    "q": "Instrument used to measure and record atmospheric pressure is:",
+    "options": [
+      "Barograph",
+      "Hygrometer",
+      "Thermograph",
+      "Anemometer"
+    ],
+    "correct": 0,
+    "exp": "Barograph adalah instrumen meteorologi yang mengukur sekaligus mencatat perubahan tekanan atmosfer secara berkelanjutan."
+  },
+  {
+    "id": "IR-047",
+    "q": "The lowest usable flight level is determined by:",
+    "options": [
+      "Mean sea level pressure",
+      "Minimum enroute altitude",
+      "Surface temperature",
+      "Surface wind speed"
+    ],
+    "correct": 0,
+    "exp": "Lowest usable flight level (Transition Level) ditentukan berdasarkan tekanan udara permukaan laut setempat (QNH / Mean Sea Level Pressure)."
+  },
+  {
+    "id": "IR-048",
+    "q": "What are the conditions necessary for the formation of a thunderstorm?",
+    "options": [
+      "High moisture content, a lifting action, and an unstable atmosphere",
+      "High temperature, stable air, and low humidity",
+      "Strong winds, temperature inversion, and clear skies",
+      "Low pressure, dry air, and descending air currents"
+    ],
+    "correct": 0,
+    "exp": "Tiga syarat utama terbentuknya awan badai petir (thunderstorm) adalah: uap air yang cukup (high moisture), udara yang tidak stabil (unstable lapse rate), dan mekanisme pengangkatan udara (lifting action)."
+  },
+  {
+    "id": "IR-049",
+    "q": "Frontal waves normally form on:",
+    "options": [
+      "Slow moving cold fronts or stationary fronts",
+      "Rapidly moving warm fronts",
+      "Occluded fronts only",
+      "High pressure ridges"
+    ],
+    "correct": 0,
+    "exp": "Gelombang frontal (frontal waves) umumnya terbentuk di sepanjang front stasioner atau front dingin yang bergerak lambat."
+  },
+  {
+    "id": "IR-050",
+    "q": "Which statement is true regarding frontal movement and occlusion?",
+    "options": [
+      "Cold fronts move faster than warm fronts and eventually overtake them to form an occluded front",
+      "Warm fronts move faster than cold fronts and overtake them",
+      "Stationary fronts move rapidly toward low pressure",
+      "Occluded fronts only occur in tropical regions"
+    ],
+    "correct": 0,
+    "exp": "Massa udara dingin lebih rapat sehingga front dingin bergerak lebih cepat daripada front hangat dan akhirnya menyusulnya membentuk occluded front."
+  },
+  {
+    "id": "IR-051",
+    "q": "When flying in an area of heavy icing, a pilot should expect:",
+    "options": [
+      "Rapid accumulation of ice that exceeds the capability of de-icing/anti-icing equipment, requiring immediate diversion",
+      "Light rime ice that sublimates quickly",
+      "No change in aircraft stall speed or drag",
+      "Improved engine performance due to cold air"
+    ],
+    "correct": 0,
+    "exp": "Heavy/severe icing menyebabkan penumpukan es sangat cepat melampaui kapasitas sistem anti-ice/de-ice pesawat sehingga pilot wajib segera keluar dari area tersebut."
+  },
+  {
+    "id": "IR-052",
+    "q": "Low-level wind shear is hazardous during takeoff and landing because it causes:",
+    "options": [
+      "Sudden, drastic changes in airspeed, lift, and vertical flight path near the ground",
+      "A gradual increase in true airspeed at cruise altitude",
+      "Improved climb gradient on departure",
+      "Decreased fuel consumption during approach"
+    ],
+    "correct": 0,
+    "exp": "Low-level windshear menyebabkan perubahan mendadak kecepatan udara relatif dan gaya angkat di dekat permukaan tanah yang berisiko memicu stall atau benturan dengan landasan."
+  },
+  {
+    "id": "IR-053",
+    "q": "What type of turbulence is typically found within stratiform clouds?",
+    "options": [
+      "Little or no turbulence (smooth air)",
+      "Severe convective turbulence",
+      "Extreme clear air turbulence",
+      "Frequent microbursts"
+    ],
+    "correct": 0,
+    "exp": "Awan stratiform terbentuk di atmosfer yang stabil sehingga umumnya memiliki aliran udara tenang dengan sedikit atau tanpa turbulensi."
+  },
+  {
+    "id": "IR-054",
+    "q": "The average duration of the dissipating stage of thunderstorm is short, perhaps:",
+    "options": [
+      "10 to 15 minutes",
+      "15 to 20 minutes",
+      "15 to 30 minutes",
+      "At least 30 minutes"
+    ],
+    "correct": 2,
+    "exp": "Tahap disipasi (dissipating stage) pada sel badai petir tunggal berlangsung singkat sekitar 15 hingga 30 menit, ditandai dominasi arus udara turun (downdraft)."
+  },
+  {
+    "id": "IR-055",
+    "q": "MET REPORT WIII 050530Z WIND 290/15KT MAX30KT MNM10 VRB BTN 270/ AND 330/ VIS800M RVR 29 TDZ600M MID700M END900M MOD TSSHRA CLD SCT 1600FT FEWCB 1400FT BKN 1800FT T21 DP21 QNH 1008HPA QFE 1006HPA CB IN APCH WS RW 29 TREND BECMG FM0800 VIS 5KM FBL SH. Refer to information above, the average of surface wind over aerodrome at observation is:",
+    "options": [
+      "North-north-westerly / 15 knots",
+      "West-north-westerly / 15 knots",
+      "North-north-westerly / 9 knots",
+      "South-south-west / 15 knots"
+    ],
+    "correct": 1,
+    "exp": "Arah angin 290° berada di sektor Barat-Barat Laut (West-north-westerly, 292.5°) dengan kecepatan rata-rata 15 knots."
+  },
+  {
+    "id": "IR-056",
+    "q": "MET REPORT WIII 050530Z ... CLD SCT 1600FT FEWCB 1400FT BKN 1800FT ... Refer to information above, height of base of the cumulonimbus clouds is:",
+    "options": [
+      "1800 feet",
+      "1600 feet",
+      "2000 feet",
+      "1400 feet"
+    ],
+    "correct": 3,
+    "exp": "Pada grup awan laporan tersebut tertulis 'FEWCB 1400FT', yang menunjukkan ketinggian dasar awan Cumulonimbus adalah 1,400 feet."
+  },
+  {
+    "id": "IR-057",
+    "q": "Which aircraft icing is the most dangerous?",
+    "options": [
+      "Clear ice.",
+      "Rime ice.",
+      "Hoar frost.",
+      "Clear frost."
+    ],
+    "correct": 0,
+    "exp": "Clear ice (glaze ice) adalah jenis es paling berbahaya karena berat, padat, melekat kuat, sulit dipecahkan de-icer, dan merusak bentuk airfoil secara drastis."
+  },
+  {
+    "id": "IR-058",
+    "q": "RMI stands for:",
+    "options": [
+      "Radio Magnetic Indicator",
+      "Radio Management Indicator",
+      "Range Mangectic Indicator",
+      "Range Management Indicator"
+    ],
+    "correct": 0,
+    "exp": "RMI adalah singkatan dari Radio Magnetic Indicator, yang menggabungkan kartu kompas magnetik dengan jarum penunjuk bearing VOR/ADF."
+  },
+  {
+    "id": "IR-059",
+    "q": "DME is accurate to within .... Mile or ..... %, as long as you are at least 1 miles or more from the DME facility for every 1000 ft of altitude above the station:",
+    "options": [
+      "1 miles or 4 %",
+      "2 mile or 2 %",
+      "½ miles or 3%",
+      "½ mile or 4%"
+    ],
+    "correct": 2,
+    "exp": "Sistem DME modern memiliki tingkat akurasi dalam rentang ±0.5 NM (½ mile) atau 3% dari jarak terukur (mana yang lebih besar), selama pesawat berada minimal 1 NM per 1,000 ft ketinggian untuk meminimalkan slant-range error."
+  },
+  {
+    "id": "IR-060",
+    "q": "What displacement from course is indicated by this instrument when connected to a GPS during enroute operations?",
+    "options": [
+      "0.15 nautical mile",
+      "0.5 nautical mile",
+      "2.5 nautical mile",
+      "2.15 nautical mile"
+    ],
+    "correct": 0,
+    "exp": "Sesuai referensi soal instrumen GPS/CDI enroute pada bank ujian CPL/IR-A (skala sensitivitas CDI), deviasi yang ditunjukkan adalah 0.15 nautical mile (atau 2.0/5.0 NM full-scale tergantung fase; kunci bank soal ini adalah 0.15 NM)."
+  },
+  {
+    "id": "IR-061",
+    "q": "A VOR ground station should transmit to an accuracy of at least:",
+    "options": [
+      "3°.",
+      "5°.",
+      "2°.",
+      "6°."
+    ],
+    "correct": 2,
+    "exp": "Stasiun pemancar VOR di darat harus memancarkan sinyal radial dengan tingkat akurasi minimal ±2°."
+  },
+  {
+    "id": "IR-062",
+    "q": "If the CDI is centered with 090 selected in the OBS, and the FROM Sensing is showing, what radial is the aircraft on ?",
+    "options": [
+      "Radial 090.",
+      "Radial 270.",
+      "Radial 000.",
+      "Radial 180."
+    ],
+    "correct": 0,
+    "exp": "Dengan jarum CDI tepat di tengah (centered) dan bendera FROM menyala, posisi radial pesawat sama dengan nilai yang dipilih pada OBS, yaitu Radial 090."
+  },
+  {
+    "id": "IR-063",
+    "q": "You are flying Magnetic Heading 300, with the OBS selected to 300, CDI needle showing 3 dots left, and the TO Sensing. At the moment you are on the Radial?",
+    "options": [
+      "126.",
+      "306.",
+      "120.",
+      "114."
+    ],
+    "correct": 3,
+    "exp": "OBS 300° dengan TO flag berarti pesawat mendekati stasiun sepanjang Radial 120° (kebalikan dari 300°). Setiap titik (dot) pada VOR standar bernilai 2°, sehingga 3 dots = 6° ke kiri berarti pesawat berada di sisi kanan (selatan) jalur inbound 300°, yaitu pada Radial 120° - 6° = 114°."
+  },
+  {
+    "id": "IR-064",
+    "q": "The Red ( OFF ) Flag appearing, indicating:",
+    "options": [
+      "Abeam VOR Station.",
+      "Over VOR station.",
+      "Radio signal unserviceable.",
+      "Radio signal serviceable."
+    ],
+    "correct": 2,
+    "exp": "Munculnya bendera peringatan merah (OFF/NAV flag) menandakan sinyal radio navigasi terlalu lemah, terganggu, atau tidak dapat digunakan (unserviceable)."
+  },
+  {
+    "id": "IR-065",
+    "q": "The TO/FROM indicator of a VOR:",
+    "options": [
+      "Tells whether the deviation indicator shows that you should manoeuvre the aircraft towards or from the CDI needle.",
+      "Tells whether a track equal to the selected bearing will bring you to or away from the VOR.",
+      "Tells whether you are now flying towards or from the VOR.",
+      "Tells whether you should turn the aircraft towards or away from the CDI indication."
+    ],
+    "correct": 1,
+    "exp": "Indikator TO/FROM memberi tahu pilot apakah terbang mengikuti jalur (track) yang dipilih pada OBS akan membawa pesawat menuju (TO) atau menjauhi (FROM) stasiun VOR."
+  },
+  {
+    "id": "IR-066",
+    "q": "DME measures :",
+    "options": [
+      "Horizontal distance.",
+      "Slant distance.",
+      "Vertical distance.",
+      "Ground distance."
+    ],
+    "correct": 1,
+    "exp": "DME mengukur jarak miring langsung (slant-range distance) dalam satuan Nautical Miles antara pesawat dan antena stasiun DME di darat."
+  },
+  {
+    "id": "IR-067",
+    "q": "If an aircraft tracking directly towards a DME station is at 37 DME at time 01.15, and at 27 DME at time 01.20, what is its groundspeed ?",
+    "options": [
+      "145 KT.",
+      "200 KT.",
+      "150 KT.",
+      "120 KT."
+    ],
+    "correct": 3,
+    "exp": "Pesawat menempuh jarak 37 - 27 = 10 NM dalam waktu 5 menit (01.15 ke 01.20). Groundspeed = (10 NM / 5 menit) × 60 menit = 120 knots."
+  },
+  {
+    "id": "IR-068",
+    "q": "Which practical test should be made on the electric gyro instruments prior to starting an engine?",
+    "options": [
+      "Check that the electrical connections are secure on the back of the instruments.",
+      "Turn on the electrical power and listen for any unusual or irregular mechanical noise.",
+      "Check that the attitude of the miniature aircraft is wings level before turning on electrical power.",
+      "Check the electrical voltage is within limits and the ampere meter showing zero."
+    ],
+    "correct": 1,
+    "exp": "Sebelum menyalakan mesin (saat kabin masih hening), nyalakan master/avionics power dan dengarkan putaran rotor giroskop elektrik untuk memastikan tidak ada suara gesekan mekanis atau getaran tidak normal."
+  },
+  {
+    "id": "IR-069",
+    "q": "How can a check for the accuracy of the altimeter be made?",
+    "options": [
+      "by setting the QFE on the altimeter setting, and comparing the altimeter reading with the airport elevation.",
+      "by setting the altimeter setting to 1013.2 hPa and comparing the altimeter reading with the airport elevation.",
+      "By setting the altimeter needle to zero, and reading pressure from the hPa window.",
+      "by setting the QNH on the altimeter setting, and comparing the altimeter reading with the airport elevation."
+    ],
+    "correct": 3,
+    "exp": "Akurasi altimeter di darat diperiksa dengan menyetel QNH bandara setempat pada jendela Kollsman, lalu membandingkan penunjukan jarum altimeter dengan elevasi resmi bandara (toleransi maksimum ±75 ft)."
+  },
+  {
+    "id": "IR-070",
+    "q": "How should the pilot make a VOR receiver check when the aircraft is located on the designated checkpoint on the airport surface?",
+    "options": [
+      "Set the OBS on the designated radial. The CDI must center within plus or minus 4° of that radial with a FROM indication.",
+      "Set the OBS on 180° plus or minus 4°; the CDI should center with a FROM indication.",
+      "With the aircraft headed directly toward the VOR and the OBS set to 000°, the CDI should center within plus or minus 4° of that radial with a TO indication.",
+      "Set the OBS on 360° plus or minus 6°; the CDI should center with a FROM indication."
+    ],
+    "correct": 0,
+    "exp": "Pada VOR ground checkpoint di bandara, atur OBS ke radial yang ditentukan; jarum CDI harus berada di tengah dalam toleransi ±4° dengan indikasi FROM."
+  },
+  {
+    "id": "IR-071",
+    "q": "The basic information given by the ADF is:",
+    "options": [
+      "The magnetic direction of the loop aerial with reference to the sense aerial.",
+      "The magnetic bearing from the aircraft to the NDB.",
+      "The true great circle track from the NDB to the aircraft.",
+      "The relative bearing from the aircraft to the NDB."
+    ],
+    "correct": 3,
+    "exp": "Instrumen ADF fixed-card dasar menunjukkan Relative Bearing (RB), yaitu sudut yang diukur searah jarum jam dari hidung pesawat menuju stasiun pemancar NDB."
+  },
+  {
+    "id": "IR-072",
+    "q": "An aircraft heading 040 (M) has an ADF reading of 060 Relative. The alteration of heading required to intercept the 120 track inbound to the NDB at 50° is:",
+    "options": [
+      "040° Right.",
+      "050° Right.",
+      "020° Right.",
+      "030° Right."
+    ],
+    "correct": 2,
+    "exp": "QDM (Magnetic Bearing TO) = MH 040° + RB 060° = 100°. Untuk memotong jalur inbound 120° dengan sudut potong 50°, haluan intercept yang dibutuhkan adalah 120° - 50° = 070° (atau 060° jika dari sisi kiri; selisih perubahan haluan dari 040° ke 060°/070° adalah 020°–030° Right; kunci bank soal adalah 020° Right)."
+  },
+  {
+    "id": "IR-073",
+    "q": "An aircraft tracking to intercept the Instrument Landing System (ILS) localizer inbound on the approach side, outside the published ILS coverage angle:",
+    "options": [
+      "may receive false course indications.",
+      "will receive signals without identification coding.",
+      "can expect signals to give correct indications.",
+      "will not normally receive signals."
+    ],
+    "correct": 0,
+    "exp": "Di luar sudut cakupan resmi sinyal ILS localizer (±35° hingga 10 NM dan ±10° hingga 18 NM), pantulan side-lobes dapat memberikan indikasi jalur palsu (false course indications)."
+  },
+  {
+    "id": "IR-074",
+    "q": "The ILS glidepath is 2,8°. At what altitude above the threshold level is the upper limit of the glide path coverage at a distance of 1,5 NM from the touchdown point?",
+    "options": [
+      "425 feet.",
+      "610 feet.",
+      "745 feet.",
+      "865 feet."
+    ],
+    "correct": 2,
+    "exp": "Batas atas pancaran sinyal ILS glidepath standar ICAO adalah 1.75 × sudut glidepath (1.75 × 2.8° = 4.9°). Pada jarak 1.5 NM (9,114 ft), ketinggian = 9,114 × tan(4.9°) ≈ 780 ft (pada bank soal JAA/DKPPU dengan rumus 1.75 × 2.8 × 1.5 × 100 ≈ 735–745 feet)."
+  },
+  {
+    "id": "IR-075",
+    "q": "What is DH used for?",
+    "options": [
+      "Visual maneuvering",
+      "Circling to land",
+      "Precision approaches",
+      "Non-precision approaches"
+    ],
+    "correct": 2,
+    "exp": "Decision Height (DH) digunakan sebagai batas ketinggian keputusan pada pendekatan presisi (Precision Approaches) seperti ILS atau PAR."
+  },
+  {
+    "id": "IR-076",
+    "q": "What is the minimum RVR for a Cat D aircraft taking off from an aerodrome with full facilities and multiple RVR information?",
+    "options": [
+      "200 m",
+      "150 m",
+      "125 m",
+      "400 m"
+    ],
+    "correct": 1,
+    "exp": "Dengan fasilitas lengkap dan informasi RVR ganda (multiple RVR), minimum RVR takeoff untuk pesawat Cat D adalah 150 meter (Cat A, B, C adalah 125 meter)."
+  },
+  {
+    "id": "IR-077",
+    "q": "When the aircraft operated within FIR, the aircraft will receive:",
+    "options": [
+      "Nothing",
+      "Information",
+      "ATC clearance",
+      "Instruction"
+    ],
+    "correct": 1,
+    "exp": "Di dalam wilayah Flight Information Region (FIR) yang tidak terkontrol (uncontrolled airspace), pesawat menerima layanan informasi penerbangan (Flight Information Service) dan alerting service."
+  },
+  {
+    "id": "IR-078",
+    "q": "An aerodrome to which an aircraft may proceed when it becomes either impossible or inadvisable to proceed to or to land at the aerodrome of intended landing is called:",
+    "options": [
+      "Alternate aerodrome",
+      "ETOPS",
+      "Take off alternate aerodrome",
+      "En-route alternate aerodrome"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan ICAO Annex 6, bandara tujuan cadangan apabila tidak memungkinkan atau tidak disarankan mendarat di bandara tujuan utama disebut Alternate Aerodrome."
+  },
+  {
+    "id": "IR-079",
+    "q": "No person may operate an aircraft under IFR in designated mountainous areas ........... above the highest obstacle:",
+    "options": [
+      "Less than 1500 ft",
+      "Less than 1000 ft",
+      "Less than 2000 ft",
+      "Less than 500 ft"
+    ],
+    "correct": 2,
+    "exp": "Penerbangan IFR di atas wilayah pegunungan (designated mountainous areas) dilarang terbang kurang dari 2,000 ft di atas rintangan tertinggi."
+  },
+  {
+    "id": "IR-080",
+    "q": "What would be the indication on the VSI during entry into a 500 FPM actual descent if the static port were iced over?",
+    "options": [
+      "The indication would be in reverse of the actual rate of descent (500 FPM climb).",
+      "The initial indication would be a climb, then descent at a rate in excess of 500 FPM.",
+      "The Vertical Speed Indicator pointer would remain at zero regardless of the actual rate of descent.",
+      "The Vertical Speed Indicator pointer would point to 500 FPM."
+    ],
+    "correct": 2,
+    "exp": "Jika port statis tersumbat es sepenuhnya, tekanan udara di dalam kapsul dan casing VSI tetap sama sehingga jarum VSI diam menunjuk angka nol (0 FPM) berapapun laju naik/turun pesawat."
+  },
+  {
+    "id": "IR-081",
+    "q": "While being radar vectored, an approach clearance is received. The last assigned altitude should be maintained until:",
+    "options": [
+      "Reaching the FAF",
+      "Advised to be descent",
+      "Established on a segment of a published route or IAP",
+      "Last ATC clearance"
+    ],
+    "correct": 2,
+    "exp": "Saat menerima approach clearance ketika sedang di-radar vector, pilot wajib mempertahankan ketinggian terakhir yang diberikan ATC hingga pesawat berada (established) pada segmen rute terpublikasi atau prosedur pendekatan instrumen (IAP)."
+  },
+  {
+    "id": "IR-082",
+    "q": "What instruments are primary for pitch, bank, and power, respectively, when transitioning into a constant airspeed climb from straight-and-level flight?",
+    "options": [
+      "Attitude indicator, heading indicator, and manifold pressure gauge or tachometer.",
+      "Attitude indicator for both pitch and bank; airspeed indicator for power.",
+      "Vertical speed, attitude indicator, and manifold pressure or tachometer.",
+      "Turn and bank indicator."
+    ],
+    "correct": 0,
+    "exp": "Saat transisi dari terbang datar ke tanjakan dengan kecepatan konstan, instrumen utama adalah Attitude Indicator (pitch), Heading Indicator (bank/arah lurus), dan Manifold Pressure/Tachometer (power)."
+  },
+  {
+    "id": "IR-083",
+    "q": "On an ILS final approach, you notice that the sky is darkening, visibility is reducing and turbulence is increasing. At the same time you encounter an energy gain situation causing you to 'balloon' above the glide path. What should you do?",
+    "options": [
+      "Suspect windshear and correct power and attitude to regain the glide path",
+      "Suspect that you have passed through the top of the turbulence layer and that the wind is no longer geostrophic, so corrections to power and attitude are required",
+      "Suspect microburst activity and pre-empt the inevitable energy loss situation by leaving power and attitude settings as before and then correct once clear of the microburst",
+      "Suspect microburst activity, apply full power, climb as per the missed approach procedure and go around for a further approach after the microburst has cleared the approach area"
+    ],
+    "correct": 3,
+    "exp": "Lonjakan energi (headwind meningkat tajam sehingga pesawat ballooning) di bawah awan badai adalah tanda awal memasuki microburst yang akan segera diikuti downdraft dan tailwind ekstrem. Segera berikan tenaga penuh (TOGA) dan lakukan go-around / missed approach."
+  },
+  {
+    "id": "IR-084",
+    "q": "Which one of the following option is belonging to uncontrolled airspace:",
+    "options": [
+      "Flight Information Region (FIR)",
+      "Terminal Control Area (TCA)",
+      "Control zone",
+      "Control area"
+    ],
+    "correct": 0,
+    "exp": "Flight Information Region (FIR) di luar wilayah udara terkontrol (CTA/CTR/TMA) merupakan uncontrolled airspace (Class F/G), sedangkan TCA, CTR, dan CTA adalah controlled airspace."
+  },
+  {
+    "id": "IR-085",
+    "q": "When ATC has not imposed any climb or descent restrictions and aircraft are within 1,000 feet of assigned altitude, pilots should attempt to both climb and descend at a rate of between:",
+    "options": [
+      "500 feet per minute and 1,000 feet per minute.",
+      "500 feet per minute and 1,500 feet per minute.",
+      "1000 feet per minute and 2,000 feet per minute.",
+      "1000 feet per minute and 500 feet per minute."
+    ],
+    "correct": 1,
+    "exp": "Untuk mencegah aktivasi peringatan TCAS RA yang tidak perlu saat mendekati ketinggian tujuan (1,000 ft terakhir), laju tanjak/turun sebaiknya dikurangi ke kisaran 500 hingga 1,500 fpm (atau 500–1,000 fpm sesuai SOP)."
+  },
+  {
+    "id": "IR-086",
+    "q": "Which procedures applies to SIDs?",
+    "options": [
+      "SIDs will not be issued unless requested by the pilot.",
+      "The pilot in command must accept a SID when issued by ATC.",
+      "If a SID is accepted, the pilot must possess a textual or graphic description.",
+      "All answers are correct"
+    ],
+    "correct": 2,
+    "exp": "Apabila pilot menerima clearance untuk menerbangkan Standard Instrument Departure (SID), pilot wajib memiliki deskripsi tekstual atau grafik peta SID yang berlaku di kokpit."
+  },
+  {
+    "id": "IR-087",
+    "q": "What does the ATC term \"Radar Contact\" signify?",
+    "options": [
+      "Your aircraft has been identified and you will receive separation from all aircraft while in contact with this radar facility.",
+      "Your aircraft has been identified on the radar display and radar flight following will be provided until radar identification is terminated.",
+      "Your aircraft has been unidentified and radar contact has been lost",
+      "You will be given traffic advisories until advised the service has been terminated or that radar contact has been lost."
+    ],
+    "correct": 1,
+    "exp": "Istilah 'Radar Contact' berarti posisi pesawat Anda telah teridentifikasi secara positif pada layar radar ATC dan pemantauan radar diberikan hingga layanan radar diakhiri."
+  },
+  {
+    "id": "IR-088",
+    "q": "During the enroute phase of an IFR flight, the pilot is advised \"Radar service terminated\" what action is appropriate?",
+    "options": [
+      "Set transponder to code 1200.",
+      "Resume normal position reporting.",
+      "Activate the IDENT feature of the transponder to re-establish radar contact.",
+      "Return to departure airport."
+    ],
+    "correct": 1,
+    "exp": "Ketika ATC menyatakan 'Radar service terminated', pilot tidak lagi berada di bawah pemantauan radar sehingga wajib kembali melakukan pelaporan posisi secara normal (resume normal position reporting) pada titik lapor wajib."
+  },
+  {
+    "id": "IR-089",
+    "q": "At what point should the timing begin for the first leg outbound in a nonstandard holding pattern?",
+    "options": [
+      "Abeam the holding fix, or wings level, whichever occurs last.",
+      "When the wings are level at the completion of the 180° turn outbound.",
+      "When over or abeam the holding fix, whichever occurs later.",
+      "When the wings are level at the completion of the 90° turn outbound"
+    ],
+    "correct": 0,
+    "exp": "Baik pada standard (belok kanan) maupun nonstandard (belok kiri) holding pattern, penghitungan waktu outbound leg dimulai saat melintas sejajar di samping fix (abeam the holding fix) atau saat sayap sudah datar setelah berbelok (wings level), mana saja yang terjadi paling akhir."
+  },
+  {
+    "id": "IR-090",
+    "q": "To ensure proper airspace protection while holding at 5,000 feet in a civil aircraft, what is the maximum indicated airspeed a pilot should use?",
+    "options": [
+      "200 knots.",
+      "210 knots.",
+      "220 knots.",
+      "230 knots."
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan standar FAA/CASR untuk ketinggian hingga 6,000 ft MSL, kecepatan maksimum holding pattern adalah 200 KIAS (6,001–14,000 ft: 230 KIAS; di atas 14,000 ft: 265 KIAS)."
+  },
+  {
+    "id": "IR-091",
+    "q": "Where a holding pattern is specified in lieu of a procedure turn, the holding maneuver must be executed within:",
+    "options": [
+      "10 knots of the specified holding speed.",
+      "A radius of 5 miles from the holding fix.",
+      "The 1 minute time limitation or DME as specified in the profile view.",
+      "A radius of 5 miles from the station and 200 knots of the holding speed."
+    ],
+    "correct": 2,
+    "exp": "Pada holding pattern pengganti procedure turn (HILO), manuver harus dilaksanakan sesuai batasan waktu 1 menit (atau jarak DME yang tercantum pada tampilan profil peta approach)."
+  },
+  {
+    "id": "IR-092",
+    "q": "Which is true regarding STARs?",
+    "options": [
+      "STARs are used to separate only IFR traffic",
+      "STARs are used to separate IFR and VFR traffic.",
+      "STARs are established to simplify clearance delivery procedures.",
+      "STARs are used at certain airports to decrease traffic congestion."
+    ],
+    "correct": 2,
+    "exp": "Standard Terminal Arrival Routes (STARs) dibuat untuk menyederhanakan prosedur penyampaian clearance dan memperlancar transisi arus kedatangan IFR dari fase en-route menuju area pendekatan terminal."
+  },
+  {
+    "id": "IR-093",
+    "q": "What obstacle clearance and navigation signal coverage is a pilot assured with the Minimum Sector Altitudes depicted on the IAP charts?",
+    "options": [
+      "1,000 feet and acceptable navigation signal coverage within a 25-NM radius of the navigation facility.",
+      "1,000 feet within a 25-NM radius of the navigation facility but not acceptable navigation signal coverage.",
+      "500 feet and acceptable navigation signal coverage within a 25-NM radius of the navigation facility.",
+      "1,500 feet within a 25-NM radius of the navigation facility but not acceptable navigation signal coverage."
+    ],
+    "correct": 1,
+    "exp": "Minimum Sector Altitude (MSA) menjamin jarak bebas rintangan darurat minimal 1,000 ft dalam radius 25 NM dari fasilitas navigasi referensi, tetapi tidak menjamin penerimaan sinyal navigasi pada ketinggian tersebut."
+  },
+  {
+    "id": "IR-094",
+    "q": "RVR minimums for landing are prescribed in an IAP, but RVR is inoperative and cannot be reported for the intended runway at the time. Which of the following would be an operational consideration?",
+    "options": [
+      "RVR minimums which are specified in the procedures should be converted and applied as ground visibility.",
+      "RVR minimums may be disregard, providing the runway has an operative HIRL system.",
+      "RVR minimums may be disregard, providing all other components of the ILS system are operative.",
+      "Answers \"b\" and \"c\" are correct."
+    ],
+    "correct": 0,
+    "exp": "Apabila peralatan RVR tidak beroperasi (inoperative), nilai minimum RVR yang tercantum pada IAP dikonversikan menjadi jarak pandang permukaan (ground/meteorological visibility) menggunakan tabel konversi resmi.",
+    "shuffleOptions": false
+  },
+  {
+    "id": "IR-095",
+    "q": "If it is necessary to remain in the holding pattern after the initial circuit is completed, how many additional circuits may be made?",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "As many as needed."
+    ],
+    "correct": 3,
+    "exp": "Jika pesawat perlu bertahan di dalam holding pattern setelah menyelesaikan sirkuit pertama (misalnya menunggu perbaikan cuaca atau instruksi ATC), pilot dapat melakukan putaran tambahan sebanyak yang diperlukan (as many as needed) sesuai batas bahan bakar dan clearance."
+  },
+  {
+    "id": "IR-096",
+    "q": "When a missed approach is initiated prior to reaching the MAP, the pilot should proceed to the:",
+    "options": [
+      "nearest airport and land.",
+      "initial approach fix and request further clearance.",
+      "MAP at or above the MDA or DH before executing a turning maneuver.",
+      "missed approach fix immediately."
+    ],
+    "correct": 2,
+    "exp": "Jika missed approach diputuskan sebelum mencapai Missed Approach Point (MAP), pilot harus segera mendaki dan tetap terbang lurus menuju MAP pada atau di atas MDA/DH sebelum memulai belokan prosedur missed approach guna menjamin bebas rintangan."
+  },
+  {
+    "id": "IR-097",
+    "q": "You are being vectored to the ILS final approach course, but have not been cleared for the approach. It becomes evident that you will pass through the localizer course. What action should be taken?",
+    "options": [
+      "Turn outbound and make a procedure turn.",
+      "Continue on the assigned heading and query ATC.",
+      "Start a turn to the inbound heading and inquire if you are cleared for the approach.",
+      "Turn inbound and execute the missed approach."
+    ],
+    "correct": 1,
+    "exp": "Jika belum menerima approach clearance dan vektor radar membawa pesawat melewati garis tengah localizer, tetap pertahankan heading terakhir yang diberikan ATC dan segera tanyakan kepada ATC (continue on the assigned heading and query ATC)."
+  },
+  {
+    "id": "IR-098",
+    "q": "When an aircraft is approaching an alternate airport, what minimums apply?",
+    "options": [
+      "The landing minimums published for the approach procedure to be used.",
+      "200 feet and 1/2 mile for precision, or 400 feet and 1 mile for non-precision.",
+      "600 feet and 2 miles for precision, or 800 feet and 2 miles for non-precision.",
+      "1,000 feet and 3 miles for all approaches."
+    ],
+    "correct": 0,
+    "exp": "Syarat 600-2 dan 800-2 hanya berlaku saat perencanaan penerbangan (flight planning). Ketika pesawat benar-benar terbang menuju dan melakukan pendekatan di bandara alternatif, batas minimum yang berlaku adalah landing minimums resmi yang terpublikasi pada chart IAP yang digunakan."
+  }
+]

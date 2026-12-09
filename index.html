@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Type Rating Exam Prep - C208B & PA-34-220T</title>
+    <title>Aviation Exam &amp; Knowledge Portal</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -21,17 +21,10 @@
                     }
                 }
             }
-        }
+        };
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        .glass-card {
-            background: rgba(28, 37, 65, 0.85);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(58, 80, 107, 0.5);
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-cockpit-900 text-slate-100 min-h-screen flex flex-col justify-between selection:bg-amber-500 selection:text-white">
 
@@ -44,14 +37,17 @@
                 </div>
                 <div>
                     <h1 class="font-extrabold text-sm sm:text-base tracking-wide text-white uppercase flex items-center gap-2">
-                        Type Rating Exam Portal
+                        Aviation Exam Portal
                     </h1>
-                    <p id="header-sub" class="text-xs text-slate-400 font-medium">MULTI-FLEET PILOT EVALUATION</p>
+                    <p id="header-sub" class="text-xs text-slate-400 font-medium">PILOT TRAINING &amp; RATING EVALUATION</p>
                 </div>
             </div>
-            <div id="header-nav-right" class="hidden">
-                <button onclick="returnToAircraftMenu()" class="px-3.5 py-1.5 rounded-lg bg-cockpit-700 hover:bg-cockpit-600 text-slate-200 text-xs font-semibold border border-cockpit-600 transition flex items-center gap-1.5 cursor-pointer">
+            <div id="header-nav-right" class="hidden flex items-center gap-2">
+                <button id="btn-back-aircraft" onclick="returnToAircraftMenu()" class="hidden px-3.5 py-1.5 rounded-lg bg-cockpit-700 hover:bg-cockpit-600 text-slate-200 text-xs font-semibold border border-cockpit-600 transition items-center gap-1.5 cursor-pointer">
                     <span>← Ganti Pesawat</span>
+                </button>
+                <button id="btn-back-main" onclick="returnToMainMenu()" class="px-3.5 py-1.5 rounded-lg bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 text-xs font-semibold border border-amber-500/30 transition flex items-center gap-1.5 cursor-pointer">
+                    <span>⌂ Menu Utama</span>
                 </button>
             </div>
         </div>
@@ -60,11 +56,157 @@
     <!-- MAIN APP CONTAINER -->
     <main class="max-w-5xl w-full mx-auto px-4 py-8 flex-grow">
 
-        <!-- ==================== VIEW 0: FLEET / AIRCRAFT SELECTOR ==================== -->
-        <section id="view-fleet-select" class="space-y-8 animate-fadeIn">
+        <!-- ==================== VIEW -1: MAIN PORTAL MENU ==================== -->
+        <section id="view-main-menu" class="space-y-8 animate-fadeIn">
             <div class="text-center max-w-2xl mx-auto space-y-3">
                 <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold tracking-wider uppercase border border-amber-500/20">
-                    PILIH RATING PESAWAT
+                    AVIATION TRAINING CENTER
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+                    Menu Utama Evaluasi &amp; Ujian
+                </h2>
+                <p class="text-sm sm:text-base text-slate-300">
+                    Pilih kategori ujian rating atau pengetahuan penerbangan yang ingin Anda pelajari hari ini, Capt!
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <!-- Category 1: AIRCRAFT RATING -->
+                <div onclick="openCategory('aircraft-rating')" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer hover:border-amber-500/60 transition-all duration-300 group hover:-translate-y-1 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-lg bg-amber-500/10 text-amber-400 text-xs font-bold border border-amber-500/20">
+                                AVAILABLE • 2 FLEETS
+                            </span>
+                            <span class="text-2xl group-hover:scale-110 transition-transform">🛩️</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-amber-400 transition-colors">
+                                AIRCRAFT RATING
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                                Type Rating Exam Portal — Simulasi ujian, latihan soal acak, serta Pilot's Operating Handbook (C208 Caravan &amp; PA-34-220T Seneca V).
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cockpit-700/40">
+                        <div class="w-full py-3 px-4 rounded-xl bg-amber-400 hover:bg-amber-300 text-black font-extrabold text-sm shadow-lg flex items-center justify-between transition group-hover:shadow-amber-400/20">
+                            <span>Buka Aircraft Rating</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: KNOWLEDGE -->
+                <div onclick="openCategory('knowledge')" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer hover:border-sky-500/60 transition-all duration-300 group hover:-translate-y-1 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-lg bg-sky-500/10 text-sky-400 text-xs font-bold border border-sky-500/20">
+                                AVIATION THEORY
+                            </span>
+                            <span class="text-2xl group-hover:scale-110 transition-transform">📚</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-sky-400 transition-colors">
+                                KNOWLEDGE
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                                Kumpulan bank soal dan kuis pengetahuan umum penerbangan (Air Law, Meteorology, Navigation, Human Performance &amp; Principles of Flight).
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cockpit-700/40">
+                        <div class="w-full py-3 px-4 rounded-xl bg-sky-400 hover:bg-sky-300 text-black font-extrabold text-sm shadow-lg flex items-center justify-between transition group-hover:shadow-sky-400/20">
+                            <span>Buka Modul Knowledge</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 3: COMMERCIAL PILOT -->
+                <div onclick="openCategory('commercial-pilot')" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer hover:border-emerald-500/60 transition-all duration-300 group hover:-translate-y-1 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 text-xs font-bold border border-emerald-500/20">
+                                CPL LICENSE PREP
+                            </span>
+                            <span class="text-2xl group-hover:scale-110 transition-transform">👨‍✈️</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-emerald-400 transition-colors">
+                                COMMERCIAL PILOT
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                                Review Commercial Pilot License (CPL) Examination
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cockpit-700/40">
+                        <div class="w-full py-3 px-4 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-black font-extrabold text-sm shadow-lg flex items-center justify-between transition group-hover:shadow-emerald-400/20">
+                            <span>Buka Modul Commercial Pilot</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 4: INSTRUMENT RATING -->
+                <div onclick="openCategory('instrument-rating')" class="glass-card rounded-2xl p-6 sm:p-8 cursor-pointer hover:border-purple-500/60 transition-all duration-300 group hover:-translate-y-1 flex flex-col justify-between shadow-xl">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-lg bg-purple-500/10 text-purple-400 text-xs font-bold border border-purple-500/20">
+                                IFR PROCEDURES
+                            </span>
+                            <span class="text-2xl group-hover:scale-110 transition-transform">🧭</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl sm:text-2xl font-bold text-white group-hover:text-purple-400 transition-colors">
+                                INSTRUMENT RATING
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-400 mt-1">
+                                Review Instrument Rating Examination
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cockpit-700/40">
+                        <div class="w-full py-3 px-4 rounded-xl bg-purple-400 hover:bg-purple-300 text-black font-extrabold text-sm shadow-lg flex items-center justify-between transition group-hover:shadow-purple-400/20">
+                            <span>Buka Modul Instrument Rating</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW -0: COMING SOON MODULE VIEW ==================== -->
+        <section id="view-coming-soon" class="hidden space-y-6 max-w-2xl mx-auto animate-fadeIn">
+            <div class="glass-card rounded-2xl p-8 sm:p-10 text-center space-y-6 shadow-2xl">
+                <div id="cs-icon" class="w-20 h-20 mx-auto rounded-2xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-4xl shadow-inner">
+                    📚
+                </div>
+                <div class="space-y-2">
+                    <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold tracking-wider uppercase border border-amber-500/20">
+                        DALAM PENYUSUNAN
+                    </span>
+                    <h2 id="cs-title" class="text-2xl sm:text-3xl font-extrabold text-white pt-2">
+                        MODUL KNOWLEDGE
+                    </h2>
+                    <p id="cs-desc" class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-lg mx-auto">
+                        Bank soal dan simulasi ujian untuk kategori ini sedang disiapkan dan akan segera ditambahkan.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-cockpit-700/60">
+                    <button onclick="returnToMainMenu()" class="px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-cockpit-900 font-extrabold text-sm shadow-lg transition cursor-pointer">
+                        ← Kembali ke Menu Utama
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 0: FLEET / AIRCRAFT SELECTOR ==================== -->
+        <section id="view-fleet-select" class="hidden space-y-8 animate-fadeIn">
+            <div class="text-center max-w-2xl mx-auto space-y-3">
+                <span class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold tracking-wider uppercase border border-amber-500/20">
+                    TYPE RATING EXAM PORTAL
                 </span>
                 <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
                     Pilih Type Rating Yang Ingin Diuji
@@ -129,15 +271,18 @@
             </div>
         </section>
 
-        <!-- ==================== VIEW 1: AIRCRAFT DASHBOARD ==================== -->
+        <!-- ==================== VIEW 1: AIRCRAFT / MODULE DASHBOARD ==================== -->
         <section id="view-dashboard" class="hidden space-y-6 animate-fadeIn">
             <!-- Hero Banner -->
             <div class="glass-card rounded-2xl p-6 sm:p-8 relative overflow-hidden shadow-2xl">
                 <div class="absolute right-0 top-0 translate-x-8 -translate-y-8 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
                 <div class="relative z-10 space-y-3 max-w-3xl">
-                    <div class="flex items-center gap-2">
+                    <div class="flex flex-wrap items-center gap-2">
                         <span id="dash-badge" class="px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 text-xs font-bold tracking-wider uppercase border border-amber-500/20">
                             PT6A-114A • G1000
+                        </span>
+                        <span id="dash-question-count" class="px-3 py-1 rounded-full bg-cockpit-900/80 text-slate-300 text-xs font-semibold border border-cockpit-700/60">
+                            Memuat bank soal...
                         </span>
                     </div>
                     <h2 id="dash-title" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
@@ -149,8 +294,11 @@
                 </div>
             </div>
 
+            <!-- Error Banner (if JSON fails to load) -->
+            <div id="dash-error" class="hidden p-4 rounded-xl bg-rose-500/10 border border-rose-500/40 text-rose-200 text-xs sm:text-sm leading-relaxed"></div>
+
             <!-- 3 Mode Cards -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div id="dash-modes-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
                 <!-- Mode 1: Simulasi Exam -->
                 <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-amber-500/40 transition">
                     <div class="space-y-4">
@@ -159,10 +307,10 @@
                         </div>
                         <div>
                             <h3 class="text-lg font-bold text-white">Simulasi Exam</h3>
-                            <p class="text-xs text-slate-400 mt-1">Ujian resmi berjangka waktu dengan evaluasi akhir kelulusan.</p>
+                            <p class="text-xs text-slate-400 mt-1">Ujian resmi berjangka waktu dengan soal &amp; opsi jawaban acak.</p>
                         </div>
                     </div>
-                    <button onclick="startBriefing('exam')" class="mt-6 w-full py-3 px-4 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm shadow-lg shadow-amber-600/20 transition flex items-center justify-center gap-2 cursor-pointer">
+                    <button id="btn-mode-exam" onclick="startBriefing('exam')" class="mt-6 w-full py-3 px-4 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm shadow-lg shadow-amber-600/20 transition flex items-center justify-center gap-2 cursor-pointer">
                         <span>Mulai Simulasi Exam</span>
                         <span>→</span>
                     </button>
@@ -179,14 +327,14 @@
                             <p class="text-xs text-slate-400 mt-1">Latihan 30 soal acak dengan pembahasan langsung tiap nomor.</p>
                         </div>
                     </div>
-                    <button onclick="startBriefing('practice')" class="mt-6 w-full py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm shadow-lg shadow-sky-600/20 transition flex items-center justify-center gap-2 cursor-pointer">
+                    <button id="btn-mode-practice" onclick="startBriefing('practice')" class="mt-6 w-full py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm shadow-lg shadow-sky-600/20 transition flex items-center justify-center gap-2 cursor-pointer">
                         <span>Mulai Latihan Soal</span>
                         <span>→</span>
                     </button>
                 </div>
 
                 <!-- Mode 3: Materi Ground School -->
-                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-amber-500/40 transition">
+                <div id="dash-card-material" class="glass-card rounded-2xl p-6 flex flex-col justify-between hover:border-amber-500/40 transition">
                     <div class="space-y-4">
                         <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl font-bold">
                             📖
@@ -251,7 +399,7 @@
                 </div>
             </div>
 
-            <!-- Tab Switcher for Seneca V Sections -->
+            <!-- Tab Switcher for Multi-Part POH -->
             <div id="material-tabs" class="hidden flex items-center gap-2">
                 <button onclick="switchMaterialPart(0)" id="tab-part-0" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-amber-600 text-white cursor-pointer">
                     POH Section 1-5
@@ -291,6 +439,11 @@
                     Pertanyaan soal akan muncul di sini...
                 </h3>
 
+                <!-- Optional Question Image Container -->
+                <div id="question-image-container" class="hidden">
+                    <img id="question-image" src="" alt="Ilustrasi soal" class="max-h-72 mx-auto rounded-xl border border-cockpit-700/80 shadow-lg">
+                </div>
+
                 <!-- Options List -->
                 <div id="options-container" class="space-y-3">
                     <!-- Options injected via JS -->
@@ -299,777 +452,97 @@
                 <!-- Explanation Box (For Practice Mode) -->
                 <div id="explanation-box" class="hidden p-4 rounded-xl bg-cockpit-900/90 border border-cockpit-700/80 space-y-2">
                     <div class="flex items-center gap-2 text-amber-400 font-bold text-xs sm:text-sm">
-                        <span>💡 Penjelasan / Referensi Teknis POH:</span>
+                        <span id="explanation-header-title">💡 Penjelasan / Referensi Teknis POH:</span>
                     </div>
                     <p id="explanation-text" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
                 </div>
             </div>
 
-            <!-- Quiz Footer Controls -->
-            <div class="flex items-center justify-between pt-2">
-                <button onclick="prevQuestion()" id="btn-prev" class="px-5 py-2.5 rounded-xl bg-cockpit-800 hover:bg-cockpit-700 text-slate-200 border border-cockpit-600 font-semibold text-xs sm:text-sm transition flex items-center gap-2 cursor-pointer">
-                    <span>← Sebelumnya</span>
+            <!-- Quiz Navigation Controls -->
+            <div class="flex items-center justify-between gap-4">
+                <button id="btn-prev" onclick="prevQuestion()" class="px-5 py-3 rounded-xl bg-cockpit-800 hover:bg-cockpit-700 text-slate-200 font-semibold text-xs sm:text-sm border border-cockpit-600 transition cursor-pointer">
+                    ← Sebelumnya
                 </button>
-                <div class="flex items-center gap-3">
-                    <button onclick="confirmFinishQuiz()" class="px-5 py-2.5 rounded-xl bg-rose-600/20 hover:bg-rose-600/30 text-rose-400 border border-rose-500/30 font-semibold text-xs sm:text-sm transition cursor-pointer">
-                        Akhiri Ujian
-                    </button>
-                    <button onclick="nextQuestion()" id="btn-next" class="px-6 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm shadow-lg transition flex items-center gap-2 cursor-pointer">
-                        <span id="btn-next-text">Selanjutnya →</span>
-                    </button>
-                </div>
+                <button id="btn-next" onclick="nextQuestion()" class="px-6 py-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-amber-600/20 transition cursor-pointer">
+                    <span id="btn-next-text">Selanjutnya →</span>
+                </button>
             </div>
         </section>
 
-        <!-- ==================== VIEW 3: RESULTS SCREEN ==================== -->
-        <section id="view-result" class="hidden space-y-6 max-w-2xl mx-auto animate-fadeIn">
-            <div class="glass-card rounded-2xl p-6 sm:p-10 text-center space-y-6 shadow-2xl">
-                <div id="result-icon-box" class="w-20 h-20 mx-auto rounded-2xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 text-4xl shadow-inner">
-                    🏆
+        <!-- ==================== VIEW 3: RESULT & REVIEW SCREEN ==================== -->
+        <section id="view-result" class="hidden space-y-8 animate-fadeIn">
+            <div class="glass-card rounded-2xl p-6 sm:p-10 text-center space-y-6 max-w-3xl mx-auto shadow-2xl">
+                <div id="result-icon-box" class="w-20 h-20 mx-auto rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-4xl shadow-inner">
+                    🎉
                 </div>
-                <div class="space-y-2">
-                    <h2 class="text-xl sm:text-2xl font-bold text-white">Evaluasi Sesi Selesai</h2>
-                    <p id="result-subtitle" class="text-xs sm:text-sm text-slate-400">Ringkasan hasil pengerjaan kuis Anda.</p>
-                </div>
-
-                <div class="grid grid-cols-3 gap-3 py-4 border-y border-cockpit-700/60 max-w-md mx-auto">
-                    <div class="p-3 rounded-xl bg-cockpit-900/60 border border-cockpit-700/40">
-                        <p class="text-xs text-slate-400">Total Soal</p>
-                        <p id="res-total" class="text-lg sm:text-xl font-bold text-white mt-1">100</p>
-                    </div>
-                    <div class="p-3 rounded-xl bg-cockpit-900/60 border border-cockpit-700/40">
-                        <p class="text-xs text-slate-400">Jawaban Benar</p>
-                        <p id="res-correct" class="text-lg sm:text-xl font-bold text-emerald-400 mt-1">0</p>
-                    </div>
-                    <div class="p-3 rounded-xl bg-cockpit-900/60 border border-cockpit-700/40">
-                        <p class="text-xs text-slate-400">Skor Akhir</p>
-                        <p id="res-score" class="text-lg sm:text-xl font-bold text-amber-400 mt-1">0%</p>
-                    </div>
+                <div class="space-y-1">
+                    <p id="result-subtitle" class="text-xs font-bold uppercase tracking-wider text-amber-400">Hasil Evaluasi</p>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-white">Sesi Selesai</h2>
                 </div>
 
-                <!-- Evaluasi Status & Pesan Kelulusan -->
+                <!-- Score Summary Grid -->
+                <div class="grid grid-cols-3 gap-3 sm:gap-4 max-w-lg mx-auto">
+                    <div class="p-4 rounded-xl bg-cockpit-900/90 border border-cockpit-700/60">
+                        <span class="text-xs text-slate-400 block">Total Soal</span>
+                        <strong id="res-total" class="text-xl sm:text-2xl font-extrabold text-white">100</strong>
+                    </div>
+                    <div class="p-4 rounded-xl bg-cockpit-900/90 border border-cockpit-700/60">
+                        <span class="text-xs text-slate-400 block">Benar</span>
+                        <strong id="res-correct" class="text-xl sm:text-2xl font-extrabold text-emerald-400">0</strong>
+                    </div>
+                    <div class="p-4 rounded-xl bg-cockpit-900/90 border border-cockpit-700/60">
+                        <span class="text-xs text-slate-400 block">Nilai Akhir</span>
+                        <strong id="res-score" class="text-xl sm:text-2xl font-extrabold text-amber-400">0%</strong>
+                    </div>
+                </div>
+
                 <div id="result-msg-box" class="p-4 rounded-xl bg-cockpit-900/80 border border-cockpit-700 text-sm text-slate-200 leading-relaxed font-medium">
-                    <!-- Dynamic Message -->
+                    <!-- Dynamic evaluation message -->
                 </div>
 
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                    <button onclick="returnToDashboard()" class="px-6 py-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-sm shadow-lg transition cursor-pointer">
-                        Kembali ke Menu Pesawat
+                <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+                    <button onclick="executeStartMode()" class="px-6 py-3 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs sm:text-sm shadow-lg transition cursor-pointer">
+                        🔄 Ulangi Sesi Ini
                     </button>
+                    <button onclick="returnToDashboard()" class="px-6 py-3 rounded-xl bg-cockpit-800 hover:bg-cockpit-700 text-slate-200 font-semibold text-xs sm:text-sm border border-cockpit-600 transition cursor-pointer">
+                        Kembali ke Menu Modul
+                    </button>
+                </div>
+            </div>
+
+            <!-- Detailed Answer Review -->
+            <div class="space-y-4 max-w-4xl mx-auto">
+                <h3 class="text-lg sm:text-xl font-bold text-white px-1">📋 Pembahasan &amp; Kunci Jawaban Lengkap</h3>
+                <div id="review-container" class="space-y-4">
+                    <!-- Review cards injected via JS -->
                 </div>
             </div>
         </section>
 
     </main>
 
+    <!-- CUSTOM NON-BLOCKING DIALOG MODAL -->
+    <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="glass-card rounded-2xl p-6 max-w-md w-full space-y-5 shadow-2xl border border-cockpit-600">
+            <h3 id="modal-title" class="text-lg font-bold text-white">Konfirmasi</h3>
+            <p id="modal-message" class="text-sm text-slate-300 leading-relaxed"></p>
+            <div class="flex items-center justify-end gap-3 pt-2">
+                <button id="modal-btn-cancel" onclick="closeCustomModal()" class="px-4 py-2 rounded-xl bg-cockpit-800 hover:bg-cockpit-700 text-slate-300 text-xs sm:text-sm font-semibold border border-cockpit-600 transition cursor-pointer">
+                    Batal
+                </button>
+                <button id="modal-btn-confirm" class="px-5 py-2 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-bold shadow-lg transition cursor-pointer">
+                    Ya, Lanjutkan
+                </button>
+            </div>
+        </div>
+    </div>
+
     <!-- FOOTER -->
-    <footer class="py-6 text-center text-xs text-slate-500 border-t border-cockpit-800/80 mt-12">
-        <p>Type Rating Exam Prep System • Designed for Professional Aviators</p>
+    <footer class="bg-cockpit-800/60 border-t border-cockpit-700/40 py-4 text-center text-xs text-slate-400">
+        <p>Aviation Exam &amp; Knowledge Portal • Flight Crew Training &amp; Rating Preparation</p>
     </footer>
 
-    <!-- JAVASCRIPT DATA & APP LOGIC -->
-    <script>
-        // ============================================================================
-        // DATABASE CESSNA 208B (100 SOAL)
-        // ============================================================================
-        const C208_QUESTIONS = [
-            { q: "What is the engine model installed on Cessna 208B Grand Caravan?", options: ["PT6A-114A", "PT6A-42", "PT6A-67P", "PT6A-27"], correct: 0, exp: "Cessna 208B Grand Caravan menggunakan mesin turboprop Pratt & Whitney PT6A-114A." },
-            { q: "What is the Takeoff Rated Horsepower of the PT6A-114A engine in C208B?", options: ["600 SHP", "675 SHP", "867 SHP", "500 SHP"], correct: 1, exp: "Mesin PT6A-114A pada C208B menghasilkan tenaga takeoff rated sebesar 675 SHP." },
-            { q: "What type of propeller is installed on the Cessna 208B?", options: ["McCauley 3-blade, constant speed, full feathering, reversible", "Hartzell 4-blade constant speed", "McCauley 2-blade fixed pitch", "Dowty Rotol 6-blade composite"], correct: 0, exp: "C208B menggunakan propeller McCauley berbilah 3, constant speed, full feathering, dan reversible pitch." },
-            { q: "What is the maximum ramp weight of the Cessna 208B Grand Caravan?", options: ["8,807 lbs", "9,062 lbs", "8,000 lbs", "7,350 lbs"], correct: 0, exp: "Maximum Ramp Weight untuk C208B adalah 8,807 lbs." },
-            { q: "What is the maximum takeoff weight (MTOW) of the C208B?", options: ["8,750 lbs", "8,500 lbs", "8,807 lbs", "9,000 lbs"], correct: 1, exp: "Maximum Takeoff Weight (MTOW) C208B adalah 8,750 lbs." },
-            { q: "What is the maximum landing weight of the C208B?", options: ["8,500 lbs", "8,000 lbs", "7,500 lbs", "8,750 lbs"], correct: 0, exp: "Maximum Landing Weight C208B adalah 8,500 lbs." },
-            { q: "What is the total fuel capacity of the C208B?", options: ["335 U.S. gallons", "339 U.S. gallons", "254 U.S. gallons", "400 U.S. gallons"], correct: 1, exp: "Total kapasitas bahan bakar C208B adalah 339 U.S. gallons (332 galon usable)." },
-            { q: "What is the usable fuel capacity of the C208B?", options: ["335 U.S. gallons", "332 U.S. gallons", "320 U.S. gallons", "310 U.S. gallons"], correct: 1, exp: "Bahan bakar yang dapat digunakan (usable fuel) pada C208B adalah 332 U.S. gallons." },
-            { q: "What is the oil capacity of the PT6A-114A engine?", options: ["14 U.S. quarts", "9.5 U.S. quarts", "12 U.S. quarts", "8 U.S. quarts"], correct: 1, exp: "Kapasitas oli total sistem mesin PT6A-114A adalah 9.5 U.S. quarts." },
-            { q: "What is the normal operating oil pressure range for the PT6A-114A?", options: ["40 - 85 PSI", "85 - 105 PSI", "90 - 135 PSI", "120 - 150 PSI"], correct: 1, exp: "Rentang tekanan oli normal adalah 85 hingga 105 PSI (di atas 1,600 RPM)." },
-            { q: "What is the maximum ITT for starting on the C208B?", options: ["1,090°C (2 seconds max)", "925°C (5 seconds max)", "850°C (10 seconds max", "1,000°C (1 second max)"], correct: 0, exp: "Batas maksimal ITT saat engine start adalah 1,090°C selama maksimum 2 detik." },
-            { q: "What is the maximum takeoff ITT limit?", options: ["740°C", "820°C", "805°C", "850°C"], correct: 2, exp: "Maximum takeoff ITT adalah 805°C." },
-            { q: "What is the maximum continuous ITT limit?", options: ["740°C", "805°C", "760°C", "820°C"], correct: 0, exp: "Maximum continuous ITT adalah 740°C." },
-            { q: "What is the maximum propeller speed (RPM) for takeoff and max continuous?", options: ["1,900 RPM", "2,200 RPM", "1,700 RPM", "2,000 RPM"], correct: 0, exp: "Maximum propeller speed adalah 1,900 RPM." },
-            { q: "What is the Vne (Never Exceed Speed) for the C208B?", options: ["175 KIAS", "185 KIAS", "195 KIAS", "210 KIAS"], correct: 0, exp: "Vne (Never Exceed Speed) C208B adalah 175 KIAS." },
-            { q: "What is the Maximum Structural Cruising Speed (Vno)?", options: ["145 KIAS", "155 KIAS", "165 KIAS", "175 KIAS"], correct: 1, exp: "Vno C208B adalah 155 KIAS." },
-            { q: "What is the Maneuvering Speed (Va) at maximum weight (8,750 lbs)?", options: ["135 KIAS", "148 KIAS", "120 KIAS", "150 KIAS"], correct: 1, exp: "Maneuvering speed (Va) pada berat maximum 8,750 lbs adalah 148 KIAS." },
-            { q: "What is the Maximum Flaps Extended Speed (Vfe) for 10° flaps?", options: ["150 KIAS", "175 KIAS", "160 KIAS", "140 KIAS"], correct: 0, exp: "Vfe untuk flap posisi 10° adalah 150 KIAS." },
-            { q: "What is the Maximum Flaps Extended Speed (Vfe) for 20° and 30° (FULL) flaps?", options: ["120 KIAS", "135 KIAS", "140 KIAS", "150 KIAS"], correct: 0, exp: "Vfe untuk flap 20° hingga 30° (FULL) adalah 120 KIAS." },
-            { q: "What is the Maximum Landing Gear Operating Speed (Vlo) for extension?", options: ["150 KIAS", "175 KIAS", "195 KIAS", "no limit"], correct: 1, exp: "Max landing gear operating speed untuk extension adalah 175 KIAS." },
-            { q: "What is the Maximum Landing Gear Operating Speed (Vlo) for retraction?", options: ["150 KIAS", "160 KIAS", "175 KIAS", "140 KIAS"], correct: 0, exp: "Max landing gear operating speed untuk retraction adalah 150 KIAS." },
-            { q: "What is the Maximum Landing Gear Extended Speed (Vle)?", options: ["150 KIAS", "175 KIAS", "195 KIAS", "No limit"], correct: 1, exp: "Max landing gear extended speed (Vle) adalah 175 KIAS." },
-            { q: "What type of electrical system does the C208B use?", options: ["28-volt DC negative ground system", "14-volt DC system", "115-volt AC system", "24-volt dual bus system"], correct: 0, exp: "Sistem kelistrikan C208B menggunakan 28-volt DC dengan negative ground." },
-            { q: "What is the rating of the primary starter-generator on the C208B?", options: ["150 ampere", "200 ampere", "300 ampere", "28 ampere"], correct: 1, exp: "Primary starter-generator memiliki kapasitas 28 volt dan 200 ampere." },
-            { q: "What is the capacity of the standby electrical power generator (alternator)?", options: ["60 ampere", "40 ampere", "75 ampere", "100 ampere"], correct: 1, exp: "Standby alternator menghasilkan daya 40 ampere pada 28 volt." },
-            { q: "What type of battery is installed as the main aircraft battery?", options: ["24-volt Lead-Acid or Ni-Cad battery", "12-volt wet cell battery", "Dual 12V lithium batteries", "Nickel-Iron battery"], correct: 0, exp: "Main battery menggunakan 24-volt Lead-Acid atau Ni-Cad battery." },
-            { q: "Where is the standby power switch located?", options: ["Overhead panel", "Left switch panel", "Pedestal", "Subpanel pilot kiri"], correct: 1, exp: "Standby power switch terletak di left switch panel." },
-            { q: "How many fuel tanks are installed in the C208B?", options: ["2 wing tanks", "4 tanks (2 main, 2 auxiliary)", "6 wing tanks", "1 fuselage tank"], correct: 0, exp: "C208B memiliki 2 tangki utama di sayap (masing-masing terbagi main dan auxiliary secara internal)." },
-            { q: "What is the fuel tank selector valve positions?", options: ["ON, OFF, CROSSFEED", "LEFT, RIGHT, BOTH, OFF", "LEFT, RIGHT, OFF", "MAIN, AUX, OFF"], correct: 1, exp: "Posisi fuel selector valve adalah LEFT, RIGHT, BOTH, dan OFF." },
-            { q: "When is fuel crossfeed recommended during normal operations?", options: ["During takeoff and landing", "To correct lateral fuel imbalance in cruise flight", "During emergency engine shutdown", "Never allowed"], correct: 1, exp: "Fuel crossfeed digunakan untuk menyeimbangkan bahan bakar lateral di sayap saat penerbangan cruise." },
-            { q: "What is the function of the fuel firewall shutoff valve?", options: ["To isolate fuel from the engine during an engine fire", "To drain fuel tanks", "To select auxiliary fuel pumps", "To purge air from fuel lines"], correct: 0, exp: "Firewall fuel shutoff valve memutuskan aliran bahan bakar ke mesin saat terjadi kebakaran di kompartemen mesin." },
-            { q: "What is the primary avionics suite installed in modern C208B Grand Caravan?", options: ["Garmin G1000 Integrated Flight Deck", "Garmin GTN 750", "Avidyne Entegra", "Honeywell Primus Epic"], correct: 0, exp: "C208B modern dilengkapi dengan Garmin G1000 Integrated Flight Deck." },
-            { q: "What does PFD stand for in the Garmin G1000 system?", options: ["Primary Flight Display", "Primary Flight Directory", "Pilot Flight Display", "Power Flight Display"], correct: 0, exp: "PFD adalah singkatan dari Primary Flight Display." },
-            { q: "What does MFD stand for in the Garmin G1000 system?", options: ["Main Flight Deck", "Multi-Function Display", "Master Flight Director", "Manual Flight Data"], correct: 1, exp: "MFD adalah singkatan dari Multi-Function Display." },
-            { q: "What is the purpose of the Attitude and Heading Reference System (AHRS)?", options: ["Provides aircraft attitude, heading, and yaw rate information", "Provides GPS position", "Provides air data like airspeed and altitude", "Controls autopilot servos"], correct: 0, exp: "AHRS menyediakan data sikap pesawat (attitude), heading, dan laju yaw ke PFD." },
-            { q: "What does the Air Data Computer (ADC) supply to the G1000?", options: ["Airspeed, altitude, vertical speed, and outside air temperature", "Engine parameters", "Engine torque and ITT", "Fuel flow and quantity"], correct: 0, exp: "ADC menyuplai data kecepatan udara, ketinggian, vertical speed, dan temperatur udara luar." },
-            { q: "What is the Emergency Power Lever (EPL) used for?", options: ["Mechanical control of fuel flow if the FCU fails", "Emergency gear extension", "Deploying emergency parachute", "Actuating fire extinguishers"], correct: 0, exp: "Emergency Power Lever (EPL) memberikan kontrol mekanis langsung terhadap aliran bahan bakar jika Fuel Control Unit (FCU) mengalami kegagalan." },
-            { q: "What is the procedure for engine flameout in flight (Air Restart)?", options: ["Gas generator speed check, fuel boost pump ON, starter to START", "Pull mixture to idle, feather propeller", "Turn off all avionics, glide to nearest field", "Engage emergency power lever immediately to max"], correct: 0, exp: "Prosedur air restart melibatkan pengecekan Ng, menyalakan fuel boost pump, dan memutar starter switch ke START." },
-            { q: "What is the maximum operating altitude for the C208B?", options: ["25,000 feet", "20,000 feet", "18,000 feet", "30,000 feet"], correct: 1, exp: "Maximum operating altitude untuk C208B adalah 20,000 feet." },
-            { q: "What is the Vso (stall speed in landing configuration)?", options: ["55 KIAS", "62 KIAS", "68 KIAS", "73 KIAS"], correct: 0, exp: "Vso (stall speed dengan flap landing penuh dan gear turun) adalah 55 KIAS." },
-            { q: "What is the Vs (stall speed with flaps up)?", options: ["68 KIAS", "73 KIAS", "62 KIAS", "58 KIAS"], correct: 1, exp: "Vs (stall speed dengan flaps up) adalah 73 KIAS." },
-            { q: "What is the best glide speed (Vyse / Glide) in single engine / emergency glide?", options: ["100 KIAS", "95 KIAS", "120 KIAS", "85 KIAS"], correct: 1, exp: "Kecepatan luncur terbaik (best glide speed) untuk C208B adalah 95 KIAS." },
-            { q: "How is the cabin heating supplied in the C208B?", options: ["Bleed air from the engine compressor", "Combustion heater using aviation fuel", "Electric heating coils", "Exhaust shroud heat exchanger"], correct: 3, exp: "Pemanas kabin pada C208B menggunakan heat exchanger yang mengelilingi exhaust tailpipe mesin." },
-            { q: "What is the function of the inertial separator?", options: ["Prevents ice, snow, and foreign objects from entering the engine inlet", "Separates water from fuel", "Filters engine oil", "Separates hydraulic fluid"], correct: 0, exp: "Inertial separator mencegah es, salju, dan benda asing masuk ke saluran masuk udara (engine inlet)." },
-            { q: "When must the inertial separator be EXTENDED?", options: ["During flight in visible moisture when OAT is +5°C or colder", "Only during takeoff", "During high altitude cruise", "Only during landing roll"], correct: 0, exp: "Inertial separator harus di-EXTEND saat terbang di dalam visible moisture dengan suhu OAT +5°C atau lebih dingin." },
-            { q: "What is the penalty on engine torque when the inertial separator is EXTENDED?", options: ["Approx. 5% to 10% torque loss / ITT limits adjustment", "No penalty", "Fixed 50% power loss", "Engine shutdown"], correct: 0, exp: "Mengaktifkan inertial separator mengakibatkan sedikit penurunan tenaga (penalti torsi/ITT sesuai POH)." },
-            { q: "What is the propeller pitch control lever position for feathering?", options: ["Full forward", "Full aft (FEATHER detent)", "Mid position", "Automatic only"], correct: 1, exp: "Propeller dikendalikan ke posisi feather dengan menarik lever sepenuhnya ke belakang melewati detent (FEATHER)." },
-            { q: "What is the purpose of the standby flight display (backup instrument)?", options: ["Provides independent attitude, airspeed, and altitude if primary G1000 fails", "Powers the autopilot", "Measures fuel flow", "Controls cabin pressurization"], correct: 0, exp: "Standby instrument menyediakan informasi sikap, kecepatan, dan altimeter cadangan jika sistem utama G1000 gagal." },
-            { q: "What is the maximum torque limit for takeoff on the C208B?", options: ["1,950 ft-lbs", "2,100 ft-lbs", "1,800 ft-lbs", "2,300 ft-lbs"], correct: 0, exp: "Batas torsi maksimum takeoff adalah 1,950 ft-lbs." },
-            { q: "What is the maximum propeller RPM overspeed limit?", options: ["1,900 RPM", "2,090 RPM (10% overspeed max brief)", "2,200 RPM", "1,950 RPM"], correct: 1, exp: "Batas overspeed propeller diizinkan hingga 2,090 RPM untuk waktu singkat." },
-            { q: "What is the oil temperature normal operating range?", options: ["0°C to 100°C", "C° to +99°C", "+60°C to +70°C", "-40°C to +60°C"], correct: 1, exp: "Rentang suhu oli normal adalah 0°C hingga +99°C." },
-            { q: "What is the maximum oil temperature limit?", options: ["104°C", "110°C", "99°C", "120°C"], correct: 0, exp: "Batas maksimum temperatur oli adalah 104°C." },
-            { q: "What is the minimum oil temperature for engine start?", options: ["-40°C", "-10°C", "0°C", "+10°C"], correct: 0, exp: "Temperatur oli minimum untuk engine start adalah -40°C." },
-            { q: "What is the function of the fuel boost pump switch positions?", options: ["ON, OFF, AUX", "NORM, ON, OFF", "HIGH, LOW, OFF", "MANUAL, AUTO"], correct: 1, exp: "Saklar fuel boost pump memiliki posisi NORM, ON, dan OFF." },
-            { q: "When should the fuel boost pump be set to ON manually?", options: ["During engine start, auxiliary fuel feed, and system backup", "During normal cruise above 10,000 ft", "During landing flare", "During fuel draining"], correct: 0, exp: "Fuel boost pump dinyalakan secara manual saat engine start, backup kegagalan pompa engine-driven, atau kondisi darurat." },
-            { q: "What is the maximum baggage capacity in the aft main cargo compartment?", options: ["300 lbs", "400 lbs", "840 lbs", "1,000 lbs"], correct: 2, exp: "Kapasitas maksimum bagasi area aft main adalah 840 lbs (tergantung stasiun dan zona berat)." },
-            { q: "What is the maximum baggage weight in the forward baggage compartment?", options: ["100 lbs", "120 lbs", "150 lbs", "200 lbs"], correct: 1, exp: "Kapasitas kompartemen bagasi depan adalah 120 lbs." },
-            { q: "How are the flight controls operated in the C208B?", options: ["Rigid pushrods and cables", "Fully hydraulic actuators", "Fly-by-wire computer systems", "Pneumatic servos"], correct: 0, exp: "Kendali penerbangan C208B dioperasikan secara mekanis menggunakan kabel dan pushrod kaku." },
-            { q: "What type of flaps are installed on the C208B?", options: ["Fowler flaps (electrically operated)", "Plain flaps", "Split flaps", "Slotted hydraulic flaps"], correct: 0, exp: "C208B menggunakan flap jenis Fowler yang digerakkan secara elektrik." },
-            { q: "What is the function of the avionics master switches?", options: ["To protect avionics equipment from transient voltage spikes during engine start", "To turn on autopilot", "To switch GPS frequencies", "To test transponder"], correct: 0, exp: "Avionics master switches melindungi perangkat avionik dari lonjakan tegangan saat menghidupkan mesin." },
-            { q: "What is the recommended tyre pressure for main landing gear?", options: ["50 psi", "60 psi", "70 psi", "85 psi"], correct: 1, exp: "Tekanan ban utama yang direkomendasikan adalah sekitar 60 psi." },
-            { q: "What is the recommended tyre pressure for nose landing gear?", options: ["45 psi", "50 psi", "60 psi", "70 psi"], correct: 1, exp: "Tekanan ban roda hidung (nose gear) adalah 50 hingga 60 psi." },
-            { q: "What is the purpose of the bleed air system in turbine engines?", options: ["Provides air for cabin heating, windshield defrost, and pressurization/pneumatics", "Cooling avionics", "Fuel atomization", "Propeller de-ice fluid pressure"], correct: 0, exp: "Bleed air diambil dari kompresor untuk pemanas kabin, defrost kaca depan, dan sistem pneumatik." },
-            { q: "What is the maximum operating cabin pressure differential?", options: ["4.2 psi", "3.1 psi", "5.0 psi", "2.0 psi"], correct: 1, exp: "Max differential pressure untuk kabin C208B adalah 3.1 psi." },
-            { q: "What action is required if an alternator failure occurs in flight?", options: ["Check circuit breakers, switch to standby power, shed non-essential loads", "Land immediately at nearest airport", "Feather the engine", "Pull emergency fuel shutoff"], correct: 0, exp: "Jika terjadi kegagalan alternator utama, periksa CB, aktifkan standby power, dan kurangi beban kelistrikan non-esensial." },
-            { q: "What is the primary purpose of the fire detector system?", options: ["Warns pilot of engine compartment over-temperature / fire", "Detects cabin smoke", "Detects fuel leak in wing", "Monitors battery temperature"], correct: 0, exp: "Sistem deteksi kebakaran memperingatkan pilot akan suhu berlebih atau api di kompartemen mesin." },
-            { q: "What is the correct propeller feathering procedure during engine failure?", options: ["Condition lever to Feather, Fuel Shutoff valve OFF, Firewall valve CLOSED", "Increase power on working engine", "Switch fuel tanks", "Extend flaps fully"], correct: 0, exp: "Prosedur feathering melibatkan pemindahan condition lever ke feather dan mematikan suplai bahan bakar." },
-            { q: "What is the Vref speed for normal landing approach?", options: ["70 - 75 KIAS", "80 - 85 KIAS", "90 - 95 KIAS", "100 - 105 KIAS"], correct: 1, exp: "Kecepatan pendekatan normal (Vref) adalah sekitar 80 - 85 KIAS tergantung berat." },
-            { q: "What is the maximum crosswind component for takeoff and landing?", options: ["15 knots", "20 knots", "25 knots", "30 knots"], correct: 1, exp: "Batas komponen angin silang (crosswind) demonstrasi adalah 20 knots." },
-            { q: "What is the purpose of the oxygen system in the C208B?", options: ["Supplemental oxygen for crew and passengers at high altitude operations", "Emergency fire suppression", "Engine combustion boost", "Pneumatic de-ice"], correct: 0, exp: "Sistem oksigen menyediakan suplai oksigen tambahan bagi kru dan penumpang pada penerbangan di ketinggian." },
-            { q: "What is the minimum battery voltage required before starting the engine?", options: ["22.0 volts", "24.0 volts", "20.0 volts", "25.5 volts"], correct: 0, exp: "Tegangan baterai minimum sebelum start adalah 22.0 volt (jika menggunakan external power atau battery check)." },
-            { q: "What is the emergency descent speed (Vne / Vmo max glide)?", options: ["150 KIAS", "175 KIAS", "135 KIAS", "165 KIAS"], correct: 1, exp: "Kecepatan descent darurat maksimum adalah 175 KIAS (atau Vne)." },
-            { q: "What is the purpose of the pitot heat system?", options: ["Prevents ice accumulation on pitot tube and static ports", "Heats the fuel lines", "Warms the windshield", "Cools the avionics bay"], correct: 0, exp: "Pitot heat mencegah akumulasi es pada tabung pitot dan port statis." },
-            { q: "When must pitot heat be turned ON?", options: ["In visible moisture when temperature is +4°C or colder", "Only during night flight", "Only above 10,000 feet", "Always during taxi"], correct: 0, exp: "Pitot heat dinyalakan saat terbang di visible moisture dengan suhu +4°C atau lebih dingin." },
-            { q: "What is the correct action if engine oil pressure is below limits?", options: ["Land at nearest suitable airport, reduce power", "Continue flight normally", "Increase power to maximum", "Feather engine immediately if pressure drops to zero"], correct: 3, exp: "Jika tekanan oli turun drastis di bawah batas merah (zero pressure), lakukan shutdown dan feather engine." },
-            { q: "What is the function of the fuel drain valves?", options: ["To drain water and sediment from fuel system during preflight inspection", "To empty fuel tanks completely", "To refuel the aircraft", "To transfer fuel between wings"], correct: 0, exp: "Fuel drain valves digunakan untuk memeriksa adanya kandungan air atau endapan kotoran saat preflight." },
-            { q: "What is the maximum permissible fuel imbalance between left and right tanks?", options: ["100 lbs", "200 lbs", "300 lbs", "50 lbs"], correct: 1, exp: "Perbedaan maksimum bahan bakar antar sayap (fuel imbalance) adalah 200 lbs." },
-            { q: "What is the purpose of the standby vacuum system?", options: ["Provides backup vacuum power for gyroscopic flight instruments if primary fails", "Operates the landing gear", "Drives fuel pumps", "Controls cabin door seal"], correct: 0, exp: "Standby vacuum menyediakan tenaga vakum cadangan untuk instrumen giroskopik." },
-            { q: "What is the normal voltage indication on the 28V DC bus with generator operating?", options: ["27.5 to 29.0 volts", "24.0 volts", "30.5 volts", "22.0 volts"], correct: 0, exp: "Tegangan bus normal saat generator aktif adalah sekitar 27.5 hingga 29.0 volt." },
-            { q: "What is the purpose of the control lock on the C208B?", options: ["Secures flight controls in position against wind gusts when parked", "Locks the cabin doors", "Locks the throttle quadrant", "Locks the rudder pedals during flight"], correct: 0, exp: "Control lock mengunci kendali penerbangan saat parkir agar tidak rusak akibat embusan angin." },
-            { q: "What must be done with the control lock before takeoff?", options: ["Remove and stow it completely", "Leave it engaged for taxi", "Engage position 1", "Check secure"], correct: 0, exp: "Control lock wajib dilepas dan disimpan sepenuhnya sebelum melakukan takeoff." },
-            { q: "What is the primary purpose of the Garmin G1000 reversionary mode (RED BUTTON)?", options: ["Displays all primary flight and engine data on a single screen if one display fails", "Shuts down the avionics", "Reboots the GPS", "Switches to backup battery"], correct: 0, exp: "Reversionary mode (tombol REV di bezel) menggabungkan tampilan PFD dan MFD ke satu layar jika layar lainnya gagal." },
-            { q: "What is the correct procedure if ITT exceeds takeoff limits during start?", options: ["Immediately move Condition Lever to Fuel Cutoff, starter motoring", "Continue start sequence", "Increase throttle", "Turn off battery"], correct: 0, exp: "Jika terjadi hot start (ITT melampaui batas), segera pindahkan condition lever ke cutoff dan lanjutkan motoring." },
-            { q: "What is the maximum operating altitude with full passenger configuration?", options: ["20,000 feet", "15,000 feet", "10,000 feet", "25,000 feet"], correct: 0, exp: "Maximum operating altitude C208B adalah 20,000 feet." },
-            { q: "What is the minimum crew required to operate the C208B?", options: ["One pilot", "Two pilots", "Pilot and flight engineer", "Pilot and navigator"], correct: 0, exp: "C208B disertifikasi untuk dioperasikan oleh minimal satu pilot (single-pilot operation)." },
-            { q: "What is the function of the flap motor thermal switch?", options: ["Protects flap motor from overheating", "Controls flap speed", "Locks flaps in position", "Extends flaps automatically"], correct: 0, exp: "Thermal switch melindungi motor flap dari panas berlebih akibat penggunaan berulang." },
-            { q: "What is the fuel grade approved for the PT6A-114A engine?", options: ["Jet A, Jet A-1, Jet B, JP-4, JP-5, JP-8", "100LL Aviation Gasoline only", "Automotive gasoline", "AVGAS 100/130"], correct: 0, exp: "Mesin turboprop PT6A menggunakan bahan bakar jet (Jet A, Jet A-1, Jet B, dll)." },
-            { q: "Can AVGAS (100LL) be used in the PT6A-114A in an emergency?", options: ["Yes, restricted to 150 hours total time between engine overhauls", "No, never", "Yes, unlimited", "Only for engine start"], correct: 0, exp: "AVGAS dapat digunakan dalam keadaan darurat dengan batasan waktu tertentu sesuai POH." },
-            { q: "What is the purpose of the standby instrument battery test switch?", options: ["Tests the standalone emergency battery pack for the standby instrument", "Tests main battery", "Tests starter-generator", "Tests fire detector"], correct: 0, exp: "Test switch menguji baterai cadangan instrumen darurat." },
-            { q: "What is the maximum towing speed of the C208B?", options: ["Walking speed (do not turn sharp with tow bar beyond limits)", "25 knots", "50 knots", "No limit"], correct: 0, exp: "Pesawat harus ditarik dengan kecepatan berjalan kaki dan tidak melebihi batas sudut belok tow bar." },
-            { q: "What is the procedure when parking on slopes or windy conditions?", options: ["Set parking brake, install wheel chocks, lock control surfaces", "Leave parking brake off", "Leave flaps extended", "Run engines at idle"], correct: 0, exp: "Gunakan rem parkir, pasang ganjal roda (wheel chocks), dan kunci kendali." },
-            { q: "What is the correct propeller lever position for engine shutdown?", options: ["Full forward", "Feather / Fuel Cutoff via condition lever", "Mid range", "Auto feather"], correct: 1, exp: "Matikan mesin dengan memindahkan condition lever ke posisi CUTOFF (feather)." },
-            { q: "What is the purpose of the oil cooler bypass valve?", options: ["Allows cold oil to bypass the cooler until normal operating temperature is reached", "Increases oil pressure", "Drains oil", "Feathers propeller"], correct: 0, exp: "Bypass valve mengalirkan oli dingin melewati cooler hingga suhu kerja normal tercapai." },
-            { q: "What is the maximum wind limit for door operation?", options: ["25 knots component", "40 knots", "10 knots", "No limit"], correct: 0, exp: "Batas angin saat membuka atau menutup pintu kabin adalah 25 knots." },
-            { q: "What is the primary flight instrument source on the G1000 PFD?", options: ["AHRS and ADC data processed digitally", "Vacuum gyros", "Pitot static directly to needles", "Magnetic compass only"], correct: 0, exp: "G1000 menggunakan data digital dari AHRS dan ADC untuk PFD." },
-            { q: "What is the purpose of the standby attitude indicator?", options: ["Independent backup attitude source if primary electrical/AHRS fails", "Primary autopilot controller", "Navigation backup", "Engine monitor backup"], correct: 0, exp: "Standby attitude indicator adalah sumber sikap cadangan yang independen." },
-            { q: "What is the emergency frequency standard in aviation radio?", options: ["121.5 MHz", "123.45 MHz", "118.1 MHz", "122.8 MHz"], correct: 0, exp: "Frekuensi darurat internasional adalah 121.5 MHz." },
-            { q: "What transponder code is set for emergency conditions?", options: ["7700", "7500", "7600", "1200"], correct: 0, exp: "Squawk code darurat adalah 7700 (Hijacking: 7500, Comms Failure: 7600)." },
-            { q: "What transponder code is set for communications failure (Lost Comms)?", options: ["7600", "7700", "7500", "2000"], correct: 0, exp: "Squawk code untuk kegagalan komunikasi radio adalah 7600." },
-            { q: "What transponder code is set for unlawful interference / hijacking?", options: ["7500", "7700", "7600", "7000"], correct: 0, exp: "Squawk code untuk pembajakan/gangguan melawan hukum adalah 7500." },
-            { q: "What is the correct action when encountering severe turbulence?", options: ["Slow down to Maneuvering Speed (Va) or turbulent air penetration speed", "Increase speed to Vne", "Extend flaps fully", "Turn off all flight instruments"], correct: 0, exp: "Kurangi kecepatan ke Maneuvering Speed (Va) saat menghadapi turbulensi parah." },
-            { q: "What is the maximum demonstrated crosswind for takeoff/landing in C208B?", options: ["20 knots", "15 knots", "25 knots", "30 knots"], correct: 0, exp: "Demonstrated crosswind adalah 20 knots." },
-            { q: "What is the primary purpose of the bleed air heating system check during preflight?", options: ["Ensure no exhaust/carbon monoxide leaks into cabin heat system", "Test engine power", "Test fuel flow", "Test electrical bus"], correct: 0, exp: "Pemeriksaan pemanas kabin memastikan tidak ada kebocoran gas buang ke dalam kabin." }
-        ];
-
-        // ============================================================================
-        // DATABASE SENECA V (150 SOAL UNIK - DEDUPLICATED)
-        // ============================================================================
-        const RAW_SENECA_QUESTIONS = [
-            { q: "Where is the location of the Battery?", options: ["Under the raised floorboard in the aft fuselage baggage area", "On the left of Pilot seats", "On the right of Pilot seats", "Between the front seats"], correct: 0, exp: "Baterai terletak di bawah lantai bagasi bagian belakang (aft fuselage baggage area)." },
-            { q: "Where is the location of Circuit Breakers?", options: ["On the right sidewall of the cockpit", "On the left sidewall of the cockpit and on the lower left of the instrument panel", "On the lower right of the instrument panel", "Between the front seats"], correct: 1, exp: "Circuit breakers terletak di dinding samping kiri kokpit serta panel instrumen bagian kiri bawah." },
-            { q: "Below are the exterior lights, except:", options: ["Strobe lights", "Navigation lights", "Landing lights", "Instrument panel flood lightning"], correct: 3, exp: "Instrument panel flood lighting adalah lampu interior kokpit, bukan lampu eksterior." },
-            { q: "Below are interior lights, except:", options: ["Backlit switches", "Backlit avionics equipment", "Navigation lights", "Instrument panel flood lightning"], correct: 2, exp: "Navigation lights adalah lampu navigasi eksterior." },
-            { q: "Where is the location of external power receptacle?", options: ["On the right rear fuselage", "On the left rear fuselage", "On the left front fuselage", "On the right front fuselage"], correct: 0, exp: "External power receptacle terletak di bagian kanan belakang badan pesawat (right rear fuselage)." },
-            { q: "What is the function of external power?", options: ["For emergency battery in flight", "For battery efficiency", "To assist in engine starting during periods of low battery power", "To turn on the lights"], correct: 2, exp: "External power digunakan untuk membantu menyalakan mesin saat daya baterai rendah." },
-            { q: "Where is the location of Alternate Static Source?", options: ["On the left side of the cockpit", "On the right sidewall of the cockpit", "Below the power lever quadrant", "Below the instrument panel to the lower right of the pilot's control column"], correct: 3, exp: "Alternate static source terletak di bawah panel instrumen sebelah kanan bawah kolom kendali pilot." },
-            { q: "Where is the pitot head location installed?", options: ["On the bottom of the left wing", "On the bottom of the right wing", "On the bottom of elevator", "On the bottom of fuselage"], correct: 0, exp: "Pitot head terpasang di bagian bawah sayap kiri." },
-            { q: "Where is the locations of static source pads?", options: ["On the bottom of the left wing", "On the bottom of the right wing", "On each side of the rear fuselage forward of the stabilator", "On the bottom of the fuselage"], correct: 2, exp: "Static source pads terletak di kedua sisi badan pesawat belakang di depan stabilator." },
-            { q: "What is the function of Alternate Static Source?", options: ["For backup the dynamic pressure", "For backup the static pressure using cabin air", "For backup the pilot incapacitation", "For auxiliary flight control"], correct: 1, exp: "Alternate static source berfungsi sebagai cadangan tekanan statis menggunakan udara kabin." },
-            { q: "Where is the location of Stall Warnings Detector?", options: ["On the trailing edge of the right wing", "On the leading edge of the right wing", "On the trailing edge of the left wing", "On the leading edge of the left wing, outboard of the engine nacelle"], correct: 3, exp: "Stall warning detector terletak di leading edge sayap kiri, di luar nacelle mesin." },
-            { q: "How many stall warning detectors Piper Seneca V have?", options: ["1", "3", "2", "4"], correct: 2, exp: "Seneca V dilengkapi dengan 2 stall warning detectors (inboard dan outboard)." },
-            { q: "What is the function of inboard stall warning detector?", options: ["Activates when the flaps are set to 0 to 10 degrees", "Activates the stall indicator when the flaps are in the 25 and 40 degrees positions", "Activates 20 kts above stall speed", "Activates after the stall occur"], correct: 1, exp: "Inboard stall warning aktif saat flap pada posisi 25° dan 40°." },
-            { q: "What is the function of outboard stall warning detector?", options: ["Activates when the flaps are set to 0 to 10 degrees", "Activates the stall indicator when the flaps are in the 25 and 40 degree position", "Activates 20 kts above stall speed", "Activates after the stall occur"], correct: 0, exp: "Outboard stall warning aktif saat flap diset pada 0° hingga 10°." },
-            { q: "When the stall warning will activate?", options: ["Activated while the stall occurring", "Activated after stall occur", "Activated 20 kts above stall speed", "Activated between 5 and 10 kts above stall speed"], correct: 3, exp: "Stall warning berbunyi antara 5 hingga 10 kts di atas kecepatan stall." },
-            { q: "What is the signal frequency of the ELT?", options: ["112 MHz", "206 MHz", "406 MHz", "440 MHz"], correct: 2, exp: "Frekuensi sinyal darurat ELT modern adalah 406 MHz." },
-            { q: "What is the signal frequency for emergency?", options: ["119.7 MHz", "121.5 MHz", "115.8 MHz", "123.2 MHz"], correct: 1, exp: "Frekuensi darurat VHF internasional adalah 121.5 MHz." },
-            { q: "The brake system is filled with:", options: ["MIL-PRF-5606 (petroleum base) hydraulic brake fluid", "Pneumatic brake pressure", "MIL-PRF-0565 hydraulic fluid", "MIL-PRF-220T hydraulic fluid"], correct: 0, exp: "Sistem rem menggunakan cairan hidrolik berbasis minyak bumi MIL-PRF-5606." },
-            { q: "Where is the location of brake reservoir?", options: ["At the bottom of the left wing", "At the top of the rear wall in the forward baggage compartment", "At the bottom of the right wing", "At the top of the left wing"], correct: 1, exp: "Reservoir rem terletak di dinding atas bagian belakang kompartemen bagasi depan." },
-            { q: "The brake system should be checked every:", options: ["10-hour inspection", "100-hour inspection", "50-hour inspection", "25-hour inspection"], correct: 2, exp: "Sistem rem diperiksa setiap inspeksi 50 jam." },
-            { q: "Main landing gear oleo struts should be exposed approx.::", options: ["2.5 inches", "5 inches", "1.2 ± .25 inches", "3.2 ± .5 inches"], correct: 2, exp: "Oleo strut main landing gear terekspos sekitar 1.2 ± .25 inches." },
-            { q: "Nose gear oleo struts should be exposed approx.:", options: ["2.5 inches", "5 inches", "1.2 ± .25 inches", "3.2 ± .5 inches"], correct: 3, exp: "Oleo strut nose gear terekspos sekitar 3.2 ± .5 inches." },
-            { q: "Engine manufacturer for Piper Seneca V:", options: ["Lycoming", "Continental Motors, Inc.", "Rolls-Royce", "Pratt & Whitney"], correct: 1, exp: "Mesin Piper Seneca V diproduksi oleh Continental Motors, Inc. (TSIO-360-RB)." },
-            { q: "Propeller manufacturer for Piper Seneca V:", options: ["McCauley", "Hartzell", "Sensenich", "Airmaster"], correct: 1, exp: "Propeller Seneca V diproduksi oleh Hartzell." },
-            { q: "How many cylinders Piper Seneca V have on each engine?", options: ["4 cylinders", "6 cylinders", "2 cylinders", "8 cylinders"], correct: 1, exp: "Setiap mesin Seneca V memiliki 6 silinder (horizontally opposed)." },
-            { q: "What is the type of Piper Seneca V wing?", options: ["Delta", "Sweptback", "Dihedral", "Anhedral"], correct: 2, exp: "Sayap Seneca V memiliki sudut dihedral." },
-            { q: "Length Wingspan of Piper Seneca V:", options: ["27 ft 24 in", "9 ft 10.8 in", "28 ft 7.44 in", "38 ft 10.87 in"], correct: 3, exp: "Wingspan Piper Seneca V adalah 38 ft 10.87 in." },
-            { q: "The height of Piper Seneca V:", options: ["27 ft 24 in", "28 ft 7.44 in", "9 ft 10.8 in", "38 ft 10.87 in"], correct: 2, exp: "Tinggi pesawat Piper Seneca V adalah 9 ft 10.8 in." },
-            { q: "The length of Piper Seneca V:", options: ["27 ft 24 in", "28 ft 7.44 in", "9 ft 10.8 in", "38 ft 10.87 in"], correct: 1, exp: "Panjang total badan Piper Seneca V adalah 28 ft 7.44 in." },
-            { q: "Main gear tires inflation:", options: ["55 psi", "40 psi", "35 psi", "24 psi"], correct: 0, exp: "Tekanan ban main gear adalah 55 psi." },
-            { q: "Nose gear tire inflation:", options: ["35 psi", "24 psi", "40 psi", "55 psi"], correct: 2, exp: "Tekanan ban nose gear adalah 40 psi." },
-            { q: "Full flow cartridge type oil filters should be replaced each:", options: ["10 hours of operation", "100 hours of operation", "50 hours of operation", "25 hours of operation"], correct: 2, exp: "Filter oli tipe cartridge diganti setiap 50 jam operasional." },
-            { q: "The engine oil be drained and renewed recommended every:", options: ["100 hours of operation", "10 hours of operation", "50 hours of operation", "25 hours of operation"], correct: 0, exp: "Oli mesin dikuras dan diganti setiap 100 jam operasional." },
-            { q: "Transponder code for visual flight:", options: ["7700", "7600", "7500", "1200"], correct: 3, exp: "Kode squawk transponder standar untuk penerbangan visual (VFR) adalah 1200." },
-            { q: "Maximum manifold pressure is:", options: ["33 in. Hg.", "38 in. Hg.", "27 in. Hg.", "14 in. Hg."], correct: 1, exp: "Manifold pressure maksimum adalah 38 in. Hg." },
-            { q: "Never Exceed Speed (Vne):", options: ["128 KIAS", "135 KIAS", "164 KIAS", "204 KIAS"], correct: 3, exp: "Never Exceed Speed (Vne) Seneca V adalah 204 KIAS." },
-            { q: "Maximum Flaps Extended Speed (Vfe) at 10° flap setting:", options: ["128 KIAS", "113 KIAS", "140 KIAS", "120 KIAS"], correct: 2, exp: "Vfe untuk flap 10° adalah 140 KIAS." },
-            { q: "Maximum Flaps Extended Speed (Vfe) at 25° flap setting:", options: ["120 KIAS", "140 KIAS", "113 KIAS", "128 KIAS"], correct: 3, exp: "Vfe untuk flap 25° adalah 128 KIAS." },
-            { q: "Maximum Flaps Extended Speed (Vfe) at 40° flap setting:", options: ["120 KIAS", "113 KIAS", "140 KIAS", "128 KIAS"], correct: 0, exp: "Vfe untuk flap 40° adalah 120 KIAS." },
-            { q: "Maximum Landing Gear Operating Speed (Vlo) while extension:", options: ["122 KIAS", "128 KIAS", "140 KIAS", "107 KIAS"], correct: 1, exp: "Vlo extension adalah 128 KIAS." },
-            { q: "Maximum Landing Gear Operating Speed (Vlo) while retraction:", options: ["122 KIAS", "128 KIAS", "140 KIAS", "107 KIAS"], correct: 3, exp: "Vlo retraction adalah 107 KIAS." },
-            { q: "Maximum Propeller Diameter:", options: ["74 inches", "75 inches", "76 inches", "77 inches"], correct: 2, exp: "Diameter maksimum propeller adalah 76 inches." },
-            { q: "Minimum Propeller Diameter:", options: ["74 inches", "75 inches", "76 inches", "77 inches"], correct: 0, exp: "Diameter minimum propeller adalah 74 inches." },
-            { q: "Turbine Inlet Temperature on Green Arc:", options: ["1200°F to 1700°F", "1000°F to 1650°F", "1100°F to 1650°F", "1200°F to 1650°F"], correct: 3, exp: "Rentang hijau (green arc) TIT adalah 1200°F hingga 1650°F." },
-            { q: "Oil Pressure on Yellow Arc:", options: ["10 psi", "30 psi to 80 psi", "100 psi", "10 psi to 30 psi and 80 psi to 100 psi"], correct: 3, exp: "Kuning (yellow arc) oil pressure adalah 10-30 psi dan 80-100 psi." },
-            { q: "Maximum Positive Load Factor while flaps up:", options: ["3.8 G", "2.0 G", "-1.52 G", "-2.0 G"], correct: 0, exp: "Max positive load factor saat flaps UP adalah +3.8 G." },
-            { q: "Maximum Positive Load Factor while flaps down:", options: ["3.8 G", "2.0 G", "-1.52 G", "-2.0 G"], correct: 1, exp: "Max positive load factor saat flaps DOWN adalah +2.0 G." },
-            { q: "Maximum Negative Load Factor:", options: ["3.8 G", "2.0 G", "-1.52 G", "-2.0 G"], correct: 2, exp: "Max negative load factor adalah -1.52 G." },
-            { q: "How many MFD installed on Piper Seneca V?", options: ["1", "2", "3", "4"], correct: 0, exp: "Seneca V dilengkapi dengan 1 MFD di tengah panel." },
-            { q: "At which RPM the propeller will not feather?", options: ["Below 800 RPM", "Above 800 RPM", "At 1200 RPM", "At 1000 RPM"], correct: 0, exp: "Di bawah 800 RPM, centrifugal stop mencegah propeller masuk ke posisi feather (LOW RPM pin)." },
-            { q: "Why if 1 engine inoperative occurred, the airplane should be banked approximately 5° into the operative engine?", options: ["To restart the engine", "To maximize control effectiveness during the recovery", "To crossfeed the fuel", "To extend the landing gear"], correct: 1, exp: "Bank 5° ke arah mesin yang hidup memaksimalkan efektivitas kendali." },
-            { q: "How to identify the inoperative engine when 1 engine inop occur?", options: ["Retard the throttle", "Applying rudder pressure with 'DEAD FOOT INDICATES DEAD ENGINE'", "Feather the propeller", "Close the mixture"], correct: 1, exp: "Dead foot indicates dead engine (kaki yang menginjak rudder menyusul mesin yang mati)." },
-            { q: "Minimum E-VOLTS indication when the EMERG BATT on ARM position:", options: ["25 volts", "23.3 volts", "24 volts", "22 volts"], correct: 1, exp: "Indikasi minimum E-VOLTS saat EMERG BATT ARM adalah 23.3 volts." },
-            { q: "How many degrees flaps that equipped on Piper Seneca V?", options: ["10°, 25°, 45°", "10°, 25°, 40°", "15°, 30°, 45°", "10°, 30°, 40°"], correct: 1, exp: "Posisi flap Seneca V adalah 10°, 25°, dan 40°." },
-            { q: "What is the fuselage structure of Piper Seneca V?", options: ["Fiberglass", "Steel", "Monocoque", "Semi-monocoque"], correct: 3, exp: "Struktur fuselage Seneca V adalah semi-monocoque." },
-            { q: "Viewed from the cockpit, the right engine rotates to the:", options: ["Forward", "Backward", "Clockwise", "Counterclockwise"], correct: 2, exp: "Mesin kanan berputar searah jarum jam (clockwise)." },
-            { q: "What cooling system to be used in Piper Seneca V?", options: ["Pneumatic Cooled", "Hydraulic Cooled", "Liquid Cooled", "Air Cooled"], correct: 3, exp: "Mesin berpendingin udara (air cooled)." },
-            { q: "The model of fuel injection system that equipped in Piper Seneca V:", options: ["B-58", "PA-34-220T", "TSIO-360RB", "RSA-5AD2"], correct: 2, exp: "Sistem injeksi bahan bakar TSIO-360RB." },
-            { q: "How many blades of each propeller?", options: ["4 blades", "2 blades", "3 blades", "6 blades"], correct: 2, exp: "Setiap propeller memiliki 3 bilah (3 blades)." },
-            { q: "How many propellers Piper Seneca V have?", options: ["1", "4", "3", "2"], correct: 3, exp: "Seneca V memiliki 2 propeller (twin engine)." },
-            { q: "Viewed from the cockpit, the left engine rotates to the:", options: ["Forward", "Clockwise", "Backward", "Counterclockwise"], correct: 3, exp: "Mesin kiri berputar berlawanan arah jarum jam (counterclockwise - counter-rotating)." },
-            { q: "The Piper Seneca V’s propeller is:", options: ["Variable Pitch", "Fixed Pitch", "Have 2 blades", "Equipped with all wood"], correct: 0, exp: "Propeller berjenis variable pitch / constant speed." },
-            { q: "The result of variable pitch is:", options: ["Smooth engine sound", "Variable RPM speed", "Constant RPM speed", "Make the blades stronger"], correct: 2, exp: "Constant RPM speed dipertahankan oleh governor." },
-            { q: "Where is the location of propeller control lever?", options: ["On the right wing", "Engine firewall", "Overhead panel", "Center of the power control quadrant"], correct: 3, exp: "Propeller control lever terletak di tengah quadrant." },
-            { q: "Where is the location of power control quadrant?", options: ["Overhead panel", "On the lower center of the instrument panel", "Engine firewall", "On the right wing"], correct: 1, exp: "Power control quadrant terletak di bagian tengah bawah panel instrumen (pedestal)." },
-            { q: "Function of the cowl flap:", options: ["To regulate cooling air for the engines", "To get steeper approach with constant speed", "Stalling speed decrease", "Brake effectiveness increase"], correct: 0, exp: "Mengatur aliran udara pendingin untuk mesin." },
-            { q: "Location of the cowl flap control levers:", options: ["Engine firewall", "Below the control quadrant", "On the left wing", "Overhead panel"], correct: 1, exp: "Terletak di bawah control quadrant." },
-            { q: "What happen if the alternate air control is in the ON position?", options: ["The engine is operating on unfiltered, heated air", "The engine is operating on filtered air", "The engine is stopped", "The propeller turns feathered"], correct: 0, exp: "Mesin beroperasi menggunakan udara panas yang tidak disaring (unfiltered, heated air)." },
-            { q: "Where is the location of alternate air control lever?", options: ["On the lower center of instrument panel", "Overhead panel", "On the control quadrant just below the engine control levers", "Behind the rudder"], correct: 2, exp: "Terletak di control quadrant tepat di bawah lever kendali mesin." },
-            { q: "OAT stand for:", options: ["Over Air Temperature", "Outside Air Temperature", "Outside Aviation Temperature", "Outside Air Turbulence"], correct: 1, exp: "Outside Air Temperature." },
-            { q: "Where is the location of OAT on PFD?", options: ["In the lower left corner of the PFD", "In the lower right corner of the PFD", "In the lower left corner of the MFD", "In the lower right corner of the MFD"], correct: 0, exp: "Di pojok kiri bawah PFD." },
-            { q: "The AHRS provides:", options: ["Pitch & roll, airspeed and altitude", "Pitch & roll, sideslip and airspeed", "Pitch & roll, sideslip and heading", "Airspeed, altitude and vertical speed"], correct: 2, exp: "Pitch & roll, sideslip dan heading." },
-            { q: "The ADC provides:", options: ["Airspeed, altitude, vertical speed and sideslip", "Airspeed, altitude, vertical speed and heading", "Airspeed, altitude, vertical speed and air temperature", "Airspeed, altitude, vertical speed and pitch & roll"], correct: 2, exp: "Airspeed, altitude, vertical speed dan outside air temperature." },
-            { q: "Function of Yaw Damper:", options: ["To avoid slip/skid", "To provide more yaw", "To provide more roll", "To provide more pitch"], correct: 0, exp: "Menghindari gerak slip/skid (Dutch roll dampening)." },
-            { q: "Where is the location of Emergency Gear Extension?", options: ["Below power quadrant", "Below instrument panel", "Overhead panel", "Below gear selector switch"], correct: 1, exp: "Terletak di bawah panel instrumen." },
-            { q: "What is the function of RAIM?", options: ["To identified malfunctioning satellites and report to the pilot", "To avoid slip/skid", "To land automatically", "A visual enhancement to the G1000"], correct: 0, exp: "Receiver Autonomous Integrity Monitor mendeteksi malfungsi satelit GPS." },
-            { q: "SVS stand for:", options: ["Short Vision System", "Synthetic Vision System", "Synthetic Variable System", "Short Variable System"], correct: 1, exp: "Synthetic Vision System." },
-            { q: "What is the function of SVS?", options: ["To identified malfunctioning satellites and report to the pilot", "A visual enhancement to the G1000", "To land automatically", "To avoid slip/skid"], correct: 1, exp: "Penyempurnaan visual 3D pada G1000." },
-            { q: "Where is the location of MFD?", options: ["On the power quadrant", "Below the power quadrant", "Overhead panel", "In the center of the instrument panel, between the two PFD"], correct: 3, exp: "Di tengah panel instrumen di antara kedua PFD." },
-            { q: "Where is the location of Aspen standby instrument?", options: ["Below the power quadrant", "Overhead panel", "To the left of the Pilots PFD", "Between the two PFD"], correct: 2, exp: "Di sebelah kiri PFD Pilot." },
-            { q: "Where is the location of Gear Selector switch?", options: ["To the left of the Pilots PFD", "To the left of the control quadrant on the instrument panel", "Overhead panel", "Below the power quadrant"], correct: 1, exp: "Di sebelah kiri control quadrant pada panel instrumen." },
-            { q: "What is the function of a convex mirror on the left engine nacelle?", options: ["As a taxiing aid and to visually confirm the condition of the nose gear", "For make up", "To reflecting the light", "To see the traffic behind"], correct: 0, exp: "Sebagai alat bantu taxi dan konfirmasi visual posisi nose gear." },
-            { q: "How much can the nose gear steer?", options: ["22 degrees left, 19 degrees right", "24 degrees left, 27 degrees right", "27 degrees arc either side", "24 degrees arc either side"], correct: 3, exp: "Maksimal sudut kemudi nose gear adalah 24° ke masing-masing sisi (arc either side)." },
-            { q: "Where is the location of Flaps control lever?", options: ["Overhead panel", "On the lower right instrument panel", "On the lower left instrument panel", "On the corner of the pilot seat"], correct: 1, exp: "Di panel instrumen kanan bawah." },
-            { q: "Where is the location of Rudder Trim Control?", options: ["On the lower left instrument panel", "On the lower right instrument panel", "On the control console between the front seats", "On the corner of the passenger seats"], correct: 2, exp: "Di konsol kendali di antara kursi depan." },
-            { q: "The minimum fuel grade for Piper Seneca V:", options: ["100LL Aviation Grade", "98 Octane", "92 Octane", "90 Octan"], correct: 0, exp: "100LL Aviation Grade (Blue)." },
-            { q: "How the X FEED works?", options: ["The engine draws fuel from the carburetor", "The fuel flow shuts off", "The engine draws fuel from the tanks on the same side", "The engine will draw fuel from the tanks on the opposite side"], correct: 3, exp: "Mesin menyedot bahan bakar dari tangki di sisi seberangnya." },
-            { q: "Minimum duration for emergency battery functionality:", options: ["45 minutes", "30 minutes", "60 minutes", "15 minutes"], correct: 1, exp: "Minimum durasi baterai darurat adalah 30 menit." },
-            { q: "Primary Battery Voltage for Piper Seneca V:", options: ["24 volts", "28 volts", "22 volts", "20 volts"], correct: 0, exp: "24 volts." },
-            { q: "Alternator voltage for each engine of Piper Seneca V:", options: ["20 volts", "22 volts", "24 volts", "28 volts"], correct: 3, exp: "28 volts." },
-            { q: "Primary Battery current for Piper Seneca V:", options: ["28 ampere-hour", "24 ampere-hour", "19 ampere-hour", "85 ampere-hour"], correct: 0, exp: "28 ampere-hour." },
-            { q: "Alternator current for Piper Seneca V:", options: ["28 ampere alternators", "85 ampere alternators", "24 ampere alternators", "19 ampere alternators"], correct: 1, exp: "85 ampere alternators." },
-            { q: "What is the make model for Piper Seneca V?", options: ["PA-28-161", "PA-28-181", "PA-34-220T", "TB-10"], correct: 2, exp: "PA-34-220T." },
-            { q: "What is Engine Model Number for Piper Seneca V?", options: ["TSIO-360RB", "SIO-360T", "TSIO-240RB", "SIO-240T"], correct: 0, exp: "TSIO-360RB." },
-            { q: "What is Engine Type for Piper Seneca V?", options: ["Four Cylinders, Direct Drive, Horizontally Opposed, Air Cooled", "Six Cylinders, Direct Drive, Horizontally Opposed, Air Cooled", "Four Cylinders, Direct Drive, Vertically Opposed, Air Cooled", "Six Cylinders, Direct Drive, Vertically Opposed, Air Cooled"], correct: 1, exp: "Six Cylinders, Direct Drive, Horizontally Opposed, Air Cooled." },
-            { q: "What is Propeller Type for Piper Seneca V?", options: ["Constant Speed, Pneumatic Activated, Full Feathering", "Variable Speed, Hydraulically Activated, Full Feathering", "Constant Speed, Hydraulically Activated, Half Feathering", "Constant Speed, Hydraulically Activated, Full Feathering"], correct: 3, exp: "Constant Speed, Hydraulically Activated, Full Feathering." },
-            { q: "What is Rated HP for Piper Seneca V?", options: ["180 BHP", "220 BHP", "160 BHP", "360 BHP"], correct: 1, exp: "220 BHP." },
-            { q: "What is Rated Speed (RPM) for Piper Seneca V?", options: ["2200", "2400", "2600", "2800"], correct: 2, exp: "2600 RPM." },
-            { q: "What is Compression Ratio for Piper Seneca V?", options: ["7.5:1", "8:1", "11:1", "6.5:1"], correct: 0, exp: "7.5:1." },
-            { q: "Fuel Capacity for Piper Seneca V?", options: ["68 (U.S. gal.)", "44 (U.S. gal.)", "128 (U.S. gal.)", "240 (U.S. gal.)"], correct: 2, exp: "128 U.S. gallons." },
-            { q: "Oil capacity for Piper Seneca V?", options: ["6 Quarts", "10 Quarts", "12 Quarts", "8 Quarts"], correct: 1, exp: "10 Quarts." },
-            { q: "What is Aviation Grade for Oil Viscosity Below 40°F?", options: ["1027", "1040", "1100", "1065"], correct: 0, exp: "1027 / SAE 30 or equivalent." },
-            { q: "What is VMCA?", options: ["Ground minimum control speed with one engine inoperative", "Lowest airspeed at which airplane is controllable with one engine operating at takeoff power & no flaps", "Maximum Landing Gear Operating Speed", "Maximum Landing Gear Extended Speed"], correct: 1, exp: "Air minimum control speed dengan satu mesin mati." },
-            { q: "TIT stands for?", options: ["Turbine Inlet Temperature", "Turbine Outlet Temperature", "Torque Inlet Temperature", "Torque Outlet Temperature"], correct: 0, exp: "Turbine Inlet Temperature." },
-            { q: "Maximum Operating Maneuvering Speed (Vo) for 4407 lbs.:", options: ["122 KIAS", "135 KIAS", "128 KIAS", "204 KIAS"], correct: 0, exp: "122 KIAS." },
-            { q: "One Engine Inoperative Best Rate of Climb Speed (VYSE):", options: ["66 KIAS", "88 KIAS", "128 KIAS", "135 KIAS"], correct: 1, exp: "88 KIAS (Blue Line)." },
-            { q: "Air Minimum Control Speed (VMCA):", options: ["128 KIAS", "88 KIAS", "66 KIAS", "135 KIAS"], correct: 2, exp: "66 KIAS (Red Line)." },
-            { q: "Maximum Gear Extended Speed (VLE):", options: ["135 KIAS", "107 KIAS", "128 KIAS", "204 KIAS"], correct: 0, exp: "135 KIAS." },
-            { q: "Maximum Cylinder Head Temperature:", options: ["240°C", "460°C", "240°F", "460°F"], correct: 1, exp: "460°C (460°F equivalent / max CHT)." },
-            { q: "Maximum Oil Temperature:", options: ["460°C", "460°F", "240°C", "240°F"], correct: 2, exp: "240°C." },
-            { q: "Minimum Oil Pressure (red line):", options: ["10 Psi", "50 Psi", "100 Psi", "80 Psi"], correct: 0, exp: "10 Psi." },
-            { q: "Maximum Oil Pressure (red line):", options: ["10 Psi", "50 Psi", "100 Psi", "80 Psi"], correct: 2, exp: "100 Psi." },
-            { q: "Maximum Turbine Inlet Temperature:", options: ["1200°F", "1650°F", "1100°F", "1600°F"], correct: 1, exp: "1650°F." },
-            { q: "Oil Pressure on Green Arc:", options: ["80 Psi to 100 Psi", "10 Psi to 30 Psi", "10 Psi to 100 Psi", "30 Psi to 80 Psi"], correct: 3, exp: "30 Psi to 80 Psi." },
-            { q: "Usable Fuel for Piper Seneca V:", options: ["24 U.S. gal.", "6 U.S. gal.", "122 U.S. gal.", "128 U.S. gal"], correct: 2, exp: "122 U.S. gal usable." },
-            { q: "Unusable Fuel for Piper Seneca V:", options: ["24 U.S. gal.", "6 U.S. gal.", "122 U.S. gal.", "128 U.S. gal."], correct: 1, exp: "6 U.S. gal unusable." },
-            { q: "Maximum Ramp Weight:", options: ["4430 lb", "4407 lb", "2009 lb", "1999 lb"], correct: 0, exp: "4430 lb." },
-            { q: "Maximum Takeoff Weight:", options: ["4430 lb", "4407 lb", "2009 lb", "1999 lb"], correct: 1, exp: "4407 lb." },
-            { q: "Maximum Weights in Forward Baggage Compartment:", options: ["10 lb", "45 lb", "100 lb", "1000 lb"], correct: 2, exp: "100 lb." },
-            { q: "Maximum Weights in Aft Baggage Compartment:", options: ["10 lb", "45 lb", "1000 lb", "100 lb"], correct: 3, exp: "100 lb." },
-            { q: "Maximum number of adult persons on board:", options: ["2 POB", "4 POB", "6 POB", "8 POB"], correct: 2, exp: "6 POB." },
-            { q: "Maximum Structural Cruising Speed (VNO):", options: ["164 KIAS", "204 KIAS", "135 KIAS", "128 KIAS"], correct: 0, exp: "164 KIAS." },
-            { q: "What is maximum altitude for Piper Seneca V if equipped with oxygen?", options: ["25,000 ft", "10,000 ft", "30,000 ft", "15,000 ft"], correct: 0, exp: "25,000 ft." },
-            { q: "PFD stands for:", options: ["Primary Flight Directory", "Primary Flight Display", "Pilot Flight Display", "Pilot Flight Directory"], correct: 1, exp: "Primary Flight Display." },
-            { q: "MFD stands for:", options: ["Multifunction Flight Directory", "Management Flight Display", "Multifunction Flight Display", "Management Flight Directory"], correct: 2, exp: "Multifunction Flight Display." },
-            { q: "AHRS stands for:", options: ["Altitude Heading Reference Synchronize", "Attitude Hearing Reference System", "Altitude Heading Reference System", "Attitude Heading Reference System"], correct: 3, exp: "Attitude and Heading Reference System." },
-            { q: "ADC stands for:", options: ["Attitude Data Computer", "Altitude Data Computer", "Air Data Control", "Air Data Computer"], correct: 3, exp: "Air Data Computer." },
-            { q: "GPS stands for:", options: ["General Positioning System", "Ground Positioning System", "Global Positioning System", "Global Positioning Synchronize"], correct: 2, exp: "Global Positioning System." },
-            { q: "Weather Information displayed on:", options: ["PFD", "MFD", "Standby Instrument", "Checklist"], correct: 1, exp: "MFD (Multi-Function Display)." },
-            { q: "RAIM stands for:", options: ["Receiver Autonomous Integrity Monitor", "Receiver Altitude Integrity Monitor", "Receiver Attitude Integrity Monitor", "Transceiver Altitude Integrity Monitor"], correct: 0, exp: "Receiver Autonomous Integrity Monitor." },
-            { q: "GMA is a component that identified:", options: ["Magnetometer Unit", "Integrated Avionics Unit", "Air Data Computer", "Audio Panel"], correct: 3, exp: "Audio Panel (GMA)." },
-            { q: "GRS is a component that identified:", options: ["Audio Panel", "Attitude and Heading Reference System", "Air Data Computer", "Integrated Avionics Unit"], correct: 1, exp: "Attitude and Heading Reference System (GRS)." },
-            { q: "GDC is a component that identified:", options: ["Magnetometer Unit", "Integrated Avionics Unit", "Air Data Computer", "Audio Panel"], correct: 2, exp: "Air Data Computer (GDC)." },
-            { q: "GIA is a component that identified:", options: ["Audio Panel", "Integrated Avionics Unit", "Magnetometer Unit", "Air Data Computer"], correct: 1, exp: "Integrated Avionics Unit (GIA)." },
-            { q: "GEA is a component that identified:", options: ["Magnetometer Unit", "Air Data Computer", "Engine Airframe Interface Unit", "Audio Panel"], correct: 2, exp: "Engine Airframe Interface Unit (GEA)." },
-            { q: "GMU is a component that identified:", options: ["Magnetometer Unit", "Audio Panel", "Engine Airframe Interface Unit", "Air Data Computer"], correct: 0, exp: "Magnetometer Unit (GMU)." },
-            { q: "TSIO-360RB. 'T' is for:", options: ["Torque", "Temperature", "Turbine", "Turbocharger"], correct: 3, exp: "Turbocharger." },
-            { q: "TSIO-360RB. 'I' is for:", options: ["Integrated", "Instrument", "Infected", "Injection"], correct: 3, exp: "Fuel Injection." },
-            { q: "TSIO-360RB. 'O' is for:", options: ["Overbore Cylinder", "Vertical Cylinder", "Opposed Cylinder", "Outside Cylinder"], correct: 2, exp: "Opposed Cylinder." },
-            { q: "LTSIO-360RB. 'L' means:", options: ["The engine is Lightweight", "Engine position on the left", "Left Hand Rotation Crankshaft", "Low consumption"], correct: 2, exp: "Left Hand Rotation Crankshaft (Counter-rotating)." },
-            { q: "For instrument, Piper Seneca V equipped with:", options: ["Garmin 430", "Garmin G1000", "Garmin GTN 650", "Garmin Fenix 5"], correct: 1, exp: "Garmin G1000." },
-            { q: "How many PFD installed on Piper Seneca V?", options: ["1", "2", "3", "4"], correct: 1, exp: "2 PFD (pilot dan co-pilot)." }
-        ];
-
-        // Deduplicate Seneca V questions to ensure absolute uniqueness
-        function getUniqueQuestions(arr) {
-            const seen = new Set();
-            return arr.filter(item => {
-                const identifier = item.q.trim().toLowerCase();
-                if (seen.has(identifier)) return false;
-                seen.add(identifier);
-                return true;
-            });
-        }
-        const SENECA_QUESTIONS = getUniqueQuestions(RAW_SENECA_QUESTIONS);
-
-        // ============================================================================
-        // FLEET CONFIGURATION & GOOGLE DRIVE MATERIAL LINKS
-        // ============================================================================
-        const FLEET_CONFIG = {
-            c208: {
-                key: 'c208',
-                shortName: 'C208 Caravan',
-                fullName: 'Cessna 208B Grand Caravan',
-                badge: 'PT6A-114A • G1000',
-                headerSub: 'CESSNA 208B GRAND CARAVAN • 100 Q-BANK',
-                menuBadge: 'SINGLE-ENGINE TURBOPROP • 100 SOAL',
-                menuTitle: 'Persiapan Ujian Type Rating C208 Caravan',
-                menuDesc: 'Platform evaluasi, latihan interaktif, materi Ground School, dan pembahasan teknis POH/AFM (PT6A-114A, Electrical, Fuel, Avionics G1000, dan Emergency Procedures).',
-                questions: C208_QUESTIONS,
-                isMultiPartMaterial: false,
-                drivePreviewUrl: 'https://drive.google.com/file/d/1Ovou9wDMnq087IungbY-KOZTqC8qYLJy/preview',
-                driveViewUrl: 'https://drive.google.com/file/d/1Ovou9wDMnq087IungbY-KOZTqC8qYLJy/view?usp=sharing',
-                materialTitle: "Pilot's Operating Handbook - C208 Caravan"
-            },
-            seneca: {
-                key: 'seneca',
-                shortName: 'PA-34-220T Seneca V',
-                fullName: 'Piper PA-34-220T Seneca V',
-                badge: 'MULTI-ENGINE • G1000',
-                headerSub: 'PIPER PA-34-220T SENECA V • 150 Q-BANK',
-                menuBadge: 'MULTI-ENGINE LAND • 150 BANK SOAL',
-                menuTitle: 'Persiapan Ujian Type Rating PA-34-220T Seneca V',
-                menuDesc: 'Platform evaluasi, latihan interaktif, materi Ground School, dan pembahasan teknis POH/AFM (Continental TSIO-360-RB, Multi-Engine Aerodynamics, Systems, dan G1000).',
-                questions: SENECA_QUESTIONS,
-                isMultiPartMaterial: true,
-                parts: [
-                    {
-                        name: 'POH Section 1-5',
-                        previewUrl: 'https://drive.google.com/file/d/1uP0uUJy8SqMEj0fDtbwaBXgsCdh7a0tl/preview',
-                        viewUrl: 'https://drive.google.com/file/d/1uP0uUJy8SqMEj0fDtbwaBXgsCdh7a0tl/view?usp=sharing'
-                    },
-                    {
-                        name: 'POH Section 6-10',
-                        previewUrl: 'https://drive.google.com/file/d/1_8v6gQBUKKfQxD8gl9CE-ySqhZ6MVsmf/preview',
-                        viewUrl: 'https://drive.google.com/file/d/1_8v6gQBUKKfQxD8gl9CE-ySqhZ6MVsmf/view?usp=sharing'
-                    }
-                ],
-                materialTitle: "Pilot's Operating Handbook - PA-34-220T Seneca V"
-            }
-        };
-
-        // ============================================================================
-        // APP STATE VARIABLES
-        // ============================================================================
-        let currentAircraftKey = null;
-        let currentMode = null; // 'exam' or 'practice'
-        let currentQuestions = [];
-        let currentIndex = 0;
-        let userAnswers = {};
-        let scoreCorrect = 0;
-        let timerInterval = null;
-        let remainingSeconds = 0;
-        let currentMaterialPartIndex = 0;
-
-        // ============================================================================
-        // NAVIGATION & VIEW CONTROLLER FUNCTIONS
-        // ============================================================================
-        function selectAircraft(key) {
-            currentAircraftKey = key;
-            const config = FLEET_CONFIG[key];
-
-            document.getElementById('header-sub').innerText = config.headerSub;
-            document.getElementById('header-nav-right').classList.remove('hidden');
-
-            document.getElementById('dash-badge').innerText = config.badge;
-            document.getElementById('dash-title').innerText = config.menuTitle;
-            document.getElementById('dash-desc').innerText = config.menuDesc;
-
-            switchView('view-dashboard');
-        }
-
-        function returnToAircraftMenu() {
-            stopTimer();
-            currentAircraftKey = null;
-            document.getElementById('header-sub').innerText = 'MULTI-FLEET PILOT EVALUATION';
-            document.getElementById('header-nav-right').classList.add('hidden');
-            switchView('view-fleet-select');
-        }
-
-        function returnToDashboard() {
-            stopTimer();
-            switchView('view-dashboard');
-        }
-
-        function switchView(viewId) {
-            const views = ['view-fleet-select', 'view-dashboard', 'view-briefing', 'view-material', 'view-quiz', 'view-result'];
-            views.forEach(id => {
-                const el = document.getElementById(id);
-                if (id === viewId) {
-                    el.classList.remove('hidden');
-                } else {
-                    el.classList.add('hidden');
-                }
-            });
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        // ============================================================================
-        // BRIEFING & MODE STARTER
-        // ============================================================================
-        function startBriefing(mode) {
-            currentMode = mode;
-            const config = FLEET_CONFIG[currentAircraftKey];
-            const titleEl = document.getElementById('briefing-title');
-            const iconEl = document.getElementById('briefing-icon');
-            const descBox = document.getElementById('briefing-desc-box');
-
-            if (mode === 'exam') {
-                iconEl.innerText = '📝';
-                titleEl.innerText = `Briefing Simulasi Exam — ${config.shortName}`;
-                const totalExamQ = (config.key === 'c208') ? 100 : Math.min(100, config.questions.length);
-                const timeStr = (config.key === 'c208') ? '1 Jam 30 Menit (90 Menit)' : '1 Jam (60 Menit)';
-                
-                descBox.innerHTML = `
-                    Kerjakan total <b>${totalExamQ} soal</b> type rating ${config.shortName}. Pembahasan dan kunci jawaban akan ditampilkan setelah simulasi exam selesai, selamat mengerjakan Capt! 😊
-                    <div class="mt-4 pt-4 border-t border-cockpit-700/60 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-                        <div class="p-2.5 rounded-lg bg-cockpit-900 border border-cockpit-700/40">
-                            <span class="text-slate-400 block">Durasi Waktu:</span>
-                            <strong class="text-amber-400 text-sm">${timeStr}</strong>
-                        </div>
-                        <div class="p-2.5 rounded-lg bg-cockpit-900 border border-cockpit-700/40">
-                            <span class="text-slate-400 block">Passing Grade:</span>
-                            <strong class="text-amber-400 text-sm">70% (Min. ${Math.round(totalExamQ * 0.7)} Benar)</strong>
-                        </div>
-                        <div class="p-2.5 rounded-lg bg-cockpit-900 border border-cockpit-700/40">
-                            <span class="text-slate-400 block">Urutan Soal:</span>
-                            <strong class="text-sky-400 text-sm">Acak Otomatis</strong>
-                        </div>
-                    </div>
-                `;
-            } else {
-                iconEl.innerText = '💡';
-                titleEl.innerText = `Briefing Latihan Soal — ${config.shortName}`;
-                descBox.innerHTML = `
-                    Kerjakan Total 30 soal type rating ${config.shortName} yang disusun secara acak, pembahasan akan muncul setelah kalian menjawab, selamat mengerjakan Capt!
-                    <div class="mt-4 pt-4 border-t border-cockpit-700/60 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
-                        <div class="p-2.5 rounded-lg bg-cockpit-900 border border-cockpit-700/40">
-                            <span class="text-slate-400 block">Durasi Waktu:</span>
-                            <strong class="text-sky-400 text-sm">Tanpa Batas Waktu</strong>
-                        </div>
-                        <div class="p-2.5 rounded-lg bg-cockpit-900 border border-cockpit-700/40">
-                            <span class="text-slate-400 block">Penjelasan:</span>
-                            <strong class="text-emerald-400 text-sm">Langsung Muncul Tiap Soal</strong>
-                        </div>
-                        <div class="p-2.5 rounded-lg bg-cockpit-900 border border-cockpit-700/40">
-                            <span class="text-slate-400 block">Evaluasi Akhir:</span>
-                            <strong class="text-amber-400 text-sm">Skor Nilai Akhir</strong>
-                        </div>
-                    </div>
-                `;
-            }
-
-            switchView('view-briefing');
-        }
-
-        function executeStartMode() {
-            const config = FLEET_CONFIG[currentAircraftKey];
-            userAnswers = {};
-            currentIndex = 0;
-
-            if (currentMode === 'exam') {
-                const count = (config.key === 'c208') ? 100 : Math.min(100, config.questions.length);
-                currentQuestions = shuffleArray([...config.questions]).slice(0, count);
-                remainingSeconds = (config.key === 'c208') ? 90 * 60 : 60 * 60;
-                startTimer();
-                document.getElementById('timer-box').classList.remove('hidden');
-                document.getElementById('timer-box').classList.add('flex');
-                document.getElementById('quiz-mode-badge').innerText = `SIMULASI EXAM (${currentQuestions.length} SOAL)`;
-            } else {
-                currentQuestions = shuffleArray([...config.questions]).slice(0, 30);
-                stopTimer();
-                document.getElementById('timer-box').classList.add('hidden');
-                document.getElementById('timer-box').classList.remove('flex');
-                document.getElementById('quiz-mode-badge').innerText = 'LATIHAN SOAL (30 SOAL ACAK)';
-            }
-
-            switchView('view-quiz');
-            renderQuestion();
-        }
-
-        // ============================================================================
-        // MATERIAL VIEWER CONTROLLER
-        // ============================================================================
-        function openMaterialViewer() {
-            const config = FLEET_CONFIG[currentAircraftKey];
-            document.getElementById('material-title').innerText = config.materialTitle;
-
-            const tabsContainer = document.getElementById('material-tabs');
-            if (config.isMultiPartMaterial) {
-                tabsContainer.classList.remove('hidden');
-                tabsContainer.classList.add('flex');
-                currentMaterialPartIndex = 0;
-                updateMaterialTabUI();
-                setPdfSource(config.parts[0].previewUrl, config.parts[0].viewUrl);
-            } else {
-                tabsContainer.classList.add('hidden');
-                tabsContainer.classList.remove('flex');
-                setPdfSource(config.drivePreviewUrl, config.driveViewUrl);
-            }
-
-            switchView('view-material');
-        }
-
-        function switchMaterialPart(index) {
-            currentMaterialPartIndex = index;
-            const config = FLEET_CONFIG[currentAircraftKey];
-            const part = config.parts[index];
-            updateMaterialTabUI();
-            setPdfSource(part.previewUrl, part.viewUrl);
-        }
-
-        function updateMaterialTabUI() {
-            const btn0 = document.getElementById('tab-part-0');
-            const btn1 = document.getElementById('tab-part-1');
-            if (currentMaterialPartIndex === 0) {
-                btn0.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-amber-600 text-white cursor-pointer";
-                btn1.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-cockpit-800 hover:bg-cockpit-700 text-slate-300 border border-cockpit-600 cursor-pointer";
-            } else {
-                btn1.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-amber-600 text-white cursor-pointer";
-                btn0.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-cockpit-800 hover:bg-cockpit-700 text-slate-300 border border-cockpit-600 cursor-pointer";
-            }
-        }
-
-        function setPdfSource(previewUrl, viewUrl) {
-            document.getElementById('pdf-iframe').src = previewUrl;
-            document.getElementById('btn-drive-external').href = viewUrl;
-        }
-
-        // ============================================================================
-        // QUIZ RENDER & INTERACTION ENGINE
-        // ============================================================================
-        function shuffleArray(array) {
-            for (let i = array.length - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                [array[i], array[j]] = [array[j], array[i]];
-            }
-            return array;
-        }
-
-        function renderQuestion() {
-            const q = currentQuestions[currentIndex];
-            document.getElementById('quiz-counter').innerText = `Soal ${currentIndex + 1} dari ${currentQuestions.length}`;
-            document.getElementById('question-text').innerText = `${currentIndex + 1}. ${q.q}`;
-
-            const optContainer = document.getElementById('options-container');
-            optContainer.innerHTML = '';
-
-            const userSelected = userAnswers[currentIndex];
-            const isAnswered = userSelected !== undefined;
-
-            q.options.forEach((optText, optIdx) => {
-                const btn = document.createElement('button');
-                btn.className = "w-full text-left p-4 rounded-xl border transition flex items-start gap-3 cursor-pointer ";
-                
-                let styleClass = "bg-cockpit-900/60 border-cockpit-700/60 hover:border-amber-500/50 hover:bg-cockpit-800/80 text-slate-200";
-
-                if (isAnswered) {
-                    btn.disabled = true;
-                    if (currentMode === 'practice') {
-                        if (optIdx === q.correct) {
-                            styleClass = "bg-emerald-500/10 border-emerald-500 text-emerald-200 font-semibold";
-                        } else if (optIdx === userSelected && userSelected !== q.correct) {
-                            styleClass = "bg-rose-500/10 border-rose-500 text-rose-200";
-                        } else {
-                            styleClass = "bg-cockpit-900/40 border-cockpit-800 text-slate-500 opacity-60";
-                        }
-                    } else {
-                        if (optIdx === userSelected) {
-                            styleClass = "bg-amber-500/20 border-amber-500 text-amber-200 font-semibold";
-                        } else {
-                            styleClass = "bg-cockpit-900/40 border-cockpit-800 text-slate-400";
-                        }
-                    }
-                }
-
-                btn.className += styleClass;
-                btn.innerHTML = `
-                    <span class="w-6 h-6 rounded-lg bg-cockpit-800 border border-cockpit-600 flex items-center justify-center text-xs font-bold text-slate-300 flex-shrink-0 mt-0.5">${String.fromCharCode(65 + optIdx)}</span>
-                    <span class="text-sm sm:text-base leading-snug">${optText}</span>
-                `;
-
-                if (!isAnswered) {
-                    btn.onclick = () => selectOption(optIdx);
-                }
-
-                optContainer.appendChild(btn);
-            });
-
-            // Explanation box handling
-            const expBox = document.getElementById('explanation-box');
-            const expText = document.getElementById('explanation-text');
-            if (currentMode === 'practice' && isAnswered) {
-                expText.innerText = q.exp;
-                expBox.classList.remove('hidden');
-            } else {
-                expBox.classList.add('hidden');
-            }
-
-            // Navigation buttons state
-            document.getElementById('btn-prev').style.visibility = currentIndex === 0 ? 'hidden' : 'visible';
-            const nextBtnText = document.getElementById('btn-next-text');
-            if (currentIndex === currentQuestions.length - 1) {
-                nextBtnText.innerText = currentMode === 'exam' ? 'Selesai & Kumpulkan Ujian 🏁' : 'Selesai & Lihat Skor 🏁';
-            } else {
-                nextBtnText.innerText = 'Selanjutnya →';
-            }
-        }
-
-        function selectOption(optIdx) {
-            userAnswers[currentIndex] = optIdx;
-            renderQuestion();
-            if (currentMode === 'practice') {
-                // Auto advance or keep for viewing explanation
-            }
-        }
-
-        function nextQuestion() {
-            if (currentIndex < currentQuestions.length - 1) {
-                currentIndex++;
-                renderQuestion();
-            } else {
-                confirmFinishQuiz();
-            }
-        }
-
-        function prevQuestion() {
-            if (currentIndex > 0) {
-                currentIndex--;
-                renderQuestion();
-            }
-        }
-
-        // ============================================================================
-        // TIMER CONTROLLER
-        // ============================================================================
-        function startTimer() {
-            stopTimer();
-            updateTimerDisplay();
-            timerInterval = setInterval(() => {
-                remainingSeconds--;
-                updateTimerDisplay();
-                if (remainingSeconds <= 0) {
-                    stopTimer();
-                    alertTimeOut();
-                }
-            }, 1000);
-        }
-
-        function stopTimer() {
-            if (timerInterval) {
-                clearInterval(timerInterval);
-                timerInterval = null;
-            }
-        }
-
-        function updateTimerDisplay() {
-            const hours = Math.floor(remainingSeconds / 3600);
-            const minutes = Math.floor((remainingSeconds % 3600) / 60);
-            const seconds = remainingSeconds % 60;
-            document.getElementById('timer-display').innerText = 
-                `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
-        }
-
-        function alertTimeOut() {
-            alert('Waktu ujian telah habis! Jawaban Anda akan otomatis dikumpulkan.');
-            finishQuiz();
-        }
-
-        function confirmFinishQuiz() {
-            const answeredCount = Object.keys(userAnswers).length;
-            const total = currentQuestions.length;
-            if (answeredCount < total) {
-                if (!confirm(`Anda baru menjawab ${answeredCount} dari ${total} soal. Yakin ingin mengakhiri sesi ini?`)) {
-                    return;
-                }
-            }
-            finishQuiz();
-        }
-
-        // ============================================================================
-        // SCORING & EVALUATION
-        // ============================================================================
-        function finishQuiz() {
-            stopTimer();
-            scoreCorrect = 0;
-            currentQuestions.forEach((q, idx) => {
-                if (userAnswers[idx] === q.correct) {
-                    scoreCorrect++;
-                }
-            });
-
-            const total = currentQuestions.length;
-            const scorePercent = Math.round((scoreCorrect / total) * 100);
-
-            document.getElementById('res-total').innerText = total;
-            document.getElementById('res-correct').innerText = scoreCorrect;
-            document.getElementById('res-score').innerText = `${scorePercent}%`;
-
-            const iconBox = document.getElementById('result-icon-box');
-            const msgBox = document.getElementById('result-msg-box');
-            const subTitle = document.getElementById('result-subtitle');
-
-            if (currentMode === 'exam') {
-                const passingGrade = 70;
-                if (scorePercent >= passingGrade) {
-                    iconBox.innerHTML = '🎉';
-                    iconBox.className = "w-20 h-20 mx-auto rounded-2xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-4xl shadow-inner";
-                    subTitle.innerText = "Hasil Simulasi Exam Type Rating";
-                    msgBox.className = "p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm text-emerald-200 leading-relaxed font-medium";
-                    msgBox.innerHTML = `Selamat anda lulus, Gassskan ambil rating C208 & terbang capt. Semoga berhasil! 🫡`;
-                } else {
-                    iconBox.innerHTML = '⚠️';
-                    iconBox.className = "w-20 h-20 mx-auto rounded-2xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 text-4xl shadow-inner";
-                    subTitle.innerText = "Hasil Simulasi Exam Type Rating";
-                    msgBox.className = "p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-sm text-rose-200 leading-relaxed font-medium";
-                    msgBox.innerHTML = `Masih belum memenuhi passing grade capt, coba di review kembali materinya ya 😊`;
-                }
-            } else {
-                iconBox.innerHTML = '🏆';
-                iconBox.className = "w-20 h-20 mx-auto rounded-2xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 text-4xl shadow-inner";
-                subTitle.innerText = "Hasil Sesi Latihan Soal";
-                msgBox.className = "p-4 rounded-xl bg-cockpit-900/80 border border-cockpit-700 text-sm text-slate-200 leading-relaxed font-medium";
-                msgBox.innerHTML = `Sesi latihan selesai! Anda berhasil menjawab ${scoreCorrect} soal dengan benar dari ${total} soal latihan. Terus tingkatkan penguasaan materi POH Anda, Capt!`;
-            }
-
-            switchView('view-result');
-        }
-    </script>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
