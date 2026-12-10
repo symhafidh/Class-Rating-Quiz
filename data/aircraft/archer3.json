@@ -361,7 +361,7 @@
   },
   {
     "id": "ARC3-031",
-    "q": "According to the G1000 minimum equipment limitations (Section 2.23m), which statement is TRUE?",
+    "q": "Regarding G1000 minimum equipment requirements on the PA-28-181 Archer III, which statement is TRUE?",
     "options": [
       "Flight in IFR is permitted with only 1 GIA operative",
       "If the MFD is inoperative, the PFD must be operative for ALL flight operations",
@@ -373,15 +373,15 @@
   },
   {
     "id": "ARC3-032",
-    "q": "Under G1000 Avionics Limitations (Section 2.23), how may Synthetic Vision System (SVS), Traffic Display, and Datalink Weather be used?",
+    "q": "What are the recommended throttle opening positions for a Normal Start — Cold Engine versus a Normal Start — Hot Engine on the Archer III?",
     "options": [
-      "SVS may be used as a primary source for obstacle and terrain avoidance",
-      "Traffic display may be used as the sole basis for aircraft collision avoidance maneuvering",
-      "SVS alone is prohibited for navigation/terrain avoidance, traffic is only an aid to visual acquisition, and datalink weather is supplemental only",
-      "Datalink weather may replace official preflight weather briefings"
+      "Cold engine: 1/4 inch open; Hot engine: 1/2 inch open",
+      "Cold engine: 1/2 inch open; Hot engine: 1/4 inch open",
+      "Cold engine: Full open; Hot engine: Closed",
+      "Cold engine: Closed; Hot engine: 1/4 inch open"
     ],
-    "correct": 2,
-    "exp": "Sesuai POH Section 2.23(i)-(k), SVS dilarang digunakan sendirian untuk navigasi atau menghindari medan/rintangan, tampilan lalu lintas hanya alat bantu visual (bukan dasar manuver sendiri), dan cuaca datalink hanya bersifat tambahan (supplemental)."
+    "correct": 0,
+    "exp": "Sesuai POH Section 4.5d (hal. 4-10 dan 4-11), untuk start mesin dingin (Cold Engine) throttle dibuka 1/4 inci, sedangkan untuk start mesin panas (Hot Engine) throttle dibuka 1/2 inci."
   },
   {
     "id": "ARC3-033",
@@ -517,7 +517,7 @@
   },
   {
     "id": "ARC3-044",
-    "q": "According to POH Section 3.5d and 10.3(d), what is the proper rule for resetting a tripped circuit breaker in flight?",
+    "q": "What is the proper rule for resetting a tripped circuit breaker in flight on the Archer III?",
     "options": [
       "Reset any tripped circuit breaker immediately as many times as needed",
       "Only reset essential systems after waiting at least 1 minute and verifying no smoke/burning smell; if it trips a second time, leave it out",
@@ -865,7 +865,7 @@
   },
   {
     "id": "ARC3-073",
-    "q": "According to POH Section 5.3, what important caution applies to the Performance Graphs?",
+    "q": "What important caution applies when using the Archer III Performance Graphs for flight planning?",
     "options": [
       "The charts include a built-in 25% safety factor for grass runways",
       "The charts are unfactored and extrapolation beyond chart limits must not be used for flight planning",
@@ -877,7 +877,7 @@
   },
   {
     "id": "ARC3-074",
-    "q": "According to POH Section 5 (Figures 5-20, 5-20a, 5-20b), what are the published cruise fuel flows for 55% (Best Economy), 65% (Best Economy), and 75% (Best Power) power settings?",
+    "q": "What are the published cruise fuel flows on the Archer III for 55% (Best Economy), 65% (Best Economy), and 75% (Best Power) power settings?",
     "options": [
       "7.0 GPH, 8.5 GPH, and 10.0 GPH",
       "8.2 GPH, 9.5 GPH, and 11.0 GPH",
@@ -973,7 +973,7 @@
   },
   {
     "id": "ARC3-082",
-    "q": "During the official Airplane Weighing Procedure (Section 6.3), where should the pilot and copilot seats be positioned?",
+    "q": "During the Airplane Weighing Procedure on the Archer III, where should the pilot and copilot seats be positioned?",
     "options": [
       "Full forward position",
       "Fourth (4th) notch aft of the forward position",
@@ -1189,7 +1189,7 @@
   },
   {
     "id": "ARC3-100",
-    "q": "When should anti-collision (strobe) lights NOT be operated according to POH Sections 7.17 and 10.3(f)?",
+    "q": "When should anti-collision (strobe) lights NOT be operated on the PA-28-181 Archer III?",
     "options": [
       "During daytime VFR cruise flight",
       "When flying through cloud, fog, or haze (spatial disorientation hazard) and in close proximity to the ground during taxi, takeoff, or landing",
