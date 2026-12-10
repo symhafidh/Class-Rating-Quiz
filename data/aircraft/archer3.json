@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "ARC3-001",
+    "q": "What is the engine model installed on the Piper PA-28-181 Archer III?",
+    "options": [
+      "Lycoming O-360-A4M",
+      "Lycoming IO-360-L2A",
+      "Continental IO-360-ES",
+      "Lycoming O-320-D3G"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 1.3 (Engines), Piper PA-28-181 Archer III menggunakan mesin tunggal Lycoming O-360-A4M."
+  },
+  {
+    "id": "ARC3-002",
+    "q": "What is the rated takeoff horsepower and maximum propeller RPM of the Archer III engine?",
+    "options": [
+      "160 BHP at 2,700 RPM",
+      "180 BHP at 2,700 RPM",
+      "200 BHP at 2,700 RPM",
+      "180 BHP at 2,500 RPM"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.3 dan 2.7, mesin Lycoming O-360-A4M menghasilkan daya lepas landas terukur 180 BHP pada kecepatan maksimum 2,700 RPM."
+  },
+  {
+    "id": "ARC3-003",
+    "q": "Which description accurately matches the engine type of the PA-28-181 Archer III?",
+    "options": [
+      "Four cylinder, direct drive, horizontally opposed, air cooled",
+      "Six cylinder, geared drive, horizontally opposed, liquid cooled",
+      "Four cylinder, turbocharged, fuel injected, air cooled",
+      "Four cylinder, geared drive, inline, air cooled"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 1.3(j), mesin Archer III adalah 4 silinder, penggerak langsung (direct drive), berlawanan horizontal (horizontally opposed), berpendingin udara (air cooled), dan berkarburator."
+  },
+  {
+    "id": "ARC3-004",
+    "q": "What are the displacement and compression ratio of the Lycoming O-360-A4M engine?",
+    "options": [
+      "320.0 cubic inches and 7.5:1",
+      "361.0 cubic inches and 8.5:1",
+      "360.0 cubic inches and 9.0:1",
+      "380.0 cubic inches and 8.0:1"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.3(h)-(i), kapasitas ruang bakar (displacement) adalah 361.0 cubic inches dengan rasio kompresi 8.5:1."
+  },
+  {
+    "id": "ARC3-005",
+    "q": "What propeller is installed on the Piper PA-28-181 Archer III?",
+    "options": [
+      "McCauley 2-blade constant-speed, 74-inch diameter",
+      "Sensenich 76EM8S14-0-62 2-blade fixed-pitch, 76-inch diameter",
+      "Hartzell 3-blade constant-speed, 76-inch diameter",
+      "Sensenich 2-blade fixed-pitch, 74-inch diameter"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.5 dan 2.7, Archer III menggunakan propeller Sensenich model 76EM8S14-0-62, 2 bilah, fixed-pitch dengan diameter tetap 76 inci (minimum 76 in., maksimum 76 in.)."
+  },
+  {
+    "id": "ARC3-006",
+    "q": "What are the total fuel capacity and total usable fuel of the PA-28-181 Archer III?",
+    "options": [
+      "48 U.S. gallons total; 46 U.S. gallons usable",
+      "50 U.S. gallons total; 48 U.S. gallons usable",
+      "52 U.S. gallons total; 50 U.S. gallons usable",
+      "50 U.S. gallons total; 45 U.S. gallons usable"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.7 dan 2.21, total kapasitas bahan bakar adalah 50 U.S. gallons (25 gal per sayap), dengan 48 U.S. gallons usable (24 gal per sayap) dan 2 U.S. gallons unusable (1 gal per sayap)."
+  },
+  {
+    "id": "ARC3-007",
+    "q": "What is the minimum approved aviation fuel grade for the PA-28-181 Archer III?",
+    "options": [
+      "80/87 Red AVGAS",
+      "100 Green or 100LL Blue Aviation Grade (AVGAS ONLY)",
+      "Jet A or Jet A-1",
+      "91/96 Automotive Mogas"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.7, 2.7, dan 8.21, bahan bakar minimum yang disetujui adalah AVGAS 100 (hijau) atau 100LL (biru). Penggunaan oktan lebih rendah dapat merusak mesin dan membatalkan garansi."
+  },
+  {
+    "id": "ARC3-008",
+    "q": "What is the total oil capacity of the Archer III engine?",
+    "options": [
+      "6 U.S. quarts",
+      "7 U.S. quarts",
+      "8 U.S. quarts",
+      "10 U.S. quarts"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 1.9(a), kapasitas oli mesin Lycoming O-360-A4M adalah 8 U.S. quarts."
+  },
+  {
+    "id": "ARC3-009",
+    "q": "What are the Maximum Ramp Weight and Maximum Takeoff/Landing Weight in the Normal Category?",
+    "options": [
+      "2,558 lbs Ramp; 2,550 lbs Takeoff and Landing",
+      "2,550 lbs Ramp; 2,500 lbs Takeoff and Landing",
+      "2,458 lbs Ramp; 2,450 lbs Takeoff and Landing",
+      "2,138 lbs Ramp; 2,130 lbs Takeoff and Landing"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 1.11 dan 2.11, pada Kategori Normal, Maximum Ramp Weight adalah 2,558 lbs, sedangkan Maximum Takeoff Weight dan Maximum Landing Weight masing-masing 2,550 lbs."
+  },
+  {
+    "id": "ARC3-010",
+    "q": "What are the Maximum Ramp Weight and Maximum Takeoff/Landing Weight in the Utility Category?",
+    "options": [
+      "2,338 lbs Ramp; 2,330 lbs Takeoff and Landing",
+      "2,138 lbs Ramp; 2,130 lbs Takeoff and Landing",
+      "2,258 lbs Ramp; 2,250 lbs Takeoff and Landing",
+      "2,050 lbs Ramp; 2,000 lbs Takeoff and Landing"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.11 dan 2.11, pada Kategori Utility, Maximum Ramp Weight adalah 2,138 lbs dan Maximum Takeoff/Landing Weight adalah 2,130 lbs."
+  },
+  {
+    "id": "ARC3-011",
+    "q": "What is the maximum allowable weight in the baggage compartment in Normal and Utility categories?",
+    "options": [
+      "200 lbs in Normal Category; 100 lbs in Utility Category",
+      "200 lbs in Normal Category; 0 lbs in Utility Category",
+      "150 lbs in Normal Category; 0 lbs in Utility Category",
+      "250 lbs in Normal Category; 50 lbs in Utility Category"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.11(d) dan 2.11(c), batas maksimum bagasi adalah 200 lbs untuk Normal Category dan 0 lbs (tidak diperbolehkan membawa bagasi) pada Utility Category. Volume kompartemen bagasi adalah 24 cubic feet."
+  },
+  {
+    "id": "ARC3-012",
+    "q": "What are the specific Wing Loading and Power Loading of the PA-28-181 Archer III at maximum gross weight?",
+    "options": [
+      "15.0 lbs/sq. ft. and 14.2 lbs/hp",
+      "14.2 lbs/sq. ft. and 15.0 lbs/hp",
+      "16.5 lbs/sq. ft. and 12.8 lbs/hp",
+      "13.5 lbs/sq. ft. and 16.0 lbs/hp"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 1.17, Wing Loading Archer III adalah 15.0 lbs per sq. ft. dan Power Loading adalah 14.2 lbs per hp."
+  },
+  {
+    "id": "ARC3-013",
+    "q": "What is the Never Exceed Speed (VNE) of the PA-28-181 Archer III?",
+    "options": [
+      "148 KIAS (154 KCAS)",
+      "154 KIAS (148 KCAS)",
+      "160 KIAS (154 KCAS)",
+      "125 KIAS (121 KCAS)"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.3 (Airspeed Limitations), Never Exceed Speed (VNE) adalah 154 KIAS (148 KCAS) dan ditandai garis merah radial pada indikator kecepatan."
+  },
+  {
+    "id": "ARC3-014",
+    "q": "What is the Maximum Structural Cruising Speed (VNO) of the Archer III?",
+    "options": [
+      "113 KIAS (111 KCAS)",
+      "125 KIAS (121 KCAS)",
+      "135 KIAS (130 KCAS)",
+      "140 KIAS (135 KCAS)"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.3, Maximum Structural Cruising Speed (VNO) adalah 125 KIAS (121 KCAS). Kecepatan ini tidak boleh dilampaui kecuali di udara tenang (smooth air) dan dengan kewaspadaan."
+  },
+  {
+    "id": "ARC3-015",
+    "q": "What is the Maximum Operating Maneuvering Speed (Vo) of the Archer III at 2,550 lbs and at 1,917 lbs gross weight?",
+    "options": [
+      "113 KIAS at 2,550 lbs; 98 KIAS at 1,917 lbs",
+      "125 KIAS at 2,550 lbs; 102 KIAS at 1,917 lbs",
+      "102 KIAS at 2,550 lbs; 89 KIAS at 1,917 lbs",
+      "118 KIAS at 2,550 lbs; 95 KIAS at 1,917 lbs"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 2.3, Vo (Maximum Operating Maneuvering Speed) berkurang seiring berkurangnya berat pesawat: 113 KIAS (111 KCAS) pada 2,550 lbs dan 98 KIAS (96 KCAS) pada 1,917 lbs."
+  },
+  {
+    "id": "ARC3-016",
+    "q": "What is the Maximum Flaps Extended Speed (VFE) on the PA-28-181 Archer III?",
+    "options": [
+      "95 KIAS (93 KCAS)",
+      "102 KIAS (100 KCAS)",
+      "110 KIAS (108 KCAS)",
+      "113 KIAS (111 KCAS)"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.3, kecepatan maksimum ekstensi flaps (VFE) adalah 102 KIAS (100 KCAS)."
+  },
+  {
+    "id": "ARC3-017",
+    "q": "What airspeed range is depicted by the White Arc on the Archer III airspeed indicator?",
+    "options": [
+      "40 to 100 KIAS",
+      "45 to 102 KIAS",
+      "50 to 102 KIAS",
+      "45 to 113 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.5 (Airspeed Indicator Markings), White Arc (Flap Operating Range) membentang dari 45 KIAS hingga 102 KIAS."
+  },
+  {
+    "id": "ARC3-018",
+    "q": "What airspeed range is depicted by the Green Arc (Normal Operating Range) on the Archer III airspeed indicator?",
+    "options": [
+      "45 to 125 KIAS",
+      "50 to 125 KIAS",
+      "55 to 125 KIAS",
+      "50 to 154 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.5, Green Arc (Normal Operating Range) membentang dari 50 KIAS hingga 125 KIAS."
+  },
+  {
+    "id": "ARC3-019",
+    "q": "What airspeed range is depicted by the Yellow Arc (Caution Range — Smooth Air Only) on the Archer III?",
+    "options": [
+      "113 to 154 KIAS",
+      "125 to 154 KIAS",
+      "102 to 154 KIAS",
+      "125 to 148 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.5, Yellow Arc (Caution Range, hanya untuk udara tenang) membentang dari 125 KIAS hingga 154 KIAS."
+  },
+  {
+    "id": "ARC3-020",
+    "q": "What is the acceptable static RPM tolerance at maximum permissible throttle setting at sea level (ISA conditions)?",
+    "options": [
+      "2,150 to 2,250 RPM",
+      "2,240 to 2,340 RPM",
+      "2,300 to 2,400 RPM",
+      "2,400 to 2,500 RPM"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.7(d)(10), toleransi static RPM pada kondisi ISA permukaan laut dengan throttle penuh adalah tidak kurang dari 2,240 RPM dan tidak lebih dari 2,340 RPM."
+  },
+  {
+    "id": "ARC3-021",
+    "q": "What is the Green Arc (Normal Operating Range) on the Archer III tachometer?",
+    "options": [
+      "1,000 to 2,700 RPM",
+      "500 to 2,700 RPM",
+      "800 to 2,500 RPM",
+      "500 to 2,550 RPM"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.9(a), rentang operasi normal (Green Arc) tachometer adalah 500 hingga 2,700 RPM, dengan garis merah maksimum pada 2,700 RPM."
+  },
+  {
+    "id": "ARC3-022",
+    "q": "What are the Normal Operating Range (Green Arc) and Maximum Red Line for Oil Temperature on the Archer III?",
+    "options": [
+      "75°F to 220°F; Max 220°F",
+      "100°F to 245°F; Max 245°F",
+      "100°F to 230°F; Max 245°F",
+      "120°F to 250°F; Max 250°F"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.7 dan 2.9(b), suhu oli memiliki Green Arc 100°F hingga 245°F dan batas maksimum garis merah pada 245°F."
+  },
+  {
+    "id": "ARC3-023",
+    "q": "What is the Green Arc (Normal Operating Range) for Oil Pressure on the PA-28-181 Archer III?",
+    "options": [
+      "25 to 95 PSI",
+      "55 to 95 PSI",
+      "50 to 100 PSI",
+      "60 to 115 PSI"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.9(c), Green Arc tekanan oli adalah 55 PSI hingga 95 PSI. Yellow Arc idle adalah 25–55 PSI dan Yellow Arc ground warm-up adalah 95–115 PSI."
+  },
+  {
+    "id": "ARC3-024",
+    "q": "What are the minimum and maximum Red Line limits for Oil Pressure on the Archer III?",
+    "options": [
+      "Minimum 20 PSI; Maximum 100 PSI",
+      "Minimum 25 PSI; Maximum 115 PSI",
+      "Minimum 30 PSI; Maximum 110 PSI",
+      "Minimum 25 PSI; Maximum 95 PSI"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.7(d)(4) dan 2.9(c), batas garis merah tekanan oli adalah minimum 25 PSI dan maksimum 115 PSI."
+  },
+  {
+    "id": "ARC3-025",
+    "q": "What are the maximum positive and negative Flight Load Factors in the Normal Category?",
+    "options": [
+      "+3.8 G and -1.5 G",
+      "+4.4 G and -1.7 G",
+      "+3.5 G and -1.5 G",
+      "+3.8 G and 0 G"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 2.17, batas faktor beban (flight load factor) untuk Kategori Normal adalah +3.8 G positif dan -1.5 G negatif. Manuver terbang terbalik (inverted) tidak disetujui."
+  },
+  {
+    "id": "ARC3-026",
+    "q": "What are the maximum positive and negative Flight Load Factors in the Utility Category?",
+    "options": [
+      "+3.8 G and -1.5 G",
+      "+4.4 G and -1.7 G",
+      "+4.4 G and -2.2 G",
+      "+5.0 G and -2.0 G"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.17, batas faktor beban untuk Kategori Utility adalah +4.4 G positif dan -1.7 G negatif (manuver inverted tidak diizinkan)."
+  },
+  {
+    "id": "ARC3-027",
+    "q": "Which statement is correct regarding acrobatic maneuvers and spins in the PA-28-181 Archer III?",
+    "options": [
+      "Intentional spins are approved in Utility Category only",
+      "Spins are prohibited in both Normal and Utility Categories; Steep Turns, Lazy Eights, and Chandelles are approved in Utility Category at 113 KIAS",
+      "All acrobatic maneuvers are approved in Utility Category",
+      "Steep turns over 60° bank are approved in Normal Category at 113 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.15 dan 2.25 (Placards), spin dilarang pada kategori Normal maupun Utility. Pada Utility Category, manuver bank di atas 60° yang disetujui adalah Steep Turns, Lazy Eights, dan Chandelles dengan kecepatan masuk (entry speed) 113 KIAS."
+  },
+  {
+    "id": "ARC3-028",
+    "q": "For which types of operations is the PA-28-181 Archer III approved when properly equipped?",
+    "options": [
+      "Day VFR and Night VFR only",
+      "Day/Night VFR, Day/Night IFR, and Non-Icing conditions",
+      "Day/Night VFR, Day/Night IFR, and Known Icing conditions",
+      "Day VFR and Day IFR only"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.19, Archer III disetujui untuk operasi Day VFR, Night VFR, Day IFR, Night IFR, dan Non-Icing (terbang ke kondisi icing diketahui tidak disetujui)."
+  },
+  {
+    "id": "ARC3-029",
+    "q": "Where is the Reference Datum located for Weight and Balance calculations on the PA-28-181 Archer III?",
+    "options": [
+      "At the front face of the firewall",
+      "78.4 inches ahead of the wing leading edge at the inboard intersection of the straight and tapered section",
+      "At the propeller spinner tip",
+      "100.0 inches ahead of the wing main spar"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.13 (Notes), datum referensi berada 78.4 inci di depan tepi serang sayap (wing leading edge) pada titik pertemuan bagian lurus dan tirus di sisi dalam."
+  },
+  {
+    "id": "ARC3-030",
+    "q": "What are the Normal Category Center of Gravity (C.G.) limits at 2,550 lbs and at 2,050 lbs or less?",
+    "options": [
+      "88.6 to 93.0 in. at 2,550 lbs; 82.0 to 93.0 in. at 2,050 lbs and less",
+      "83.0 to 93.0 in. at 2,550 lbs; 80.0 to 93.0 in. at 2,050 lbs and less",
+      "85.0 to 95.0 in. at 2,550 lbs; 82.0 to 95.0 in. at 2,050 lbs and less",
+      "88.6 to 95.0 in. at 2,550 lbs; 82.0 to 91.5 in. at 2,050 lbs and less"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 2.13(a), batas C.G. Normal Category adalah 88.6 hingga 93.0 inci di belakang datum pada berat 2,550 lbs, dan 82.0 hingga 93.0 inci pada berat 2,050 lbs atau kurang (variasi garis lurus di antaranya)."
+  },
+  {
+    "id": "ARC3-031",
+    "q": "According to the G1000 minimum equipment limitations (Section 2.23m), which statement is TRUE?",
+    "options": [
+      "Flight in IFR is permitted with only 1 GIA operative",
+      "If the MFD is inoperative, the PFD must be operative for ALL flight operations",
+      "Flight in IMC is allowed if the Aspen standby emergency battery is in the caution range",
+      "Both PFD and MFD may be inoperative for Day VFR flight"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 2.23(m) dan 2.24, jika MFD tidak berfungsi maka PFD wajib berfungsi untuk semua operasi penerbangan; kedua GIA (2 unit) wajib aktif untuk VFR maupun IFR; dan terbang IMC dilarang jika baterai darurat Aspen EFD1000 berada di rentang caution/warning."
+  },
+  {
+    "id": "ARC3-032",
+    "q": "Under G1000 Avionics Limitations (Section 2.23), how may Synthetic Vision System (SVS), Traffic Display, and Datalink Weather be used?",
+    "options": [
+      "SVS may be used as a primary source for obstacle and terrain avoidance",
+      "Traffic display may be used as the sole basis for aircraft collision avoidance maneuvering",
+      "SVS alone is prohibited for navigation/terrain avoidance, traffic is only an aid to visual acquisition, and datalink weather is supplemental only",
+      "Datalink weather may replace official preflight weather briefings"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 2.23(i)-(k), SVS dilarang digunakan sendirian untuk navigasi atau menghindari medan/rintangan, tampilan lalu lintas hanya alat bantu visual (bukan dasar manuver sendiri), dan cuaca datalink hanya bersifat tambahan (supplemental)."
+  },
+  {
+    "id": "ARC3-033",
+    "q": "What color indicator and aural chime accompany a Red CAS Warning message on the Archer III G1000?",
+    "options": [
+      "Flashing red Master Warning indicator and triple/continuous aural chime",
+      "Steady amber Master Caution indicator and single chime",
+      "Flashing red Master Warning indicator and non-repeating double chime",
+      "White CAS text with no aural chime"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.1 dan 7.13, pesan CAS Warning berwarna merah disertai lampu MASTER WARN RESET berkedip merah dan nada aural triple/continuous chime hingga diakui (acknowledged)."
+  },
+  {
+    "id": "ARC3-034",
+    "q": "What color indicator and aural chime accompany an Amber CAS Caution message?",
+    "options": [
+      "Amber Master Caution indicator and non-repeating double aural chime",
+      "Amber Master Caution indicator and continuous triple chime",
+      "White indicator and single chime",
+      "Red indicator and double chime"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.1 dan 7.13, pesan CAS Caution berwarna kuning (amber) disertai indikator MASTER CAUTION RESET dan nada non-repeating double aural chime."
+  },
+  {
+    "id": "ARC3-035",
+    "q": "How are White CAS Advisory messages presented on the G1000?",
+    "options": [
+      "White text with triple chime requiring Master Warning reset",
+      "White text with single chime and do not require Master Caution/Warning acknowledgment",
+      "Flashing amber text requiring Master Caution reset",
+      "Red text on black background"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.1 dan 7.13, pesan CAS Advisory ditampilkan dalam teks putih disertai single chime dan tidak memerlukan penekanan tombol Master Caution/Warning."
+  },
+  {
+    "id": "ARC3-036",
+    "q": "At what remaining fuel quantity in a single wing tank do the Amber Caution and Red Warning 'L FUEL QTY / R FUEL QTY' CAS messages trigger?",
+    "options": [
+      "Amber Caution at ≤ 8 gal; Red Warning at ≤ 4 gal",
+      "Amber Caution at ≤ 5 gal; Red Warning at ≤ 3 gal",
+      "Amber Caution at ≤ 6 gal; Red Warning at ≤ 2 gal",
+      "Amber Caution at ≤ 10 gal; Red Warning at ≤ 5 gal"
+    ],
+    "correct": 1,
+    "exp": "Sesuai tabel CAS di POH Section 3.1 (hal. 3-4 dan 3-5), L/R FUEL QTY Caution (amber) menyala pada ≤ 5 gal dan Warning (merah) menyala pada ≤ 3 gal."
+  },
+  {
+    "id": "ARC3-037",
+    "q": "At what total remaining fuel quantities do the hidden Total Fuel Quantity Low Caution and Warning alerts trigger?",
+    "options": [
+      "Caution at ≤ 10 gal; Warning at ≤ 6 gal",
+      "Caution at ≤ 12 gal; Warning at ≤ 8 gal",
+      "Caution at ≤ 8 gal; Warning at ≤ 4 gal",
+      "Caution at ≤ 15 gal; Warning at ≤ 6 gal"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.1 (hal. 3-4 dan 3-5), peringatan Total Fuel Quantity Low (Caution) muncul saat total bahan bakar ≤ 10 galon dan Warning (merah) saat total bahan bakar ≤ 6 galon."
+  },
+  {
+    "id": "ARC3-038",
+    "q": "What fuel difference between the left and right wing tanks triggers the white 'FUEL IMBAL' CAS advisory?",
+    "options": [
+      "5 gallons",
+      "8 gallons",
+      "10 gallons",
+      "12 gallons"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 3.1 (hal. 3-6), pesan Advisory FUEL IMBAL (putih) menyala apabila perbedaan kuantitas bahan bakar antara tangki sayap kiri dan kanan mencapai 10 galon."
+  },
+  {
+    "id": "ARC3-039",
+    "q": "When does the red 'START ENGD' CAS warning illuminate, and what circuit breaker must be pulled?",
+    "options": [
+      "After 10 seconds of cranking; pull ALTR circuit breaker",
+      "When the starter is engaged for greater than 30 seconds; pull ENG START circuit breaker",
+      "After 60 seconds of cranking; pull BATT MASTR circuit breaker",
+      "Whenever the starter button is pressed; pull NON ESS BUS circuit breaker"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.1 dan 3.5g, peringatan START ENGD menyala bila starter aktif lebih dari 30 detik. Prosedur daruratnya adalah menarik circuit breaker ENG START (Row 1, Col. 10) dan mematikan mesin (di darat) atau mendarat sesegera mungkin (di udara)."
+  },
+  {
+    "id": "ARC3-040",
+    "q": "What condition triggers the red Propeller Overspeed warning on the Archer III G1000?",
+    "options": [
+      "Propeller speed > 2,600 RPM for more than 10 seconds",
+      "Propeller speed > 2,700 RPM for more than 5 seconds, or > 2,750 RPM",
+      "Propeller speed > 2,800 RPM for more than 2 seconds",
+      "Propeller speed > 2,500 RPM during descent"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.1 (hal. 3-4), peringatan merah Propeller Overspeed terpicu bila RPM propeller melebihi 2,700 RPM selama lebih dari 5 detik atau langsung melebihi 2,750 RPM."
+  },
+  {
+    "id": "ARC3-041",
+    "q": "What primary battery voltage conditions trigger a Red Warning on the Archer III EIS?",
+    "options": [
+      "< 24 V when RPM < 1,100; < 25 V when RPM > 1,100; or > 32 V",
+      "< 22 V at any RPM; or > 30 V",
+      "< 26 V when RPM > 1,000; or > 29 V",
+      "< 20 V at any RPM; or > 35 V"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.1 (hal. 3-4), peringatan merah Battery Voltage menyala bila tegangan baterai utama < 24 V saat RPM < 1,100, < 25 V saat RPM > 1,100, atau > 32 V."
+  },
+  {
+    "id": "ARC3-042",
+    "q": "At what alternator current output does the Red Warning for Alternator Amperage trigger?",
+    "options": [
+      "Greater than 50 amps",
+      "Greater than 60 amps",
+      "Greater than 65 amps",
+      "Greater than 75 amps"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 3.1 (hal. 3-4), peringatan merah Alternator Amperage terpicu apabila arus keluaran alternator melebihi 65 amps (kapasitas alternator adalah 70 amps)."
+  },
+  {
+    "id": "ARC3-043",
+    "q": "What Emergency Battery voltage (E VOLTS) ranges trigger Amber Caution and Red Warning alerts?",
+    "options": [
+      "Amber Caution: 20 V to 23.3 V; Red Warning: < 20 V or > 32 V",
+      "Amber Caution: 22 V to 24 V; Red Warning: < 22 V or > 30 V",
+      "Amber Caution: 21 V to 25 V; Red Warning: < 21 V or > 32 V",
+      "Amber Caution: 18 V to 22 V; Red Warning: < 18 V or > 28 V"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.1 (hal. 3-4 dan 3-5), tegangan Emergency Battery memicu Caution (amber) pada rentang > 20 V hingga < 23.3 V, dan Warning (merah) jika < 20 V atau > 32 V."
+  },
+  {
+    "id": "ARC3-044",
+    "q": "According to POH Section 3.5d and 10.3(d), what is the proper rule for resetting a tripped circuit breaker in flight?",
+    "options": [
+      "Reset any tripped circuit breaker immediately as many times as needed",
+      "Only reset essential systems after waiting at least 1 minute and verifying no smoke/burning smell; if it trips a second time, leave it out",
+      "Never reset any circuit breaker in flight under any circumstances",
+      "Wait 5 minutes and reset only non-essential circuit breakers"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5d dan 10.3(d), hanya circuit breaker sistem esensial keselamatan terbang yang boleh di-reset setelah menunggu minimal 1 menit dan memastikan tidak ada asap/bau terbakar. Jika kembali putus (trip) kedua kalinya, biarkan terbuka (out)."
+  },
+  {
+    "id": "ARC3-045",
+    "q": "If an Alternator Failure (ALTR FAIL) cannot be restored in flight, within how many minutes should electrical load be shed, and which bus circuit breakers are pulled?",
+    "options": [
+      "Shed load in less than 3 minutes; pull NON ESS BUS and LIGHTING BUS circuit breakers",
+      "Shed load in less than 10 minutes; pull ESS BUS and AVIONICS circuit breakers",
+      "Shed load in less than 5 minutes; pull BATT MASTR and EMERG BATT circuit breakers",
+      "No load shedding is required because the battery lasts 2 hours"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.5d (Alternator Failure), jika alternator tetap gagal, matikan ALTR switch dan kurangi beban listrik (load shed) dalam waktu kurang dari 3 menit dengan menarik circuit breaker NON ESS BUS dan LIGHTING BUS; daya tersisa sekitar 30 menit atau kurang."
+  },
+  {
+    "id": "ARC3-046",
+    "q": "During an Alternator Failure, what maximum battery discharge rate must be maintained to ensure 30 minutes of battery life?",
+    "options": [
+      "-20 Amps maximum",
+      "-13 Amps maximum",
+      "-8 Amps maximum",
+      "-25 Amps maximum"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5d (hal. 3-18), untuk memastikan 30 menit daya baterai, batasi debit baterai maksimal -13 Amps (serta Pitot Heat maks. 14 menit, Com Radio maks. 3 menit, Fuel Pump maks. 2 menit)."
+  },
+  {
+    "id": "ARC3-047",
+    "q": "During a Complete Electrical Failure operating exclusively on the Emergency Bus (EMERG BATT ON), approximately how long is power available and which avionics remain operative?",
+    "options": [
+      "60 minutes; MFD, COM 2, NAV 2, and Autopilot",
+      "Approximately 30 minutes; PFD (reversionary), Engine Instruments, COM 1, NAV 1, Standby Instrument, Audio Panel, and Avionics Lighting/Dimming",
+      "15 minutes; Standby Instrument and COM 2 only",
+      "45 minutes; both PFD and MFD in normal mode"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5d (hal. 3-19), saat beroperasi hanya pada Emergency Bus (BATT MASTR & ALTR OFF), tersedia sekitar 30 menit daya untuk PFD (reversionary mode), Engine Instruments, COM 1, NAV 1, Standby Instrument, Audio Panel, dan Avionics Dimming."
+  },
+  {
+    "id": "ARC3-048",
+    "q": "Which advisory CAS messages illuminate when operating exclusively on the Emergency Bus due to loss of cooling air?",
+    "options": [
+      "MFD FAN FAIL and AC DOOR OPEN",
+      "PFD FAN FAIL and AV FAN FAIL",
+      "PITOT HEAT FAIL and FUEL IMBAL",
+      "ALTR FAIL and START ENGD"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5d (hal. 3-19), saat beroperasi hanya dengan Emergency Bus, kipas pendingin untuk PFD, GIA1, dan transponder mati sehingga memunculkan pesan advisory PFD FAN FAIL dan AV FAN FAIL."
+  },
+  {
+    "id": "ARC3-049",
+    "q": "If the PFD display goes blank in flight, what is the immediate action on the audio panel and which radios should be used?",
+    "options": [
+      "Push the red DISPLAY BACKUP button; activate and tune COM 2 and NAV 2",
+      "Pull the AUDIO MKR circuit breaker; use COM 1 only",
+      "Turn AVION MASTER OFF and back ON; use COM 1 and NAV 1",
+      "Switch EMERG BATT OFF; use Standby Instrument only"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.5e (PFD Failure), kendalikan pesawat dengan Standby Instrument, tekan tombol merah DISPLAY BACKUP pada audio panel agar MFD masuk reversionary mode, lalu aktifkan COM 2 dan NAV 2 serta pilih COM2/MIC di audio panel."
+  },
+  {
+    "id": "ARC3-050",
+    "q": "If power is lost to the audio panel or both COM1 and COM2 fail due to an audio panel malfunction, what action activates the fail-safe communication path?",
+    "options": [
+      "Pull the AUDIO MKR circuit breaker to connect the pilot's headset/microphone directly to COM1",
+      "Pull the COM1 circuit breaker to route audio through COM2",
+      "Press DISPLAY BACKUP to restore audio panel power",
+      "Turn BATT MASTR OFF and use the handheld ELT"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 3.5e (COM1 and COM2 Failure, hal. 3-27), jika daya audio panel hilang atau bermasalah, menarik circuit breaker AUDIO MKR (Row 2, Col. 9) mengaktifkan jalur fail-safe langsung antara headset/mikrofon pilot dengan COM1."
+  },
+  {
+    "id": "ARC3-051",
+    "q": "During a Dual GPS Failure, when does Dead Reckoning (DR) Mode become active on the G1000?",
+    "options": [
+      "Within 5 NM of the destination airport",
+      "When the airplane is greater than 30 NM from the destination airport in the flight plan",
+      "Only during instrument approaches inside the FAF",
+      "Whenever ground speed is below 30 knots"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5e (Dual GPS Failure, hal. 3-27 dan 3-28), Dead Reckoning (DR) Mode aktif saat pesawat berada lebih dari 30 NM dari bandara tujuan pada flight plan (ditandai teks amber 'DR' pada HSI dan peta), menggunakan heading, airspeed, dan posisi GPS terakhir."
+  },
+  {
+    "id": "ARC3-052",
+    "q": "To close an open cabin door in flight on the PA-28-181 Archer III, to what airspeed should the pilot reduce?",
+    "options": [
+      "Less than 102 KIAS",
+      "Less than 87 KIAS",
+      "Less than 76 KIAS",
+      "Less than 66 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5i (Open Door), untuk menutup pintu kabin di udara, kurangi kecepatan di bawah 87 KIAS dan tarik armrest sambil menutup kunci samping (side latch)."
+  },
+  {
+    "id": "ARC3-053",
+    "q": "Why does the POH warn that partial carburetor heat may be worse than no heat at all during carburetor icing?",
+    "options": [
+      "It causes immediate alternator failure",
+      "It may melt part of the ice, which can then refreeze in the intake system",
+      "It shuts off fuel flow from the selected wing tank",
+      "It damages the exhaust muffler shroud"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5k (Engine Roughness), panas karburator parsial bisa mencairkan sebagian es yang kemudian membeku kembali di sistem intake. Oleh karena itu selalu gunakan CARB HEAT FULL ON, lalu setelah 1 menit bila getaran berlanjut matikan CARB HEAT dan lanjutkan checklist Engine Roughness."
+  },
+  {
+    "id": "ARC3-054",
+    "q": "If an in-flight engine power loss was caused by fuel exhaustion in the selected tank, up to how many seconds may be required to regain power after switching tanks?",
+    "options": [
+      "Up to 3 seconds",
+      "Up to 10 seconds",
+      "Up to 30 seconds",
+      "Up to 60 seconds"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 3.5b (hal. 3-11 dan 3-12), apabila mesin mati karena kehabisan bahan bakar pada satu tangki, setelah memindahkan fuel selector ke tangki berisi bahan bakar dan menyalakan fuel pump, diperlukan waktu hingga 10 detik untuk mengisi kembali saluran bahan bakar yang kosong."
+  },
+  {
+    "id": "ARC3-055",
+    "q": "What position must the wing flaps be placed in before boarding or stepping on the wing walk flap step?",
+    "options": [
+      "Full down (40°)",
+      "25° (second notch)",
+      "UP (fully retracted) position",
+      "10° (first notch)"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 4.5a, 4.5o, dan 10.3(c), flaps wajib dalam posisi UP (tertarik penuh) agar mekanisme pengunci flap mampu menopang beban pijakan kaki saat naik/turun pesawat."
+  },
+  {
+    "id": "ARC3-056",
+    "q": "During preflight operational check of the heated pitot head on the ground, what is the maximum recommended time limit?",
+    "options": [
+      "1 minute",
+      "3 minutes",
+      "5 minutes",
+      "10 minutes"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5a (hal. 4-4), pengoperasian pitot heat di darat harus dibatasi maksimal 3 menit agar elemen pemanas tidak rusak karena panas berlebih."
+  },
+  {
+    "id": "ARC3-057",
+    "q": "Following engine start, within how many seconds must positive oil pressure be indicated before shutting down the engine?",
+    "options": [
+      "10 seconds",
+      "15 seconds",
+      "30 seconds",
+      "60 seconds"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 4.5b (Engine Start - General), jika tekanan oli positif tidak terindikasi dalam 30 detik setelah mesin menyala, segera matikan mesin dan cari penyebabnya (pada cuaca dingin mungkin perlu beberapa detik lebih lama)."
+  },
+  {
+    "id": "ARC3-058",
+    "q": "What is the recommended starter cranking duty cycle for the PA-28-181 Archer III?",
+    "options": [
+      "10 seconds cranking, 2 minutes rest, max 5 attempts, then 30 minutes cooling",
+      "30 seconds cranking, 1 minute rest, max 3 attempts, then 15 minutes cooling",
+      "20 seconds cranking, 2 minutes rest, max 3 attempts, then 30 minutes cooling",
+      "15 seconds cranking, 5 minutes rest, max 4 attempts, then 60 minutes cooling"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 4.5b (hal. 4-8), periode starter dibatasi maksimal 10 detik dengan jeda istirahat 2 menit antar percobaan; maksimal 5 kali percobaan, lalu pendinginan 30 menit bila mesin belum juga menyala."
+  },
+  {
+    "id": "ARC3-059",
+    "q": "What is the minimum Emergency Battery voltage (E VOLTS) required prior to flight?",
+    "options": [
+      "20.0 volts",
+      "22.0 volts",
+      "23.3 volts",
+      "24.5 volts"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 4.5c, 4.5g, dan 7.17, indikasi E VOLTS tidak boleh kurang dari 23.3 volts sebelum terbang guna memastikan ketersediaan 30 menit daya darurat."
+  },
+  {
+    "id": "ARC3-060",
+    "q": "What are the correct throttle, fuel pump, and mixture positions for an Engine Start — Flooded checklist?",
+    "options": [
+      "Throttle 1/4 inch open, Fuel Pump ON, Mixture FULL RICH",
+      "Throttle 1/2 inch open, Fuel Pump ON, Mixture FULL RICH",
+      "Throttle FULL OPEN, Fuel Pump OFF, Mixture IDLE CUT-OFF",
+      "Throttle CLOSED, Fuel Pump OFF, Mixture FULL RICH"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 4.5d (hal. 4-11), untuk start mesin banjir (flooded): Throttle OPEN FULL, Fuel Pump OFF, dan Mixture IDLE CUT-OFF; setelah mesin menyala segera majukan mixture dan tarik kembali throttle."
+  },
+  {
+    "id": "ARC3-061",
+    "q": "What RPM range is recommended for engine warm-up prior to taxiing?",
+    "options": [
+      "600 to 800 RPM",
+      "800 to 1,200 RPM",
+      "1,200 to 1,500 RPM",
+      "1,500 to 1,800 RPM"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5e (Warm-Up), atur throttle pada 800 hingga 1,200 RPM dan hindari idling terlalu lama pada RPM rendah karena dapat mengotori busi (fouled spark plugs)."
+  },
+  {
+    "id": "ARC3-062",
+    "q": "During the Ground Check (run-up), at what RPM are the magnetos checked and what are the maximum allowable RPM drop and differential?",
+    "options": [
+      "1,800 RPM; max drop 150 RPM; max diff 50 RPM",
+      "2,000 RPM; max drop 175 RPM; max diff 50 RPM (max 10 seconds on one mag)",
+      "2,000 RPM; max drop 125 RPM; max diff 75 RPM",
+      "1,700 RPM; max drop 175 RPM; max diff 50 RPM"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5g (Ground Check), magneto dicek pada 2,000 RPM dengan penurunan maksimum 175 RPM, perbedaan (differential) antar magneto maksimum 50 RPM, serta operasi pada satu magneto tidak boleh melebihi 10 detik."
+  },
+  {
+    "id": "ARC3-063",
+    "q": "During the Ground Check at 2,000 RPM, approximately what RPM drop indicates proper Carburetor Heat operation?",
+    "options": [
+      "Approx. 25 RPM drop",
+      "Approx. 75 RPM drop",
+      "Approx. 175 RPM drop",
+      "Approx. 250 RPM drop"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5g, pemeriksaan Carburetor Heat pada 2,000 RPM normalnya menghasilkan penurunan sekitar 75 RPM. Hindari penggunaan CARB HEAT terlalu lama di darat karena udara masuk tidak melalui filter."
+  },
+  {
+    "id": "ARC3-064",
+    "q": "What is the normal takeoff rotation airspeed at maximum gross weight (flaps up) on the Archer III?",
+    "options": [
+      "50 KIAS",
+      "55 KIAS",
+      "60 KIAS",
+      "64 KIAS"
+    ],
+    "correct": 2,
+    "exp": "Sesuai POH Section 4.5i (Takeoff — Normal Technique), kecepatan rotasi normal pada berat maksimum dengan flaps up adalah 60 KIAS."
+  },
+  {
+    "id": "ARC3-065",
+    "q": "What flap setting, rotation speed, and obstacle clearance speed are specified for a Short Field, Obstacle Clearance Takeoff at maximum gross weight?",
+    "options": [
+      "Flaps 10°, rotate 60 KIAS, obstacle clearance 64 KIAS",
+      "Flaps 25° (second notch), rotate 55 KIAS, obstacle clearance 60 KIAS",
+      "Flaps 40°, rotate 50 KIAS, obstacle clearance 55 KIAS",
+      "Flaps 0°, rotate 55 KIAS, obstacle clearance 76 KIAS"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5i (Short Field, Obstacle Clearance), gunakan flaps 25° (notch kedua), rotasi pada 55 KIAS, kecepatan melewati rintangan 60 KIAS, lalu percepat ke 64 KIAS saat flaps ditarik perlahan ke 0°."
+  },
+  {
+    "id": "ARC3-066",
+    "q": "What are the Best Angle of Climb (Vx), Best Rate of Climb (Vy), and Enroute Climb airspeeds (flaps up) for the Archer III?",
+    "options": [
+      "Vx 64 KIAS; Vy 76 KIAS; Enroute 87 KIAS",
+      "Vx 60 KIAS; Vy 74 KIAS; Enroute 85 KIAS",
+      "Vx 66 KIAS; Vy 79 KIAS; Enroute 90 KIAS",
+      "Vx 55 KIAS; Vy 76 KIAS; Enroute 95 KIAS"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 4.5j (Climb Checklist), kecepatan menanjak dengan flaps up adalah Best Angle (Vx) = 64 KIAS, Best Rate (Vy) = 76 KIAS, dan Enroute Climb = 87 KIAS."
+  },
+  {
+    "id": "ARC3-067",
+    "q": "What is the normal maximum cruising power of the Archer III, and how is Best Power mixture set using EGT?",
+    "options": [
+      "85% rated HP; peak EGT",
+      "75% rated HP; 100°F rich of peak EGT",
+      "65% rated HP; 50°F lean of peak EGT",
+      "75% rated HP; 50°F rich of peak EGT"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5k (Cruising), daya jelajah maksimum normal adalah 75% rated HP. Best Economy diperoleh pada peak EGT, sedangkan Best Power diperoleh dengan memperkaya campuran hingga 100°F rich of peak EGT."
+  },
+  {
+    "id": "ARC3-068",
+    "q": "What must the pilot remember to do whenever switching fuel tanks in cruising flight?",
+    "options": [
+      "Reduce throttle to idle before switching tanks",
+      "Turn the electric fuel pump ON before switching tanks and leave it ON for a short period afterward",
+      "Apply full carburetor heat before switching tanks",
+      "Switch the fuel selector through the OFF position for 5 seconds"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5k (hal. 4-19), pompa bahan bakar elektrik (electric fuel pump) harus selalu dinyalakan (ON) sebelum memindahkan selektor tangki dan dibiarkan menyala beberapa saat setelahnya."
+  },
+  {
+    "id": "ARC3-069",
+    "q": "What settings are listed for a Normal Descent, and how often should engine power be verified during a Power-Off Descent?",
+    "options": [
+      "2,500 RPM and 122 KIAS (Mixture Rich); verify power with throttle every 30 seconds",
+      "2,000 RPM and 100 KIAS (Mixture Lean); verify power every 2 minutes",
+      "2,300 RPM and 113 KIAS (Mixture Rich); verify power every 60 seconds",
+      "1,500 RPM and 90 KIAS (Carb Heat ON); verify power every 5 minutes"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 4.5l (Descent Checklist), Normal Descent menggunakan 2,500 RPM, 122 KIAS, dan Mixture RICH. Pada Power-Off Descent, cek respons mesin dengan throttle setiap 30 detik."
+  },
+  {
+    "id": "ARC3-070",
+    "q": "What is the recommended Final Approach Speed with 40° flaps, and above what height must the autopilot be disconnected?",
+    "options": [
+      "66 KIAS; disconnect autopilot above 200 ft AGL",
+      "70 KIAS; disconnect autopilot above 500 ft AGL",
+      "60 KIAS; disconnect autopilot above 100 ft AGL",
+      "76 KIAS; disconnect autopilot above 400 ft AGL"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 4.5m (Approach and Landing), autopilot harus diputus di atas 200 ft AGL dan kecepatan pendekatan akhir (Final Approach Speed) dengan flaps 40° adalah 66 KIAS."
+  },
+  {
+    "id": "ARC3-071",
+    "q": "If the Aspen EFD-1000 standby instrument remains ON after shutdown, how can the pilot manually turn it off so its internal battery does not deplete?",
+    "options": [
+      "Pull the PFD circuit breaker",
+      "Select 'SHUT DOWN' from Main Menu page 6, or hold the red 'REV' button for 20 seconds",
+      "Cycle the EMERG BATT switch three times",
+      "Hold the DISPLAY BACKUP button on the audio panel for 5 seconds"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5o (Stopping Engine Note, hal. 4-22), bila Aspen EFD-1000 tetap menyala, matikan melalui menu 'SHUT DOWN' di Main Menu halaman 6 atau tekan dan tahan tombol merah 'REV' selama 20 detik."
+  },
+  {
+    "id": "ARC3-072",
+    "q": "At what airspeed margin above stall speed does the Archer III stall warning aural alert activate, and when is it inoperative?",
+    "options": [
+      "10 to 15 knots above stall; inoperative when ALTR is OFF",
+      "5 to 10 knots above stall; inoperative when BATT MASTR switch is OFF",
+      "2 to 5 knots above stall; always operative because it is pneumatic",
+      "15 to 20 knots above stall; inoperative when Flaps are UP"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.7 (Stalls), peringatan stall aural aktif antara 5 hingga 10 knots di atas kecepatan stall, dan sistem ini tidak berfungsi (inoperative) bila sakelar BATT MASTR dalam posisi OFF."
+  },
+  {
+    "id": "ARC3-073",
+    "q": "According to POH Section 5.3, what important caution applies to the Performance Graphs?",
+    "options": [
+      "The charts include a built-in 25% safety factor for grass runways",
+      "The charts are unfactored and extrapolation beyond chart limits must not be used for flight planning",
+      "The charts assume a 10-knot headwind by default",
+      "The charts automatically account for uphill runway slope"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 5.3, grafik performa bersifat unfactored (berdasarkan data uji terbang kondisi standar ICAO, tanpa cadangan tambahan) dan ekstrapolasi di luar batas grafik dilarang digunakan untuk perencanaan terbang."
+  },
+  {
+    "id": "ARC3-074",
+    "q": "According to POH Section 5 (Figures 5-20, 5-20a, 5-20b), what are the published cruise fuel flows for 55% (Best Economy), 65% (Best Economy), and 75% (Best Power) power settings?",
+    "options": [
+      "7.0 GPH, 8.5 GPH, and 10.0 GPH",
+      "8.2 GPH, 9.5 GPH, and 11.0 GPH",
+      "9.0 GPH, 10.5 GPH, and 12.5 GPH",
+      "6.5 GPH, 8.0 GPH, and 9.5 GPH"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 5 (Figures 5-20, 5-20a, dan 5-20b), konsumsi bahan bakar jelajah adalah 8.2 GPH pada 55% (Best Economy), 9.5 GPH pada 65% (Best Economy), dan 11.0 GPH pada 75% (Best Power)."
+  },
+  {
+    "id": "ARC3-075",
+    "q": "If the wheel pants are removed on the PA-28-181 Archer III, what adjustment must be made to the published cruise True Airspeed (KTAS)?",
+    "options": [
+      "Subtract 3 KTAS",
+      "Subtract 8 KTAS",
+      "Add 2 KTAS",
+      "No adjustment is required"
+    ],
+    "correct": 0,
+    "exp": "Sesuai catatan pada Figures 5-20, 5-20a, dan 5-20b (Section 5), kurangi 3 KTAS dari kecepatan jelajah tabel apabila wheel pants dilepas."
+  },
+  {
+    "id": "ARC3-076",
+    "q": "What fluids are included in the Standard Empty Weight of the PA-28-181 Archer III?",
+    "options": [
+      "Full usable fuel and full oil",
+      "Full oil capacity and 2.0 gallons of unusable fuel",
+      "Zero oil and zero fuel",
+      "Half oil capacity and 1.0 gallon of unusable fuel"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 1.19 dan Figure 6-5 (Section 6), Standard Empty Weight mencakup kapasitas oli penuh (8 quarts), cairan operasional penuh, dan 2.0 galon bahan bakar tidak terpakai (unusable fuel)."
+  },
+  {
+    "id": "ARC3-077",
+    "q": "How is Airplane Useful Load calculated on the PA-28-181 Archer III Weight and Balance Data Form?",
+    "options": [
+      "Maximum Takeoff Weight minus Standard Empty Weight",
+      "Maximum Ramp Weight (2,558 lbs Normal / 2,138 lbs Utility) minus Basic Empty Weight",
+      "Maximum Landing Weight minus Payload",
+      "Basic Empty Weight minus Unusable Fuel"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Figure 6-5 (hal. 6-6), Useful Load = Ramp Weight − Basic Empty Weight (2,558 lbs untuk Normal Category atau 2,138 lbs untuk Utility Category)."
+  },
+  {
+    "id": "ARC3-078",
+    "q": "What is the standard fuel weight allowance deducted for engine start, taxi, and run-up in the Weight and Balance Loading Form?",
+    "options": [
+      "6 lbs at arm 95.0 in.",
+      "8 lbs at arm 95.0 in.",
+      "12 lbs at arm 95.0 in.",
+      "15 lbs at arm 80.5 in."
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Figures 6-9 dan 6-11 (Section 6), pengurangan bahan bakar untuk start mesin, taxi, dan run-up adalah 8 lbs pada arm 95.0 inci (moment -760 in-lbs), sehingga selisih Ramp Weight (2,558 lbs) ke Takeoff Weight (2,550 lbs) tepat 8 lbs."
+  },
+  {
+    "id": "ARC3-079",
+    "q": "What specific loading restriction applies when operating the PA-28-181 Archer III in the Utility Category?",
+    "options": [
+      "Maximum 1 rear passenger and 50 lbs baggage",
+      "No baggage and no rear passengers are allowed",
+      "Fuel must be limited to 24 gallons total",
+      "Only solo flight is permitted"
+    ],
+    "correct": 1,
+    "exp": "Sesuai catatan pada POH Figures 6-9 dan 6-11 (Section 6), untuk operasi Utility Category tidak diperbolehkan membawa bagasi maupun penumpang di kursi belakang."
+  },
+  {
+    "id": "ARC3-080",
+    "q": "What are the published Weight and Balance arms (inches aft of datum) for Front Seats, Rear Seats, Fuel, and Baggage on the Archer III?",
+    "options": [
+      "Front 80.5 in.; Rear 118.1 in.; Fuel 95.0 in.; Baggage 142.8 in.",
+      "Front 85.5 in.; Rear 110.0 in.; Fuel 90.0 in.; Baggage 135.0 in.",
+      "Front 78.4 in.; Rear 115.0 in.; Fuel 95.0 in.; Baggage 140.0 in.",
+      "Front 80.5 in.; Rear 120.0 in.; Fuel 92.5 in.; Baggage 150.0 in."
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Figure 6-11 (Weight and Balance Loading Form), lengan (arm) masing-masing stasiun adalah: Pilot & Front Passenger = 80.5 in., Rear Seats = 118.1 in., Fuel = 95.0 in., dan Baggage = 142.8 in."
+  },
+  {
+    "id": "ARC3-081",
+    "q": "Whenever the fuel system has been completely drained (such as during weighing) and replenished, what engine run procedure is required?",
+    "options": [
+      "Run engine for 30 seconds at 2,000 RPM on the left tank only",
+      "Run engine for a minimum of 3 minutes at 1,000 RPM on each tank to ensure no air exists in the fuel supply lines",
+      "Run the electric fuel pump for 10 seconds with the engine off",
+      "Run engine at full throttle for 1 minute on each tank"
+    ],
+    "correct": 1,
+    "exp": "Sesuai Caution pada POH Section 6.3 (hal. 6-3), setelah sistem bahan bakar dikuras habis dan diisi ulang, mesin wajib dijalankan minimal 3 menit pada 1,000 RPM di masing-masing tangki agar tidak ada udara terperangkap dalam saluran bahan bakar."
+  },
+  {
+    "id": "ARC3-082",
+    "q": "During the official Airplane Weighing Procedure (Section 6.3), where should the pilot and copilot seats be positioned?",
+    "options": [
+      "Full forward position",
+      "Fourth (4th) notch aft of the forward position",
+      "Full aft position",
+      "Removed from the aircraft"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 6.3(a)(5), saat penimbangan pesawat, kursi pilot dan copilot diletakkan pada notch ke-4 di belakang posisi paling depan, flaps tertarik penuh, kontrol netral, dan penimbangan dilakukan di dalam ruangan tertutup bebas angin."
+  },
+  {
+    "id": "ARC3-083",
+    "q": "What wing airfoil section is used on the semi-tapered wings of the PA-28-181 Archer III?",
+    "options": [
+      "NACA 2412",
+      "NACA 652-415 laminar flow airfoil",
+      "NACA 0012 symmetrical airfoil",
+      "NACA 4415"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 7.3 (Airframe), sayap semi-tapered Piper Archer III menggunakan profil airfoil laminar flow NACA 652-415."
+  },
+  {
+    "id": "ARC3-084",
+    "q": "What are the proper tire inflation pressures for the nose gear and main landing gear on the PA-28-181 Archer III?",
+    "options": [
+      "Nose gear 24 psi; Main gear 18 psi",
+      "Nose gear 18 psi; Main gear 24 psi",
+      "Nose gear 30 psi; Main gear 30 psi",
+      "Nose gear 22 psi; Main gear 28 psi"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 8.23 (Tire Inflation), tekanan angin ban yang benar untuk ban Cleveland 6.00 x 6 adalah 18 psi pada nose gear dan 24 psi pada main gear."
+  },
+  {
+    "id": "ARC3-085",
+    "q": "Under normal static load, what is the proper exposed oleo strut extension for the nose gear and main landing gear?",
+    "options": [
+      "Nose: 3.25 ± 0.25 inches; Main: 4.50 ± 0.25 inches",
+      "Nose: 4.50 ± 0.25 inches; Main: 3.25 ± 0.25 inches",
+      "Nose: 2.00 ± 0.25 inches; Main: 3.50 ± 0.25 inches",
+      "Nose: 3.75 ± 0.50 inches; Main: 5.00 ± 0.50 inches"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 4.5a, 7.7, dan 8.15, ekstensi normal batang oleo (strut exposure) pada beban statis adalah 3.25 ± 0.25 inci untuk nose gear dan 4.50 ± 0.25 inci untuk main gear."
+  },
+  {
+    "id": "ARC3-086",
+    "q": "What hydraulic brake fluid specification is used in the Archer III brake system, and where is the brake fluid reservoir located?",
+    "options": [
+      "Skydrol phosphate ester; under the copilot floorboard",
+      "MIL-PRF-5606 (petroleum base); on the top left front face of the firewall",
+      "DOT 4 automotive fluid; inside the baggage compartment",
+      "MIL-PRF-5606; behind the instrument panel"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 7.7 dan 8.13, sistem rem menggunakan fluida hidrolik berbahan dasar minyak bumi MIL-PRF-5606 dengan reservoir bersama yang terpasang di sisi depan kiri atas firewall di ruang mesin."
+  },
+  {
+    "id": "ARC3-087",
+    "q": "What are the voltage and alternator rating of the PA-28-181 Archer III electrical system?",
+    "options": [
+      "14-volt system with a 12-volt battery and 60-amp alternator",
+      "28-volt system with a 24-volt primary battery and a 70-amp 28-volt alternator",
+      "28-volt system with dual 100-amp alternators",
+      "24-volt system with a 50-amp belt-driven generator"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 7.17 (Electrical System), Archer III menggunakan sistem kelistrikan 28-volt dengan baterai utama 24-volt di bagian belakang fuselage, alternator 70-ampere 28-volt, serta baterai darurat terisolasi."
+  },
+  {
+    "id": "ARC3-088",
+    "q": "Under what condition are the full 30 minutes of power from the Emergency Battery guaranteed?",
+    "options": [
+      "Only if the primary battery is at 28 volts",
+      "Only if the emergency battery voltage is greater than 23.3 volts prior to flight",
+      "Only if the alternator switch remains ON during failure",
+      "Only if the landing light is turned ON"
+    ],
+    "correct": 1,
+    "exp": "Sesuai Caution pada POH Section 7.17 (hal. 7-42), daya darurat 30 menit dari emergency battery hanya tersedia apabila tegangannya lebih besar dari 23.3 volts sebelum terbang."
+  },
+  {
+    "id": "ARC3-089",
+    "q": "Where is the Alternate Static Source control valve located, and what is the typical altimeter error when using it?",
+    "options": [
+      "Below the left side of the instrument panel; altimeter error is less than 50 feet unless otherwise placarded",
+      "On the center pedestal next to the fuel selector; altimeter error is 200 feet",
+      "On the overhead panel; altimeter error is 150 feet",
+      "Behind the pilot seat; altimeter error is 100 feet"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 7.21 (Pitot-Static System), katup Alternate Static Source terletak di bawah sisi kiri panel instrumen. Saat diaktifkan, heater dan defroster harus menyala dan kesalahan altimeter kurang dari 50 feet kecuali dinyatakan lain pada placard."
+  },
+  {
+    "id": "ARC3-090",
+    "q": "When filling the Archer III wing fuel tanks to the bottom of the filler indicator tab, approximately how much fuel is in each wing tank?",
+    "options": [
+      "12 U.S. gallons",
+      "17 U.S. gallons",
+      "20 U.S. gallons",
+      "24 U.S. gallons"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 7.15 dan 8.21(c), setiap tangki sayap berkapasitas maksimum 25 U.S. gallons, dan pengisian hingga dasar tab indikator (bottom of indicator tab) berisi sekitar 17 U.S. gallons per tangki."
+  },
+  {
+    "id": "ARC3-091",
+    "q": "What is the proper sequence for draining the fuel tank sumps and fuel strainer prior to the first flight of the day?",
+    "options": [
+      "Drain the fuel strainer once on the left tank, then drain the wing sumps",
+      "Drain each wing tank sump first, then drain the fuel strainer twice — once with the fuel selector valve on each tank",
+      "Drain only the fuel strainer with the selector in the OFF position",
+      "Drain the wing tank sumps only after refueling, not before the first flight"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 8.21(d), kuras masing-masing fuel tank sump di sayap terlebih dahulu, lalu kuras fuel strainer sebanyak DUA KALI — sekali dengan fuel selector pada tangki kiri dan sekali pada tangki kanan."
+  },
+  {
+    "id": "ARC3-092",
+    "q": "What is the purpose of pressing the 'FOB SYNC' softkey on the G1000 MFD after avionics power-up?",
+    "options": [
+      "It automatically balances fuel between the left and right wing tanks",
+      "It synchronizes the Fuel On Board (FOB) totalizer to the current wing float sensor readings for accurate Fuel Over Destination and range ring calculations",
+      "It resets the fuel flow transducer after maintenance",
+      "It turns on the electric fuel boost pump automatically"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 4.5e dan 7.15 (hal. 7-38), menekan softkey FOB SYNC pada halaman AUX-Weight Planning / Engine Fuel Calc menyinkronkan penghitung bahan bakar (totalizer) dengan pembacaan sensor tangki agar perhitungan FOD dan fuel range ring akurat."
+  },
+  {
+    "id": "ARC3-093",
+    "q": "With the S-TEC System 55X Autopilot integrated with the G1000, which autopilot mode MUST be selected to capture the vertical glidepath on LPV or LNAV/VNAV approaches?",
+    "options": [
+      "GPSS (GPS Roll Steering) mode",
+      "APR (Approach) mode",
+      "NAV mode",
+      "HDG mode"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 7.13 (hal. 7-10), untuk menangkap dan mengikuti vertical glidepath pada pendekatan LPV atau LNAV/VNAV, mode APR wajib dipilih pada autopilot. Autopilot TIDAK akan mengikuti glidepath vertikal dalam mode GPSS."
+  },
+  {
+    "id": "ARC3-094",
+    "q": "If the pilot does not manually change modes on the optional Garmin GTS 800 Traffic Advisory System (TAS), when does it automatically transition between STANDBY and OPERATE, and below what height are aural alerts muted?",
+    "options": [
+      "STANDBY to OPERATE 8 seconds after airborne; OPERATE to STANDBY 24 seconds after landing; aural alerts muted below 400 ft AGL",
+      "STANDBY to OPERATE 30 seconds after airborne; OPERATE to STANDBY immediately on touchdown; muted below 200 ft AGL",
+      "STANDBY to OPERATE at 50 knots ground speed; OPERATE to STANDBY 60 seconds after landing; muted below 1,000 ft AGL",
+      "It never transitions automatically and must always be switched manually"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 7.13 (hal. 7-19), GTS 800 otomatis berpindah dari STANDBY ke OPERATE 8 detik setelah mengudara, kembali ke STANDBY 24 detik setelah mendarat, dan peringatan suara (aural alerts) dibisukan di bawah ~400 ft AGL."
+  },
+  {
+    "id": "ARC3-095",
+    "q": "On the G1000 Terrain Proximity display, what do the colors Red, Yellow, and Black signify relative to aircraft altitude?",
+    "options": [
+      "Red: above or within 100 ft below aircraft; Yellow: 100 to 1,000 ft below; Black: > 1,000 ft below",
+      "Red: within 500 ft below; Yellow: 500 to 2,000 ft below; Black: > 2,000 ft below",
+      "Red: above aircraft only; Yellow: within 200 ft below; Black: > 200 ft below",
+      "Red: within 1,000 ft below; Yellow: 1,000 to 2,000 ft below; Black: sea level only"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 7.13 (hal. 7-23), kode warna medan (terrain) G1000 adalah: Merah = di atas atau dalam 100 ft di bawah ketinggian pesawat; Kuning = 100 hingga 1,000 ft di bawah pesawat; Hitam = lebih dari 1,000 ft di bawah pesawat."
+  },
+  {
+    "id": "ARC3-096",
+    "q": "What are the standard update cycles for the G1000 Navigation, SafeTaxi/Obstacle, and JeppView databases?",
+    "options": [
+      "Navigation: 28 days; SafeTaxi & Obstacle: 56 days; JeppView: 14 days",
+      "Navigation: 56 days; SafeTaxi & Obstacle: 28 days; JeppView: 28 days",
+      "Navigation: 14 days; SafeTaxi & Obstacle: 28 days; JeppView: 56 days",
+      "All databases update on a 28-day cycle"
+    ],
+    "correct": 0,
+    "exp": "Sesuai POH Section 7.13 (Databases, hal. 7-34 dan 7-35), siklus pembaruan database adalah: Navigation & FliteCharts = 28 hari, SafeTaxi & Obstacle = 56 hari (tanpa kedaluwarsa), dan JeppView = 14 hari."
+  },
+  {
+    "id": "ARC3-097",
+    "q": "When conducting a test transmission of the ARTEX ME-406 ELT (406 MHz / 121.50 MHz), during what time window and maximum number of sweeps should it be performed?",
+    "options": [
+      "Anytime for up to 10 audio sweeps",
+      "Only during the first 5 minutes of any hour, limited to 3 audio sweeps",
+      "Only during the last 5 minutes of any hour, limited to 5 audio sweeps",
+      "Only on the ground with the engine running at 2,000 RPM for 1 minute"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 7.35 (hal. 7-56 dan 7-57), uji transmisi ELT hanya boleh dilakukan pada 5 menit pertama setiap jam dan dibatasi maksimal 3 audio sweeps (lampu peringatan harus menyala pada 3 detik pertama pengujian)."
+  },
+  {
+    "id": "ARC3-098",
+    "q": "What is the recommended interval for draining/renewing engine oil and oil filter (when an oil filter is installed) and cleaning the fuel screens?",
+    "options": [
+      "Every 25 hours or 2 months",
+      "Every 50 hours of operation (and not to exceed 4 months for oil/filter)",
+      "Every 100 hours or 12 months",
+      "Every 75 hours or 6 months"
+    ],
+    "correct": 1,
+    "exp": "Sesuai POH Section 8.19 dan 8.21(a), oli dan filter oli wajib diganti setiap 50 jam operasi (dan tidak boleh melebihi 4 bulan), serta saringan bahan bakar pada strainer, electric fuel pump, dan carburetor inlet dibersihkan setiap inspeksi 50 jam."
+  },
+  {
+    "id": "ARC3-099",
+    "q": "Which cleaning agents are specifically PROHIBITED for cleaning the plastic windshield and windows of the PA-28-181 Archer III?",
+    "options": [
+      "Clean water and mild soap",
+      "Gasoline, alcohol, benzene, carbon tetrachloride, thinner, acetone, or window cleaning sprays",
+      "Aircraft plastic cleaner and soft chamois",
+      "A cloth lightly moistened with kerosene for oil removal"
+    ],
+    "correct": 1,
+    "exp": "Sesuai Caution pada POH Section 8.27(c), dilarang menggunakan bensin, alkohol, benzena, karbon tetraklorida, thinner, aseton, atau semprotan pembersih kaca rumah tangga karena dapat merusak/membuat buram kaca akrilik pesawat. Gunakan air bersih, sabun lembut (gerakan lurus bolak-balik), atau kerosene khusus untuk noda oli."
+  },
+  {
+    "id": "ARC3-100",
+    "q": "When should anti-collision (strobe) lights NOT be operated according to POH Sections 7.17 and 10.3(f)?",
+    "options": [
+      "During daytime VFR cruise flight",
+      "When flying through cloud, fog, or haze (spatial disorientation hazard) and in close proximity to the ground during taxi, takeoff, or landing",
+      "Above 10,000 feet MSL",
+      "Whenever the Pitot Heat switch is ON"
+    ],
+    "correct": 1,
+    "exp": "Sesuai Warning pada POH Section 7.17 dan 10.3(f), lampu strobe tidak boleh dioperasikan saat terbang menembus awan, kabut, atau haze karena pantulan cahayanya dapat memicu spatial disorientation, serta sebaiknya tidak digunakan dekat permukaan tanah saat taxi, takeoff, atau landing."
+  }
+]

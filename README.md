@@ -15,7 +15,8 @@ Class-Rating-Quiz/
 ├── data/                         # Bank soal terpisah per materi (JSON)
 │   ├── aircraft/
 │   │   ├── c208.json             # 100 soal Cessna 208B Grand Caravan
-│   │   └── seneca.json           # 150 soal Piper PA-34-220T Seneca V
+│   │   ├── seneca.json           # 150 soal Piper PA-34-220T Seneca V
+│   │   └── archer3.json          # 100 soal Piper PA-28-181 Archer III (G1000)
 │   ├── cpl.json                  # 387 soal Commercial Pilot License (CPL)
 │   ├── ir.json                   # 98 soal Instrument Rating (IR-A)
 │   └── knowledge/

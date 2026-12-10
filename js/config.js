@@ -60,6 +60,31 @@ const MODULE_CONFIG = {
             }
         ]
     },
+    archer3: {
+        id: 'archer3',
+        category: 'aircraft-rating',
+        name: 'Piper PA-28-181 Archer III',
+        shortName: 'PA-28-181 Archer III',
+        badge: 'LYCOMING O-360-A4M • GARMIN G1000',
+        headerSub: 'PA-28-181 ARCHER III • CLASS RATING',
+        desc: 'Platform evaluasi dan latihan interaktif lengkap dengan kunci jawaban dan pembahasan teknis POH Piper PA-28-181 Archer III (Garmin G1000 — Report VB-2266).',
+        dataFile: 'data/aircraft/archer3.json',
+        examConfig: {
+            maxQuestions: 50,
+            durationMinutes: 60,
+            practiceQuestions: 30,
+            passingScore: 75
+        },
+        hasMaterial: true,
+        materials: [
+            {
+                label: "Pilot's Operating Handbook",
+                title: "Piper PA-28-181 Archer III (G1000) — Pilot's Operating Handbook",
+                embedUrl: "https://drive.google.com/file/d/1Epv68Af42tVw0RyBIla9urh2eH1TUU9Z/preview",
+                viewUrl: "https://drive.google.com/file/d/1Epv68Af42tVw0RyBIla9urh2eH1TUU9Z/view?usp=sharing"
+            }
+        ]
+    },
     cpl: {
         id: 'cpl',
         category: 'commercial-pilot',
