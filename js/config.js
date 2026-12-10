@@ -95,5 +95,23 @@ const MODULE_CONFIG = {
         },
         hasMaterial: false,
         materials: []
+    },
+    airlaw: {
+        id: 'airlaw',
+        category: 'knowledge',
+        name: 'Air Law (CASR & ICAO)',
+        shortName: 'Air Law',
+        badge: 'DGCA INDONESIA • CASR • UU NO. 1/2009',
+        headerSub: 'AVIATION KNOWLEDGE • AIR LAW (001)',
+        desc: 'Bank soal Air Law mengacu pada regulasi penerbangan Indonesia (CASR Part 1, 61, 67, 91, 121, 135, 170, 830, UU No. 1 Tahun 2009, dan ICAO Annex).',
+        dataFile: 'data/knowledge/air-law.json',
+        examConfig: {
+            maxQuestions: 40,
+            durationMinutes: 60,
+            practiceQuestions: 30,
+            passingScore: 70
+        },
+        hasMaterial: false,
+        materials: []
     }
 };

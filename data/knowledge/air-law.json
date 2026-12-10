@@ -1,0 +1,796 @@
+[
+  {
+    "id": "ALW-001",
+    "q": "The Chicago Convention recognizes that:",
+    "options": [
+      "Every State has sovereignty over airspace above its territory up to FL660",
+      "Every Contracting State has complete and exclusive sovereignty over the airspace above its territory",
+      "Every Contracting State has complete but not exclusive sovereignty over the airspace above its territory",
+      "Every Contracting State has complete and exclusive sovereignty over the airspace above its territorial waters"
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan Pasal 1 Konvensi Chicago 1944 (dan diadopsi dalam UU No. 1 Tahun 2009 tentang Penerbangan Pasal 5), setiap negara berdaulat penuh dan eksklusif (complete and exclusive sovereignty) atas ruang udara di atas wilayahnya."
+  },
+  {
+    "id": "ALW-002",
+    "q": "One of the main objectives of ICAO is to:",
+    "options": [
+      "Develop principles and techniques for international aviation",
+      "Approve the ticket prices set by international airlines",
+      "Approve new airlines operating turbine engine powered aircraft",
+      "Approve new international airlines"
+    ],
+    "correct": 0,
+    "exp": "Sesuai Pasal 44 Konvensi Chicago, tujuan utama ICAO adalah mengembangkan prinsip dan teknik navigasi udara internasional serta mendorong perencanaan dan pengembangan angkutan udara internasional yang aman dan teratur."
+  },
+  {
+    "id": "ALW-003",
+    "q": "The international convention concerning the responsibilities of international air carriers (operators) for the carriage of passengers, baggage, and freight is the:",
+    "options": [
+      "Tokyo Convention",
+      "Hague Convention",
+      "Montreal Convention (1971)",
+      "Warsaw Convention"
+    ],
+    "correct": 3,
+    "exp": "Konvensi Warsawa 1929 adalah konvensi internasional yang mengatur tanggung jawab pengangkut udara terhadap penumpang, bagasi, dan kargo (kemudian dimodernisasi oleh Konvensi Montreal 1999 yang diratifikasi Indonesia melalui Perpres No. 95 Tahun 2016). Adapun Tokyo (1963), Hague (1970), dan Montreal (1971) membahas keamanan penerbangan / unlawful acts."
+  },
+  {
+    "id": "ALW-004",
+    "q": "The result of the conference at Chicago in 1944 was the 'Chicago Convention', which consists of:",
+    "options": [
+      "69 articles",
+      "96 articles",
+      "65 articles",
+      "56 articles"
+    ],
+    "correct": 1,
+    "exp": "Konvensi Chicago 1944 (Convention on International Civil Aviation) terdiri dari 96 pasal (articles) yang dibagi ke dalam 4 bagian utama."
+  },
+  {
+    "id": "ALW-005",
+    "q": "The right to land in another State for technical reasons, but not for commercial purposes, is the:",
+    "options": [
+      "First freedom",
+      "Second freedom",
+      "Third freedom",
+      "Fourth freedom"
+    ],
+    "correct": 1,
+    "exp": "Second Freedom of the Air adalah hak mendarat di negara lain untuk keperluan teknis/non-komersial (misalnya pengisian bahan bakar atau perbaikan) tanpa menaikkan atau menurunkan penumpang maupun kargo."
+  },
+  {
+    "id": "ALW-006",
+    "q": "The Civil Aviation Safety Regulations (CASR) of Indonesia are based in conformity with:",
+    "options": [
+      "The Aviation Act No. 1 Year 2009 of Indonesia",
+      "ICAO Annex 2 (Rules of the Air)",
+      "The Convention on International Civil Aviation",
+      "CASR Part 1"
+    ],
+    "correct": 0,
+    "exp": "Seluruh Peraturan Keselamatan Penerbangan Sipil (PKPS / CASR) di Indonesia disusun berdasarkan dan sesuai dengan Undang-Undang Nomor 1 Tahun 2009 tentang Penerbangan sebagai payung hukum nasional."
+  },
+  {
+    "id": "ALW-007",
+    "q": "What does CASR stand for?",
+    "options": [
+      "Civil Aviation Safety Requirement",
+      "Civil Aviation Safety Regulation",
+      "Civil Aircraft Safety Requirement",
+      "Civil Aircraft Safety Regulation"
+    ],
+    "correct": 1,
+    "exp": "CASR adalah singkatan dari Civil Aviation Safety Regulation (di Indonesia dikenal sebagai PKPS — Peraturan Keselamatan Penerbangan Sipil yang diterbitkan oleh Kementerian Perhubungan / DJPU)."
+  },
+  {
+    "id": "ALW-008",
+    "q": "Certification and operating requirements for domestic, flag, and supplemental air carriers are governed by:",
+    "options": [
+      "CASR Part 61",
+      "CASR Part 121",
+      "CASR Part 135",
+      "CASR Part 91"
+    ],
+    "correct": 1,
+    "exp": "CASR Part 121 mengatur sertifikasi dan persyaratan operasi bagi maskapai penerbangan komersial berjadwal/besar (domestic, flag, dan supplemental air carriers), sedangkan CASR Part 135 mengatur operasi commuter dan charter."
+  },
+  {
+    "id": "ALW-009",
+    "q": "Which regulation prescribes the requirements for issuing pilot and flight instructor licenses?",
+    "options": [
+      "CASR 61",
+      "CASR 67",
+      "CASR 91",
+      "CASR 121"
+    ],
+    "correct": 0,
+    "exp": "CASR Part 61 mengatur persyaratan penerbitan lisensi penerbang (SPL, PPL, CPL, ATPL) dan instruktur terbang (Flight Instructor) beserta rating-nya di Indonesia."
+  },
+  {
+    "id": "ALW-010",
+    "q": "Civil Aviation Safety Regulations for general and IFR flight operations are discussed in:",
+    "options": [
+      "CASR 60",
+      "CASR 51",
+      "CASR 91",
+      "CASR 30"
+    ],
+    "correct": 2,
+    "exp": "CASR Part 91 (General Operating and Flight Rules) mengatur aturan umum pengoperasian pesawat sipil di Indonesia, termasuk aturan penerbangan VFR dan IFR."
+  },
+  {
+    "id": "ALW-011",
+    "q": "Any pilot license (other than a student pilot permit) issued under CASR 61 has an expiry date of:",
+    "options": [
+      "6 months for ATPL",
+      "12 months for CPL",
+      "Issued with no expiration date",
+      "12 months for PPL"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 61.19(c), lisensi pilot (selain Student Pilot License) diterbitkan tanpa tanggal kedaluwarsa tertentu (issued without a specific expiration date), tetapi hak terbangnya hanya berlaku apabila sertifikat medis, proficiency check, dan recency masih aktif."
+  },
+  {
+    "id": "ALW-012",
+    "q": "The validity period of a temporary license under CASR 61 is:",
+    "options": [
+      "30 days",
+      "45 days",
+      "60 days",
+      "90 days"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan CASR 61.17(a) Indonesia, lisensi sementara (temporary pilot or flight instructor license) berlaku paling lama 30 hari sambil menunggu peninjauan kualifikasi dan penerbitan lisensi permanen."
+  },
+  {
+    "id": "ALW-013",
+    "q": "The validity period of a written test result for an applicant to be eligible for a flight test is not more than:",
+    "options": [
+      "24 calendar months",
+      "12 calendar months",
+      "6 calendar months",
+      "30 days"
+    ],
+    "correct": 0,
+    "exp": "Sesuai CASR 61.39(a)(1) Indonesia (Prerequisites for Flight Tests), pelamar harus telah lulus ujian tertulis (written/knowledge test) dalam jangka waktu paling lama 24 bulan kalender sebelum bulan pelaksanaan ujian praktik terbang."
+  },
+  {
+    "id": "ALW-014",
+    "q": "To be eligible for a Commercial Pilot License (CPL) under CASR 61.123, a person must:",
+    "options": [
+      "Be at least 21 years old",
+      "Hold a current first-class medical certificate",
+      "Already hold an ATPL theory credit",
+      "Hold an instrument rating"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR 61.123, syarat kelayakan CPL meliputi usia minimal 18 tahun (bukan 21 tahun), mampu membaca/berbicara/memahami bahasa Inggris, dan wajib memiliki First-Class Medical Certificate yang masih berlaku berdasarkan CASR Part 67."
+  },
+  {
+    "id": "ALW-015",
+    "q": "First-class Medical Certificate for a CPL holder is valid for:",
+    "options": [
+      "24 calendar months",
+      "12 calendar months",
+      "6 calendar months",
+      "30 days"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 61.23 dan CASR Part 67 di Indonesia, Sertifikat Kesehatan Kelas 1 (First-Class Medical Certificate) untuk pemegang CPL/ATPL yang menjalankan hak terbang komersial berlaku selama 6 bulan kalender."
+  },
+  {
+    "id": "ALW-016",
+    "q": "The language proficiency of airplane and helicopter pilots demonstrating at the Operational Level (Level 4) should be evaluated at least every:",
+    "options": [
+      "4 years",
+      "3 years",
+      "5 years",
+      "6 years"
+    ],
+    "correct": 1,
+    "exp": "Sesuai ICAO Annex 1 dan CASR Part 61 (ICAO English Language Proficiency / IELP), pilot pada Operational Level (Level 4) wajib dievaluasi ulang minimal setiap 3 tahun (Level 5 setiap 6 tahun; Level 6 tidak perlu evaluasi ulang)."
+  },
+  {
+    "id": "ALW-017",
+    "q": "Instrument rating is applicable for PPL and CPL on which aircraft category ratings?",
+    "options": [
+      "Aeroplanes",
+      "Helicopter",
+      "Glider",
+      "Both 'A' and 'B' are correct"
+    ],
+    "correct": 3,
+    "exp": "Berdasarkan CASR 61.65, Instrument Rating berlaku bagi pemegang PPL maupun CPL untuk kategori pesawat terbang (Aeroplane) dan helikopter (Helicopter).",
+    "shuffleOptions": false
+  },
+  {
+    "id": "ALW-018",
+    "q": "One requirement for an applicant for an instrument rating is:",
+    "options": [
+      "Has logged 500 hours of flight time",
+      "Hold at least a current PPL with appropriate aircraft rating",
+      "Has 250 hours as PIC",
+      "None of the above"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR 61.65(a)(1), salah satu syarat utama pelamar Instrument Rating adalah memiliki minimal Private Pilot License (PPL) yang masih berlaku dengan rating kategori pesawat yang sesuai."
+  },
+  {
+    "id": "ALW-019",
+    "q": "Type rating in a pilot license is required for the following:",
+    "options": [
+      "Aircraft with minimum crew of single pilot",
+      "Small turboprop airplane",
+      "Large aircraft (with MCTOW > 12,500 lbs)",
+      "All answers are correct"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 61.31(a), Type Rating wajib dimiliki untuk mengoperasikan pesawat besar (large aircraft dengan berat lepas landas maksimum di atas 12,500 lbs / 5,700 kg), pesawat bertenaga turbojet, atau pesawat lain yang ditetapkan oleh Direktur Jenderal Perhubungan Udara."
+  },
+  {
+    "id": "ALW-020",
+    "q": "The minimum recency experience to act as PIC carrying passengers is fulfilled with:",
+    "options": [
+      "3 takeoffs or 3 landings within 120 days",
+      "3 takeoffs and 3 landings within 90 days",
+      "One ILS approach with simulated single engine",
+      "One non-precision approach"
+    ],
+    "correct": 1,
+    "exp": "Berdasarkan CASR 61.57(a), untuk bertindak sebagai PIC yang membawa penumpang, pilot harus telah melakukan minimal 3 kali takeoff dan 3 kali landing dalam 90 hari terakhir pada kategori, kelas, dan tipe pesawat yang sesuai."
+  },
+  {
+    "id": "ALW-021",
+    "q": "To maintain recent IFR experience, a pilot within 6 calendar months must at least:",
+    "options": [
+      "Have logged at least 3 hours of instrument flight",
+      "Perform at least 3 takeoffs and landings",
+      "Conduct at least 6 instrument approaches",
+      "None of the above"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan CASR 61.57(c), untuk mempertahankan kecakapan IFR terbaru (recent IFR experience), dalam 6 bulan kalender terakhir pilot minimal harus melaksanakan 6 instrument approaches, prosedur holding, serta intercepting dan tracking course menggunakan sistem navigasi."
+  },
+  {
+    "id": "ALW-022",
+    "q": "The final authority in aircraft operation is the:",
+    "options": [
+      "Director of Operation",
+      "Chief Pilot",
+      "Inspector",
+      "PIC"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR 91.3(a), Pilot in Command (PIC) bertanggung jawab langsung dan merupakan otoritas terakhir (final authority) atas pengoperasian pesawat udara."
+  },
+  {
+    "id": "ALW-023",
+    "q": "Who is responsible for determining whether an aircraft is in safe condition for flight?",
+    "options": [
+      "The maintenance personnel",
+      "The pilot in command",
+      "The flight dispatcher",
+      "The owner of the aircraft"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR 91.7(b), Pilot in Command (PIC) bertanggung jawab menentukan apakah pesawat udara berada dalam kondisi aman untuk terbang dan wajib menghentikan penerbangan bila timbul kondisi tidak laik terbang."
+  },
+  {
+    "id": "ALW-024",
+    "q": "Assuring compliance with an Airworthiness Directive (AD) is the responsibility of the:",
+    "options": [
+      "Owner or operator of that aircraft",
+      "Pilot in command of that aircraft",
+      "Pilot in command and the certificated mechanic assigned to that aircraft",
+      "Aircraft manufacturer service department"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan CASR 91.403(a) dan CASR Part 39, pemilik atau operator pesawat (owner or operator) memiliki tanggung jawab utama menjaga kelaikudaraan pesawat, termasuk memastikan kepatuhan terhadap setiap Airworthiness Directive (AD)."
+  },
+  {
+    "id": "ALW-025",
+    "q": "Among the documents that must be carried on board an aircraft are:",
+    "options": [
+      "C of A",
+      "C of R",
+      "Radio permit",
+      "All above answers are correct"
+    ],
+    "correct": 3,
+    "exp": "Sesuai UU No. 1 Tahun 2009 dan CASR 91.203, dokumen wajib yang harus selalu dibawa di dalam pesawat meliputi Certificate of Airworthiness (C of A), Certificate of Registration (C of R), dan Izin Stasiun Radio Pesawat Udara (Radio Permit)."
+  },
+  {
+    "id": "ALW-026",
+    "q": "No person may act as a crewmember under the following conditions:",
+    "options": [
+      "While having a valid 1st class medical certificate",
+      "During VMC",
+      "Within 8 hours after consuming alcohol",
+      "While having 0.01% by weight alcohol in blood"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan CASR 91.17(a), tidak seorang pun boleh bertindak sebagai awak pesawat dalam waktu 8 jam setelah mengonsumsi alkohol, berada di bawah pengaruh alkohol/obat terlarang, atau memiliki kadar alkohol dalam darah sebesar 0,04% atau lebih."
+  },
+  {
+    "id": "ALW-027",
+    "q": "When the scheduled flight departure is 04.20 UTC, a blood alcohol content test result (if requested by authorities) shall be furnished within:",
+    "options": [
+      "20.20 UTC – 04.20 UTC",
+      "02.20 UTC – 03.20 UTC",
+      "22.40 UTC – 04.20 UTC",
+      "00.20 UTC – 04.20 UTC"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR 91.17(c)(2), apabila diminta oleh otoritas berwenang (DJPU/penyidik), awak pesawat wajib menyerahkan hasil uji kadar alkohol yang diambil dalam rentang 4 jam terkait pelaksanaan tugas terbangnya (04.20 UTC dikurangi 4 jam = 00.20 UTC – 04.20 UTC). Adapun rentang 8 jam (20.20–04.20 UTC) adalah batas larangan konsumsi alkohol."
+  },
+  {
+    "id": "ALW-028",
+    "q": "Each required flight crewmember of an Indonesian-registered civil aircraft shall keep his or her shoulder harness fastened while at his or her assigned duty station during which flight segments?",
+    "options": [
+      "When cruising",
+      "When take-off and landing",
+      "To alternate aerodrome",
+      "Start to descend"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR 91.105(a)(2), setiap awak penerbangan wajib menjaga sabuk bahu (shoulder harness) tetap terpasang saat berada di stasiun tugasnya selama fase takeoff dan landing."
+  },
+  {
+    "id": "ALW-029",
+    "q": "Which condition gives an aircraft the right of way over any other traffic?",
+    "options": [
+      "Aircraft having communication failure",
+      "Aircraft with ill passenger on board",
+      "Aircraft in position for final approach",
+      "Aircraft in distress condition"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR 91.113(c) dan ICAO Annex 2, pesawat udara dalam keadaan darurat (aircraft in distress) selalu memiliki prioritas hak jalan (right of way) di atas semua lalu lintas udara lainnya."
+  },
+  {
+    "id": "ALW-030",
+    "q": "If two aircraft are approaching head-on, or nearly so, what action should each pilot take?",
+    "options": [
+      "Aircraft having fewer engines has the right of way",
+      "Aircraft with lower MTOW has the right of way",
+      "Both aircraft shall alter heading to the left",
+      "Both aircraft shall alter heading to the right"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR 91.113(e) dan ICAO Annex 2, apabila dua pesawat saling mendekat secara berhadapan (head-on) dan berpotensi tabrakan, kedua pilot wajib mengubah haluan ke kanan (alter heading to the right)."
+  },
+  {
+    "id": "ALW-031",
+    "q": "While in flight, a helicopter and an airplane are converging at a 90° angle, and the helicopter is located to the right of the airplane. Which aircraft has the right-of-way, and why?",
+    "options": [
+      "The airplane, because airplanes have the right-of-way over helicopters",
+      "The helicopter, because helicopters have the right-of-way over airplanes",
+      "The helicopter, because it is to the right of the airplane",
+      "The airplane, because it is to the right of the airplane"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 91.113(d) dan ICAO Annex 2, pesawat bersayap tetap dan helikopter berada pada kategori yang sama (power-driven heavier-than-air). Ketika saling memotong pada ketinggian hampir sama, pesawat yang berada di sebelah kanan (helikopter) memiliki hak jalan."
+  },
+  {
+    "id": "ALW-032",
+    "q": "In level flight at night, from your aircraft, you see an anti-collision beacon and a red navigation light. The lights are at the same altitude as yourself and are steady at 2 o'clock and closing. This indicates that there is:",
+    "options": [
+      "An airship which should give way to you",
+      "A flying machine which should give way to you",
+      "A flying machine to which you should give way",
+      "No threat"
+    ],
+    "correct": 2,
+    "exp": "Lampu navigasi merah menandakan sisi kiri (port) pesawat lain. Karena terlihat pada arah jam 2 (di sebelah kanan Anda), pada ketinggian sama, dan terus mendekat, pesawat tersebut datang dari sebelah kanan Anda sehingga ia memiliki hak jalan dan Anda wajib memberi jalan (give way)."
+  },
+  {
+    "id": "ALW-033",
+    "q": "When two or more aircraft are approaching an aerodrome for landing, which one has the right of way to land first?",
+    "options": [
+      "Lighter aircraft",
+      "The lower aircraft",
+      "Aircraft on final approach",
+      "First aircraft arriving over the aerodrome"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR 91.113(g) dan ICAO Annex 2 (3.2.2.5.1), ketika dua atau lebih pesawat yang lebih berat dari udara sedang mendekati bandara untuk mendarat, pesawat yang berada pada ketinggian lebih rendah (the lower aircraft) memiliki hak jalan, namun tidak boleh memotong di depan pesawat lain yang sudah berada di final approach."
+  },
+  {
+    "id": "ALW-034",
+    "q": "Steady red light signal directed to an aircraft on the ground means:",
+    "options": [
+      "Runway unsafe, do not land",
+      "Continue taxi",
+      "Go-around",
+      "STOP"
+    ],
+    "correct": 3,
+    "exp": "Sesuai tabel sinyal lampu lalu lintas udara (CASR Part 91 / ICAO Annex 2), sinyal lampu merah menyala terus (steady red) untuk pesawat di darat berarti BERHENTI (STOP)."
+  },
+  {
+    "id": "ALW-035",
+    "q": "Steady green light signal directed to an aircraft on the ground means:",
+    "options": [
+      "Cleared to taxi",
+      "Cleared for take off",
+      "Stop",
+      "Return to starting point"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR Part 91 / ICAO Annex 2, sinyal lampu hijau menyala terus (steady green) untuk pesawat di darat berarti izin lepas landas (Cleared for takeoff). Sinyal hijau berkedip (flashing green) di darat berarti Cleared to taxi."
+  },
+  {
+    "id": "ALW-036",
+    "q": "Light signal given to an aircraft in flight indicating 'give way to another traffic and continue circling' is:",
+    "options": [
+      "Steady red",
+      "Steady green",
+      "Flashing green",
+      "Flashing red"
+    ],
+    "correct": 0,
+    "exp": "Sesuai CASR Part 91 / ICAO Annex 2, sinyal lampu merah menyala terus (steady red) yang diarahkan ke pesawat di udara berarti beri jalan kepada pesawat lain dan lanjutkan berputar (give way to other aircraft and continue circling)."
+  },
+  {
+    "id": "ALW-037",
+    "q": "A series of red flashing light signals directed to an airplane in flight which is experiencing two-way communication failure in an aerodrome traffic circuit means:",
+    "options": [
+      "Give way to another traffic and continue circling",
+      "Return for landing",
+      "Go around again and keep flying in circuit pattern",
+      "Aerodrome unsafe, do not land"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR Part 91 / ICAO Annex 2, sinyal lampu merah berkedip (flashing red) untuk pesawat di udara berarti bandara tidak aman, jangan mendarat (Aerodrome unsafe, do not land)."
+  },
+  {
+    "id": "ALW-038",
+    "q": "Light signal given to an aircraft in flight indicating clearance to land is:",
+    "options": [
+      "Steady red",
+      "Flashing green",
+      "Flashing white",
+      "Steady green"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR Part 91 / ICAO Annex 2, sinyal lampu hijau menyala terus (steady green) untuk pesawat di udara berarti diizinkan mendarat (Cleared to land)."
+  },
+  {
+    "id": "ALW-039",
+    "q": "Unless authorized, no aircraft may operate below 10,000 ft MSL at an indicated airspeed:",
+    "options": [
+      "Below 250 kt",
+      "Below 200 kt",
+      "Above 250 kt",
+      "Above 200 kt"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 91.117(a), kecuali diizinkan oleh ATC/otoritas terkait, pesawat udara tidak boleh dioperasikan di bawah ketinggian 10,000 ft MSL dengan kecepatan udara terindikasi (IAS) melebihi 250 knots."
+  },
+  {
+    "id": "ALW-040",
+    "q": "It is not allowed to make cruising flight within Indonesian airspace at:",
+    "options": [
+      "FL 200",
+      "FL 240",
+      "FL 290",
+      "FL 300"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan CASR Part 91 dan AIP Indonesia, Flight Level 200 (FL 200) tidak digunakan / tidak diperbolehkan sebagai ketinggian jelajah (cruising level) di ruang udara Indonesia."
+  },
+  {
+    "id": "ALW-041",
+    "q": "Above Flight Level 200 but not above Flight Level 290, the minimum vertical separation between aircraft is:",
+    "options": [
+      "400 feet",
+      "2,000 feet",
+      "1,000 feet",
+      "3,000 feet"
+    ],
+    "correct": 2,
+    "exp": "Sesuai ICAO Doc 4444 dan CASR Part 170 / AIP Indonesia, separasi vertikal minimum antar pesawat IFR hingga FL 290 adalah 1,000 feet (sedangkan di atas FL 290 menjadi 2,000 feet untuk non-RVSM atau tetap 1,000 feet pada ruang udara RVSM hingga FL 410)."
+  },
+  {
+    "id": "ALW-042",
+    "q": "If we fly on heading 100° with non-RVSM and operate at or above FL290, the designated flight level that must be used is:",
+    "options": [
+      "FL 100",
+      "FL 150",
+      "FL 330",
+      "FL 310"
+    ],
+    "correct": 2,
+    "exp": "Sesuai tabel cruising level non-RVSM di atas FL 290 (separasi 2,000 ft antar arah berlawanan / 4,000 ft searah), haluan ke timur (000°–179°, seperti 100°) menggunakan FL 290, FL 330, FL 370, FL 410; sedangkan FL 310 digunakan untuk arah barat (180°–359°)."
+  },
+  {
+    "id": "ALW-043",
+    "q": "The choices of cruising altitude/flight level for an IFR flight conducted on a magnetic track of 145° (M) are:",
+    "options": [
+      "ODD Level (3,000 ft; 5,000 ft; 7,000 ft; etc.)",
+      "ODD + 500 Level (3,500 ft; 5,500 ft; 7,500 ft; etc.)",
+      "EVEN Level (4,000 ft; 6,000 ft; 8,000 ft; etc.)",
+      "EVEN + 500 Level (4,500 ft; 6,500 ft; 8,500 ft; etc.)"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan aturan semicircular (CASR 91.179 / ICAO Annex 2 Appendix 3), penerbangan IFR dengan magnetic track 000°–179° (termasuk 145° M) menggunakan ketinggian GANJIL penuh (ODD thousands: 3,000 ft; 5,000 ft; 7,000 ft; dst.). Ketinggian ODD + 500 ft digunakan untuk penerbangan VFR."
+  },
+  {
+    "id": "ALW-044",
+    "q": "For IFR flight in controlled airspace, the aircraft cruising altitude or flight level must be:",
+    "options": [
+      "Instructed by ATC",
+      "FL 200",
+      "FL 320",
+      "FL 300"
+    ],
+    "correct": 0,
+    "exp": "Sesuai CASR 91.179(a), di dalam ruang udara terkendali (controlled airspace), pesawat yang terbang secara IFR wajib mempertahankan ketinggian atau flight level sesuai yang diinstruksikan/diberikan oleh ATC."
+  },
+  {
+    "id": "ALW-045",
+    "q": "An aircraft operated below 18,000 ft (below Transition Altitude) shall set its altimeter with reference to:",
+    "options": [
+      "Current reported altimeter setting of a station along the route (QNH)",
+      "Standard altimeter setting of 1013.2 mb (QNE)",
+      "Local aerodrome pressure (QFE)",
+      "Both 'A' and 'B' are correct"
+    ],
+    "correct": 0,
+    "exp": "Sesuai CASR 91.121(a)(1), di bawah ketinggian transisi (18,000 ft pada teks standar CASR 91; dan ditetapkan 11,000 ft pada AIP Indonesia), altimeter harus disetel ke QNH stasiun terdekat sepanjang rute. Di atas Transition Level, altimeter disetel ke standar 1013.2 hPa (QNE).",
+    "shuffleOptions": false
+  },
+  {
+    "id": "ALW-046",
+    "q": "The minimum visibility to conduct VFR flight in Class A airspace is:",
+    "options": [
+      "8 km above 10,000 ft",
+      "5 km below 10,000 ft",
+      "3 SM",
+      "It is not allowed to conduct VFR flight in Class A airspace"
+    ],
+    "correct": 3,
+    "exp": "Berdasarkan ICAO Annex 11, CASR Part 170, dan AIP Indonesia, ruang udara Kelas A hanya diperuntukkan bagi penerbangan IFR — penerbangan VFR tidak diperbolehkan di ruang udara Kelas A."
+  },
+  {
+    "id": "ALW-047",
+    "q": "What is the minimum distance from cloud to be maintained for a VFR flight in Class C airspace below 10,000 feet with 5 km visibility?",
+    "options": [
+      "1,000 feet vertically; 1,500 meters horizontally",
+      "1,000 meters above; 1,500 feet horizontally",
+      "1,000 feet horizontally; 1,000 feet vertically",
+      "1,000 feet horizontally; 500 feet vertically"
+    ],
+    "correct": 0,
+    "exp": "Sesuai ICAO Annex 2 Tabel 3-1 dan AIP Indonesia / CASR 91.155 untuk penerbangan VFR di ruang udara Kelas C di bawah 10,000 ft AMSL, jarak minimum dari awan adalah 1,500 meter secara horizontal dan 1,000 feet (300 meter) secara vertikal dengan jarak pandang minimal 5 km."
+  },
+  {
+    "id": "ALW-048",
+    "q": "You are flying in accordance with VFR at an altitude below 10,000 feet in Class C airspace. Under which of the following conditions may this be authorized?",
+    "options": [
+      "Fly in and out of the cloud, if you have more than 300 flying hours experience",
+      "Fly in and out of the cloud, if you feel that it does not create a certain hazard",
+      "5 km visibility, 1,000 feet or more above and/or below the cloud, and lateral distance from the cloud not less than 1,500 m",
+      "8 km visibility, 1,000 feet or more above and/or below the cloud, and lateral distance from the cloud not less than 1,500 m"
+    ],
+    "correct": 2,
+    "exp": "Untuk VFR di Kelas C di bawah 10,000 ft AMSL, persyaratan minimum VMC adalah jarak pandang 5 km, jarak vertikal minimal 1,000 ft di atas/bawah awan, dan jarak horizontal minimal 1,500 m dari awan (jarak pandang 8 km berlaku pada dan di atas 10,000 ft)."
+  },
+  {
+    "id": "ALW-049",
+    "q": "You are flying in VMC and you suffer a communications failure. What are you required to do?",
+    "options": [
+      "Land immediately",
+      "Continue to fly in VMC and land at the nearest suitable aerodrome",
+      "Turn round and head back to the aerodrome of departure",
+      "Fly a triangle pattern making all turns to the left for ten minutes and then proceed to the destination"
+    ],
+    "correct": 1,
+    "exp": "Sesuai ICAO Annex 2 (3.6.5.2.2) dan CASR 91.185(b), jika mengalami kegagalan komunikasi dalam kondisi VMC, pilot wajib melanjutkan penerbangan dalam kondisi VMC, mendarat di bandara terdekat yang sesuai (nearest suitable aerodrome), dan melaporkan kedatangan secepatnya ke unit ATC terkait."
+  },
+  {
+    "id": "ALW-050",
+    "q": "The maximum permissible bearing error for a VOR checked in flight (airborne check) under CASR 91.171 is:",
+    "options": [
+      "± 4 deg.",
+      "± 5 deg.",
+      "± 6 deg.",
+      "± 8 deg."
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 91.171(b)(3)-(4), batas toleransi kesalahan maksimum pemeriksaan VOR di udara (airborne checkpoint / over a prominent ground point) adalah ± 6°. Adapun toleransi ± 4° berlaku untuk pemeriksaan di darat (VOT, designated surface checkpoint, atau dual VOR check)."
+  },
+  {
+    "id": "ALW-051",
+    "q": "The basic means to transition from instrument flight to visual flight for landing is provided by:",
+    "options": [
+      "ILS",
+      "IFR",
+      "VFR",
+      "ALS"
+    ],
+    "correct": 3,
+    "exp": "Approach Lighting System (ALS) merupakan sarana dasar yang membantu penerbang melakukan transisi dari penerbangan instrumen (IFR) ke referensi visual saat fase akhir pendekatan untuk mendarat."
+  },
+  {
+    "id": "ALW-052",
+    "q": "Night time under CASR Part 1 is formally defined as:",
+    "options": [
+      "Time between 1800 LT to 0600 LT the next day",
+      "Time between sunrise and sunset",
+      "Time between sunset and sunrise",
+      "Time between evening twilight and morning twilight"
+    ],
+    "correct": 3,
+    "exp": "Sesuai definisi resmi CASR Part 1 (mengacu ICAO Annex 2), 'Night' adalah waktu antara berakhirnya senja sipil (end of evening civil twilight) hingga dimulainya fajar sipil (beginning of morning civil twilight), atau periode lain antara sunset dan sunrise yang ditetapkan otoritas terkait."
+  },
+  {
+    "id": "ALW-053",
+    "q": "Referring to the night period, which type of flight is generally prohibited during night hours within Indonesian territory?",
+    "options": [
+      "IFR flight",
+      "VFR flight",
+      "Non-commercial flight",
+      "Commercial flight"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR Part 91 dan AIP Indonesia (ENR 1.2), penerbangan VFR pada malam hari pada umumnya tidak diperbolehkan di wilayah udara Indonesia kecuali dengan persetujuan/kualifikasi khusus; penerbangan malam hari dioperasikan menggunakan aturan IFR."
+  },
+  {
+    "id": "ALW-054",
+    "q": "Aircraft operation which may endanger lives and property includes:",
+    "options": [
+      "Flying over a congested area of a city or settlement",
+      "Flying over an open-air assembly of people",
+      "Lack of vigilance",
+      "Flying over a disaster"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR 91.13 (Careless or Reckless Operation) dan ICAO Annex 2 (3.1.1 & 3.2.1), kurangnya kewaspadaan (lack of vigilance) merupakan kelalaian yang membahayakan jiwa dan harta benda. Terbang di atas kota atau keramaian diperbolehkan selama mematuhi ketinggian aman minimum (CASR 91.119) dan clearance yang berlaku."
+  },
+  {
+    "id": "ALW-055",
+    "q": "No aircraft may tow any object except:",
+    "options": [
+      "Glider",
+      "Under VMC",
+      "In accordance with conditions prescribed by the appropriate authority",
+      "By prearrangement between pilots-in-command"
+    ],
+    "correct": 2,
+    "exp": "Sesuai ICAO Annex 2 (3.1.5) dan CASR 91.311, pesawat dilarang menarik (towing) objek apa pun kecuali sesuai dengan ketentuan/persyaratan dan persetujuan yang ditetapkan oleh otoritas penerbangan berwenang (DJPU)."
+  },
+  {
+    "id": "ALW-056",
+    "q": "An aircraft shall comply with ATC clearance and instructions:",
+    "options": [
+      "While flying in IMC",
+      "When considered as a controlled flight",
+      "When flying IFR",
+      "While operating in controlled airspace"
+    ],
+    "correct": 1,
+    "exp": "Sesuai ICAO Annex 2 (3.6.2.1) dan CASR Part 91, setiap penerbangan yang berstatus controlled flight (baik IFR maupun VFR terkendali yang menerima ATC clearance) wajib mematuhi clearance dan instruksi ATC."
+  },
+  {
+    "id": "ALW-057",
+    "q": "Controlled airspace can consist of:",
+    "options": [
+      "A control zone, control area, and a flight information region",
+      "A control zone, control area, and an airway",
+      "A flight information region, an airway, and a control zone",
+      "A control zone, an advisory area, and a control area"
+    ],
+    "correct": 1,
+    "exp": "Ruang udara terkendali (controlled airspace) terdiri dari Control Zone (CTR), Control Area (CTA, termasuk TMA), dan Airway (AWY). Flight Information Region (FIR) dan Advisory Area bukan merupakan controlled airspace."
+  },
+  {
+    "id": "ALW-058",
+    "q": "Why is flight prohibited in Prohibited Areas?",
+    "options": [
+      "Due to adverse weather conditions",
+      "For national security or other reasons",
+      "To allow for exclusive use by military aircraft",
+      "To facilitate aerobatic training"
+    ],
+    "correct": 1,
+    "exp": "Sesuai UU No. 1 Tahun 2009 Pasal 7 dan AIP Indonesia (ENR 5.1), Kawasan Udara Terlarang (Prohibited Area) ditetapkan secara permanen dan menyeluruh untuk kepentingan pertahanan, keamanan negara, atau keselamatan umum."
+  },
+  {
+    "id": "ALW-059",
+    "q": "In accordance with CASR 91, supplemental oxygen must be used by the required minimum flight crew for that time exceeding 30 minutes while at cabin pressure altitudes of:",
+    "options": [
+      "12,500 feet MSL up to and including 14,000 feet MSL",
+      "12,500 feet MSL up to and including 18,000 feet MSL",
+      "10,500 feet MSL up to and including 12,500 feet MSL",
+      "10,500 feet MSL up to and including 14,000 feet MSL"
+    ],
+    "correct": 0,
+    "exp": "Berdasarkan CASR 91.211(a)(1), awak penerbangan minimum wajib menggunakan oksigen tambahan untuk bagian penerbangan yang melebihi 30 menit pada ketinggian tekanan kabin di atas 12,500 ft MSL hingga termasuk 14,000 ft MSL (dan sepanjang waktu di atas 14,000 ft MSL)."
+  },
+  {
+    "id": "ALW-060",
+    "q": "Which equipment must be installed for airplane lavatory fire protection?",
+    "options": [
+      "The walls are made of fireproof material",
+      "Water is available in the lavatory",
+      "The lavatory door is easy to open from the outside",
+      "A built-in fire extinguisher designed to discharge automatically"
+    ],
+    "correct": 3,
+    "exp": "Sesuai CASR 121.308(b), setiap tempat pembuangan tisu/sampah di lavatory pesawat angkut wajib dilengkapi alat pemadam api terpasang (built-in fire extinguisher) yang dirancang menyemprot secara otomatis bila terjadi kebakaran."
+  },
+  {
+    "id": "ALW-061",
+    "q": "Under CASR Part 135, a certificate holder may operate an aircraft with passengers on board without a flight attendant provided that:",
+    "options": [
+      "The aircraft is certified for a maximum of 18 passengers or less",
+      "The aircraft is certified for 12 passengers or less",
+      "At that time the number of passengers on board is less than 12 passengers",
+      "The on-board in-flight service is not required"
+    ],
+    "correct": 0,
+    "exp": "Sesuai ketentuan operasi CASR Part 135 di Indonesia, pemegang sertifikat dapat mengoperasikan pesawat berpenumpang tanpa awak kabin (flight attendant) apabila pesawat disertifikasi maksimum 18 kursi penumpang atau kurang, awak kokpit dapat memantau penumpang secara visual dan audio, serta terlatih dalam prosedur evakuasi darurat."
+  },
+  {
+    "id": "ALW-062",
+    "q": "The time between when a crewmember reports for duty until the termination of the flight is called:",
+    "options": [
+      "Flight duty time",
+      "Passenger time",
+      "Night flight time",
+      "Day flight time"
+    ],
+    "correct": 0,
+    "exp": "Sesuai CASR Part 121 / Part 135, Flight Duty Time (waktu tugas terbang) adalah total waktu sejak awak penerbangan melapor untuk bertugas (report for duty) hingga berakhirnya rangkaian penerbangan tersebut."
+  },
+  {
+    "id": "ALW-063",
+    "q": "A flight duty time begins at:",
+    "options": [
+      "From the rest facility",
+      "Time report for duty",
+      "Airborne time",
+      "Start engine for the purpose of take-off"
+    ],
+    "correct": 1,
+    "exp": "Sesuai CASR Part 121 / Part 135, perhitungan Flight Duty Time dimulai pada saat awak penerbangan melapor untuk bertugas (time report for duty)."
+  },
+  {
+    "id": "ALW-064",
+    "q": "The flight duty time begins 1 hour before scheduled departure. The scheduled departure time is 23.00 UTC with planned flying hours to destination of 07 hours 30 minutes. If the flight operates according to the flight plan, find the remaining flight duty time for 2 flight crews:",
+    "options": [
+      "6 hours 30 minutes",
+      "6 hours",
+      "5 hours",
+      "5 hours 30 minutes"
+    ],
+    "correct": 3,
+    "exp": "Berdasarkan CASR 121.471 Indonesia, batas maksimum Flight Duty Time untuk 2 awak penerbangan (two-pilot crew) adalah 14 jam dalam 24 jam berturut-turut. Waktu tugas yang terpakai = 1 jam (sebelum keberangkatan) + 7 jam 30 menit (waktu terbang) = 8 jam 30 menit. Maka sisa Flight Duty Time = 14 jam 00 menit − 8 jam 30 menit = 5 jam 30 menit."
+  },
+  {
+    "id": "ALW-065",
+    "q": "An aircraft accident or any of the following listed serious incidents must be reported immediately, EXCEPT:",
+    "options": [
+      "Flight control system malfunction or failure",
+      "Inability of any required flight crew member to perform normal flight duties as a result of injury or illness",
+      "There was a pregnant woman on board",
+      "Failure of structural components of a turbine engine excluding compressor and turbine blades and vanes"
+    ],
+    "correct": 2,
+    "exp": "Sesuai CASR Part 830 dan ICAO Annex 13, kegagalan sistem kendali terbang, ketidakmampuan awak pesawat menjalankan tugas karena cedera/sakit, serta kegagalan struktur mesin turbin termasuk kejadian wajib lapor segera kepada KNKT/DJPU. Kehadiran penumpang hamil di pesawat bukan merupakan insiden penerbangan."
+  },
+  {
+    "id": "ALW-066",
+    "q": "What does the term 'accident' encompass in relation to an aircraft operation?",
+    "options": [
+      "Only incidents involving fatalities",
+      "Occurrences during flight with no specific injury criteria",
+      "Occurrences during flight and landing",
+      "Events from boarding to disembarking causing fatal or serious injury"
+    ],
+    "correct": 3,
+    "exp": "Sesuai ICAO Annex 13, UU No. 1 Tahun 2009, dan CASR Part 830, kecelakaan pesawat (accident) adalah kejadian terkait pengoperasian pesawat sejak seseorang naik pesawat dengan niat terbang hingga seluruh penumpang turun (boarding to disembarking), yang mengakibatkan cedera fatal atau berat, kerusakan struktural signifikan pada pesawat, atau pesawat hilang."
+  }
+]

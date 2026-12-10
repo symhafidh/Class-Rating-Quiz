@@ -257,6 +257,7 @@ function hideAllViews() {
     const views = [
         'view-main-menu',
         'view-coming-soon',
+        'view-knowledge-select',
         'view-fleet-select',
         'view-dashboard',
         'view-briefing',
@@ -267,22 +268,24 @@ function hideAllViews() {
     views.forEach(id => document.getElementById(id).classList.add('hidden'));
 }
 
-function updateTopNav(showMainBtn, showFleetBtn, subtitleText) {
+function updateTopNav(showMainBtn, showSubcategoryBtn, subtitleText, subcategoryLabel) {
     const navRight = document.getElementById('header-nav-right');
     const btnMain = document.getElementById('btn-back-main');
     const btnAircraft = document.getElementById('btn-back-aircraft');
+    const btnAircraftLabel = document.getElementById('btn-back-aircraft-label');
     const headerSub = document.getElementById('header-sub');
 
     if (subtitleText) headerSub.textContent = subtitleText;
+    if (subcategoryLabel && btnAircraftLabel) btnAircraftLabel.textContent = subcategoryLabel;
 
-    if (!showMainBtn && !showFleetBtn) {
+    if (!showMainBtn && !showSubcategoryBtn) {
         navRight.classList.add('hidden');
     } else {
         navRight.classList.remove('hidden');
         btnMain.classList.toggle('hidden', !showMainBtn);
         btnMain.classList.toggle('flex', showMainBtn);
-        btnAircraft.classList.toggle('hidden', !showFleetBtn);
-        btnAircraft.classList.toggle('flex', showFleetBtn);
+        btnAircraft.classList.toggle('hidden', !showSubcategoryBtn);
+        btnAircraft.classList.toggle('flex', showSubcategoryBtn);
     }
 }
 
@@ -330,6 +333,47 @@ function returnToAircraftMenu() {
     updateTopNav(true, false, 'TYPE RATING EXAM PORTAL');
 }
 
+function returnToSubcategoryMenu() {
+    const config = currentModuleKey ? MODULE_CONFIG[currentModuleKey] : null;
+    if (config && config.category === 'knowledge') {
+        returnToKnowledgeMenu();
+    } else {
+        returnToAircraftMenu();
+    }
+}
+
+function returnToKnowledgeMenu() {
+    if (!document.getElementById('view-quiz').classList.contains('hidden')) {
+        openCustomModal(
+            'Ganti Materi?',
+            'Progres jawaban Anda saat ini akan hilang. Yakin ingin kembali ke pilihan materi Knowledge?',
+            () => {
+                stopTimer();
+                currentModuleKey = null;
+                hideAllViews();
+                document.getElementById('view-knowledge-select').classList.remove('hidden');
+                updateTopNav(true, false, 'AVIATION KNOWLEDGE PORTAL');
+            }
+        );
+        return;
+    }
+    stopTimer();
+    currentModuleKey = null;
+    hideAllViews();
+    document.getElementById('view-knowledge-select').classList.remove('hidden');
+    updateTopNav(true, false, 'AVIATION KNOWLEDGE PORTAL');
+}
+
+function openKnowledgeComingSoon(subjectName, icon, desc) {
+    hideAllViews();
+    document.getElementById('cs-icon').textContent = icon;
+    document.getElementById('cs-title').textContent = `MODUL ${subjectName.toUpperCase()}`;
+    document.getElementById('cs-desc').textContent = desc;
+    document.getElementById('view-coming-soon').classList.remove('hidden');
+    updateTopNav(true, true, `KNOWLEDGE • ${subjectName.toUpperCase()}`, '← Pilih Materi');
+    currentModuleKey = 'airlaw'; // ensure back-to-subcategory routes to knowledge menu
+}
+
 function openCategory(cat) {
     hideAllViews();
     if (cat === 'aircraft-rating') {
@@ -340,10 +384,7 @@ function openCategory(cat) {
     } else if (cat === 'instrument-rating') {
         selectAircraft('ir');
     } else if (cat === 'knowledge') {
-        document.getElementById('cs-icon').textContent = '📚';
-        document.getElementById('cs-title').textContent = 'MODUL KNOWLEDGE';
-        document.getElementById('cs-desc').textContent = 'Bank soal dan simulasi ujian pengetahuan penerbangan (Air Law, Meteorology, Navigation, Human Performance & Principles of Flight) sedang disiapkan.';
-        document.getElementById('view-coming-soon').classList.remove('hidden');
+        document.getElementById('view-knowledge-select').classList.remove('hidden');
         updateTopNav(true, false, 'AVIATION KNOWLEDGE PORTAL');
     }
 }
@@ -386,8 +427,10 @@ async function selectAircraft(key) {
 
     hideAllViews();
     document.getElementById('view-dashboard').classList.remove('hidden');
-    const showFleetSwitch = config.category === 'aircraft-rating';
-    updateTopNav(true, showFleetSwitch, config.headerSub);
+    const isAircraft = config.category === 'aircraft-rating';
+    const isKnowledge = config.category === 'knowledge';
+    const backLabel = isKnowledge ? '← Ganti Materi' : '← Ganti Pesawat';
+    updateTopNav(true, isAircraft || isKnowledge, config.headerSub, backLabel);
 
     countBadge.textContent = 'Memuat bank soal...';
     setDashboardButtonsEnabled(false);

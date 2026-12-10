@@ -18,7 +18,8 @@ Class-Rating-Quiz/
 │   │   └── seneca.json           # 150 soal Piper PA-34-220T Seneca V
 │   ├── cpl.json                  # 387 soal Commercial Pilot License (CPL)
 │   ├── ir.json                   # 98 soal Instrument Rating (IR-A)
-│   └── knowledge/                # Folder siap pakai untuk modul Knowledge
+│   └── knowledge/
+│       └── air-law.json          # 66 soal Air Law (CASR / DGCA Indonesia & ICAO)
 ├── scripts/
 │   └── validate-questions.js     # Skrip validasi otomatis format & duplikasi soal
 └── .github/workflows/
