@@ -106,7 +106,7 @@ const MODULE_CONFIG = {
         desc: 'Bank soal Air Law mengacu pada regulasi penerbangan Indonesia (CASR Part 1, 61, 67, 91, 121, 135, 170, 830, UU No. 1 Tahun 2009, dan ICAO Annex).',
         dataFile: 'data/knowledge/air-law.json',
         examConfig: {
-            maxQuestions: 40,
+            maxQuestions: 50,
             durationMinutes: 60,
             practiceQuestions: 30,
             passingScore: 70
