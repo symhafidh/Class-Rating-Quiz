@@ -1,0 +1,482 @@
+[
+  {
+    "id": "AGK-001",
+    "q": "Regarding the technique required for a crosswind correction on takeoff, a pilot should use:",
+    "options": [
+      "Aileron pressure into the wind and initiate the lift-off at a normal airspeed in both tailwheel- and nose-wheel-type airplanes",
+      "Right rudder pressure, aileron pressure into the wind, and higher than normal lift-off airspeed in both tricycle- and conventional-gear airplanes",
+      "Rudder as required to maintain directional control, aileron pressure into the wind, and higher than normal lift-off airspeed in both conventional- and nose-wheel-type airplanes",
+      "Left rudder pressure, aileron pressure into the wind, and initiate the lift-off at a normal airspeed in both tricycle- and conventional-gear airplanes"
+    ],
+    "correct": 2,
+    "exp": "Pada takeoff dengan angin samping (crosswind), pilot menggunakan rudder sesuai kebutuhan untuk menjaga garis tengah landasan, aileron diarahkan ke arah datangnya angin (into the wind) untuk mencegah sayap sisi angin terangkat, serta melakukan lift-off sedikit lebih cepat dari kecepatan normal agar pesawat langsung terangkat tegas tanpa kembali menyentuh landasan."
+  },
+  {
+    "id": "AGK-002",
+    "q": "The absolute ceiling is defined as:",
+    "options": [
+      "The altitude where the maximum rate of climb is 0 ft/minute",
+      "The outer boundary of our galaxy",
+      "The altitude where a certain maximum rate of climb (e.g. 100 ft/min) is attained",
+      "The altitude where the rate of climb is maximum"
+    ],
+    "correct": 0,
+    "exp": "Absolute ceiling adalah ketinggian maksimum di mana pesawat sudah tidak lagi memiliki kelebihan daya (excess power) untuk menanjak sehingga laju tanjak maksimum (rate of climb) menjadi 0 ft/menit. Adapun ketinggian dengan rate of climb 100 ft/menit disebut Service Ceiling."
+  },
+  {
+    "id": "AGK-003",
+    "q": "An upward runway slope:",
+    "options": [
+      "Increases the take-off distance required",
+      "Decreases the take-off distance required",
+      "Increases the accelerate-stop distance available",
+      "Decreases the accelerate-stop distance available"
+    ],
+    "correct": 0,
+    "exp": "Kemiringan landasan menanjak (upward runway slope) menimbulkan komponen gaya berat yang mengarah ke belakang sehingga menghambat akselerasi pesawat dan memperpanjang jarak lepas landas yang dibutuhkan (take-off distance required)."
+  },
+  {
+    "id": "AGK-004",
+    "q": "Rotation of the aircraft about its longitudinal axis is known as:",
+    "options": [
+      "Side slipping",
+      "Roll",
+      "Yaw",
+      "Pitch"
+    ],
+    "correct": 1,
+    "exp": "Gerakan rotasi pesawat mengelilingi sumbu longitudinal (dari hidung ke ekor) disebut Roll, yang dikendalikan oleh aileron (dan roll spoilers). Pitch terjadi pada sumbu lateral, sedangkan Yaw pada sumbu vertikal."
+  },
+  {
+    "id": "AGK-005",
+    "q": "What is Vx?",
+    "options": [
+      "The airspeed that provides the most altitude gain in a given period of time",
+      "The airspeed at which an aircraft gains the lowest amount of altitude in a given distance",
+      "The airspeed at which an aircraft gains the greatest amount of altitude in a given distance",
+      "Never exceed speed; operating above this speed is prohibited since it may result in damage or structural failure"
+    ],
+    "correct": 2,
+    "exp": "Vx (Best Angle-of-Climb Speed) adalah kecepatan udara yang menghasilkan pertambahan ketinggian terbesar dalam jarak horizontal terpendek (sangat penting untuk melewati rintangan saat lepas landas). Adapun pertambahan ketinggian terbesar per satuan waktu adalah Vy."
+  },
+  {
+    "id": "AGK-006",
+    "q": "If the pitot tube (including its drain hole) becomes blocked in flight and the airplane climbs, what will the Airspeed Indicator (ASI) do?",
+    "options": [
+      "ASI indicates 0 kts",
+      "ASI under-reads",
+      "ASI over-reads",
+      "ASI indicates over-read and then under-read"
+    ],
+    "correct": 2,
+    "exp": "Jika pitot tube dan lubang drain tersumbat sehingga tekanan pitot terperangkap, saat pesawat menanjak tekanan statis luar menurun sementara tekanan pitot yang terperangkap tetap. Selisih tekanan meningkat sehingga ASI bekerja seperti altimeter dan menunjukkan pembacaan terlalu tinggi (OVER-READ)."
+  },
+  {
+    "id": "AGK-007",
+    "q": "The altimeter is supplied with:",
+    "options": [
+      "Static pressure",
+      "Dynamic pressure",
+      "Differential pressure",
+      "Pitot pressure"
+    ],
+    "correct": 0,
+    "exp": "Altimeter hanya membutuhkan tekanan statis (static pressure) dari static port untuk mengukur ketinggian tekanan atmosfer di sekitar pesawat. Hal yang sama berlaku untuk Vertical Speed Indicator (VSI), sedangkan ASI menggunakan tekanan pitot dan statis."
+  },
+  {
+    "id": "AGK-008",
+    "q": "What type of electric power is needed in aircraft?",
+    "options": [
+      "AC only",
+      "DC only",
+      "AC and DC power",
+      "No need of electric power"
+    ],
+    "correct": 2,
+    "exp": "Pesawat terbang modern/komersial umumnya membutuhkan kedua jenis daya listrik, yakni AC (alternating current, biasanya 115V/400 Hz untuk beban besar dan avionik) serta DC (direct current, biasanya 28V DC dari baterai/TRU untuk kontrol, starter, dan sistem darurat)."
+  },
+  {
+    "id": "AGK-009",
+    "q": "What is the function of a landing gear shock strut?",
+    "options": [
+      "To absorb the shock loads of landing and taxiing on uneven ground",
+      "To get the amount of runway clearance to tire's grip",
+      "To give a poor visual from cockpit",
+      "Minimize friction on a runway"
+    ],
+    "correct": 0,
+    "exp": "Shock strut (umumnya tipe oleo-pneumatic berisi fluida hidrolik dan gas nitrogen) berfungsi menyerap beban kejut (shock loads) saat mendarat maupun saat taxi di permukaan tidak rata agar struktur airframe terlindungi."
+  },
+  {
+    "id": "AGK-010",
+    "q": "The longitudinal structural members of a semi-monocoque construction are:",
+    "options": [
+      "Spar and rib",
+      "Bulkhead ring",
+      "Former and skin",
+      "Longeron and stringer"
+    ],
+    "correct": 3,
+    "exp": "Pada konstruksi badan pesawat (fuselage) semi-monocoque, elemen struktural memanjang (longitudinal members) adalah longeron dan stringer yang menahan beban tarik/tekan akibat bending bersama kulit (skin), sedangkan former dan bulkhead membentuk penampang melintang."
+  },
+  {
+    "id": "AGK-011",
+    "q": "To store hydraulic fluid, make up for small fluid losses, allow for thermal expansion, and de-aerate the fluid are the functions of the:",
+    "options": [
+      "Accumulator",
+      "Fuse",
+      "Reservoir",
+      "Hydraulic pump"
+    ],
+    "correct": 2,
+    "exp": "Hydraulic reservoir berfungsi menyimpan suplai fluida hidrolik, mengganti kehilangan kecil/kebocoran minor, menyediakan ruang bagi pemuaian termal fluida, serta memisahkan gelembung udara (de-aerasi) sebelum fluida kembali dipompa ke sistem."
+  },
+  {
+    "id": "AGK-012",
+    "q": "The pressure gauge of a hydraulic system provides information regarding the pressure of:",
+    "options": [
+      "The air in the accumulator",
+      "The hydraulic fluid in the system",
+      "The air and hydraulic fluid in the system",
+      "The proportional pressure in the system"
+    ],
+    "correct": 1,
+    "exp": "Hydraulic pressure gauge di kokpit menampilkan besarnya tekanan fluida hidrolik di dalam sistem (biasanya di sisi keluaran pompa/manifold utama) agar pilot dapat memantau apakah sistem bekerja pada tekanan nominal."
+  },
+  {
+    "id": "AGK-013",
+    "q": "The nose wheel assembly must be centered before retraction because:",
+    "options": [
+      "There is limited space in the nose wheel bay",
+      "The tires may be damaged on landing if the nose wheel is not straight",
+      "The aircraft may swerve on the next landing if the nose wheel is not straight",
+      "It will remove any slush or debris which may have accumulated on take-off"
+    ],
+    "correct": 0,
+    "exp": "Ruang penyimpanan roda depan (nose wheel bay/well) sangat sempit dan presisi. Mekanisme centering cam otomatis meluruskan roda depan sebelum masuk saat retraction agar roda tidak macet atau merusak struktur wheel well."
+  },
+  {
+    "id": "AGK-014",
+    "q": "The principal purpose of flaps used on civil aircraft is to:",
+    "options": [
+      "Increase climbing speed",
+      "Decrease the gliding angle",
+      "Increase lift and increase drag",
+      "Increase drag and decrease lift"
+    ],
+    "correct": 2,
+    "exp": "Tujuan utama flaps pada pesawat sipil adalah meningkatkan gaya angkat (lift) sekaligus meningkatkan hambatan udara (drag), sehingga memungkinkan kecepatan stall/mendarat lebih rendah dan sudut pendekatan (approach angle) yang lebih curam tanpa menambah kecepatan."
+  },
+  {
+    "id": "AGK-015",
+    "q": "What is the proper aviation term for the empennage?",
+    "options": [
+      "Body of the airplane",
+      "Tail of the airplane",
+      "Landing gear",
+      "Wing fairing"
+    ],
+    "correct": 1,
+    "exp": "Empennage adalah istilah penerbangan untuk bagian ekor pesawat (tail assembly), yang terdiri dari vertical stabilizer, rudder, horizontal stabilizer, dan elevator/stabilator."
+  },
+  {
+    "id": "AGK-016",
+    "q": "Where are the ailerons located?",
+    "options": [
+      "In front of the wing spar, and behind the fuel tanks",
+      "In the empennage, as part of the vertical stabilizer",
+      "On the trailing edges of the wings, from about the midpoint outward toward the tip",
+      "On the trailing edges of the wings, from about the wing root outward toward the midpoint"
+    ],
+    "correct": 2,
+    "exp": "Aileron terletak pada tepi belakang (trailing edge) sayap mulai dari sekitar bagian tengah sayap mengarah ke ujung sayap (outboard toward the wingtip) agar menghasilkan lengan momen roll yang maksimal. Adapun flaps terletak di sisi dalam (inboard, dari pangkal sayap ke tengah)."
+  },
+  {
+    "id": "AGK-017",
+    "q": "The maximum permissible weight of an airplane with no usable fuel is called:",
+    "options": [
+      "Gross weight",
+      "Fuel weight",
+      "Max takeoff weight",
+      "Max zero fuel weight"
+    ],
+    "correct": 3,
+    "exp": "Maximum Zero Fuel Weight (MZFW) adalah berat maksimum yang diizinkan pada pesawat tanpa bahan bakar usable. Batas ini melindungi struktur pangkal sayap (wing root) dari momen lentur (bending moment) berlebih."
+  },
+  {
+    "id": "AGK-018",
+    "q": "Dynamic pressure is an important factor in the operation of aircraft flight instruments. Dynamic pressure is supplied to the:",
+    "options": [
+      "Vertical speed indicator",
+      "Altimeter",
+      "Turn and bank indicator",
+      "Airspeed indicator"
+    ],
+    "correct": 3,
+    "exp": "Airspeed Indicator (ASI) adalah satu-satunya instrumen pitot-statis yang mengukur tekanan dinamis (selisih antara tekanan total pitot dan tekanan statis: q = Pt − Ps) untuk menampilkan kecepatan udara terindikasi (IAS)."
+  },
+  {
+    "id": "AGK-019",
+    "q": "The main purpose of a turn and slip indicator is to:",
+    "options": [
+      "Display the aircraft's correct bank angle",
+      "Display whether the aircraft's turn and bank is coordinated or not",
+      "Display the aircraft climbing",
+      "Display whether the aircraft heading is correct or not"
+    ],
+    "correct": 1,
+    "exp": "Turn and slip indicator (turn coordinator) menampilkan laju belok (rate of turn) melalui jarum/miniatur pesawat serta kualitas koordinasi belokan (slip atau skid) melalui inclinometer/bola."
+  },
+  {
+    "id": "AGK-020",
+    "q": "Under Indonesian aviation regulations, the Certificate of Registration (C of R) of a civil aircraft is valid for:",
+    "options": [
+      "1 year",
+      "2 years",
+      "3 years",
+      "4 years"
+    ],
+    "correct": 2,
+    "exp": "Berdasarkan regulasi pendaftaran pesawat udara di Indonesia (CASR Part 47 / PKPS Bagian 47), Sertifikat Pendaftaran Pesawat Udara (Certificate of Registration / C of R) berlaku paling lama 3 tahun sejak tanggal penerbitan atau perpanjangan sebelumnya."
+  },
+  {
+    "id": "AGK-021",
+    "q": "The amount of water dissolved/absorbed in aviation fuels will:",
+    "options": [
+      "Increase as the temperature of the fuel increases",
+      "Increase as the temperature of the fuel decreases",
+      "Remain the same regardless of temperature changes",
+      "Remain the same as long as it is left undisturbed"
+    ],
+    "correct": 0,
+    "exp": "Kelarutan air dalam bahan bakar aviasi meningkat seiring naiknya suhu bahan bakar. Sebaliknya, ketika pesawat naik ke ketinggian dan suhu bahan bakar turun, air terlarut akan memisah menjadi tetesan air bebas (free water) yang berisiko membeku dan menyumbat filter."
+  },
+  {
+    "id": "AGK-022",
+    "q": "One of the advantages of flaps in an airplane is that:",
+    "options": [
+      "Angle of attack becomes low",
+      "Higher lift coefficient can be obtained",
+      "Stalling speed becomes very high",
+      "There will be no braking effect on the airplane"
+    ],
+    "correct": 1,
+    "exp": "Ekstensi flaps menambah kelengkungan (camber) dan pada beberapa tipe menambah luas sayap efektif, sehingga koefisien gaya angkat maksimum (CL max) meningkat dan kecepatan stall menjadi lebih rendah."
+  },
+  {
+    "id": "AGK-023",
+    "q": "Static longitudinal stability of an airplane:",
+    "options": [
+      "Concerns stability in rolling motion",
+      "Concerns stability about the lateral axis",
+      "Concerns the airplane's yaw axis",
+      "Concerns stability about the vertical axis"
+    ],
+    "correct": 1,
+    "exp": "Stabilitas longitudinal statis adalah kecenderungan pesawat untuk kembali ke sikap angguk (pitch) awalnya setelah terganggu. Gerakan pitch terjadi mengelilingi sumbu lateral (lateral axis — dari ujung sayap kiri ke kanan)."
+  },
+  {
+    "id": "AGK-024",
+    "q": "Combination stress (bending) on an airplane's structure means a combination of:",
+    "options": [
+      "Tensional and bending stresses",
+      "Tensile stress and compression stress",
+      "Shear stress and compression stress",
+      "Shear stress and tensional stress"
+    ],
+    "correct": 1,
+    "exp": "Bending (tegangan lentur) pada struktur pesawat seperti wing spar merupakan tegangan kombinasi antara tegangan tarik (tensile stress) pada sisi luar lengkungan dan tegangan tekan (compression stress) pada sisi dalam lengkungan."
+  },
+  {
+    "id": "AGK-025",
+    "q": "From a structural load standpoint, the undercarriage (landing gear) of an airplane is critically designed to:",
+    "options": [
+      "Provide a means of supporting device only when parked",
+      "Provide a means of possibility for towing only",
+      "Absorb the kinetic energy during landing",
+      "Reduce aerodynamic drag during cruise"
+    ],
+    "correct": 2,
+    "exp": "Selain menopang berat pesawat dan memungkinkan pergerakan di darat, fungsi desain struktural paling kritis dari undercarriage/landing gear adalah menyerap dan meredam energi kinetik vertikal saat touchdown agar struktur pesawat tidak rusak."
+  },
+  {
+    "id": "AGK-026",
+    "q": "The horizontal stabilizer of an airplane is used to stabilize the airplane in flight about the:",
+    "options": [
+      "Lateral axis",
+      "Vertical axis",
+      "Longitudinal axis",
+      "Vertical axis and horizontal axis"
+    ],
+    "correct": 0,
+    "exp": "Horizontal stabilizer memberikan stabilitas longitudinal (pitch), yaitu menstabilkan pesawat terhadap rotasi mengelilingi sumbu lateral (lateral axis)."
+  },
+  {
+    "id": "AGK-027",
+    "q": "Maximum structural cruising speed (VNO) is the maximum speed at which an airplane can be operated during:",
+    "options": [
+      "Abrupt maneuvers",
+      "Normal operations",
+      "Flight in smooth air only",
+      "Full power, straight and level flight"
+    ],
+    "correct": 1,
+    "exp": "VNO (batas atas busur hijau / Green Arc) adalah kecepatan maksimum untuk operasi normal (normal operations). Kecepatan di atas VNO hingga VNE (busur kuning) hanya boleh digunakan di udara tenang (smooth air) dengan kewaspadaan."
+  },
+  {
+    "id": "AGK-028",
+    "q": "Unless adjusted, the fuel/air mixture becomes richer with an increase in altitude because the amount of fuel:",
+    "options": [
+      "Remains constant while the volume of air decreases",
+      "Remains constant while the density of air decreases",
+      "Decreases while the volume of air decreases",
+      "Increases while the volume of air decreases"
+    ],
+    "correct": 1,
+    "exp": "Saat ketinggian bertambah, volume udara yang masuk ke karburator relatif sama, tetapi kerapatan (density) udara menurun sehingga massa udara berkurang sementara aliran bahan bakar tetap. Akibatnya perbandingan bahan bakar/udara menjadi semakin kaya (richer) jika tidak dilakukan leaning."
+  },
+  {
+    "id": "AGK-029",
+    "q": "A radio altimeter is:",
+    "options": [
+      "Aircraft-based and measures distance to precipitation",
+      "Ground-based and measures true altitude",
+      "Ground-based and measures true height",
+      "Aircraft-based and measures true height"
+    ],
+    "correct": 3,
+    "exp": "Radio altimeter adalah peralatan berbasis pesawat (aircraft-based) yang memancarkan gelombang radio ke permukaan tanah langsung di bawah pesawat untuk mengukur ketinggian sebenarnya di atas permukaan (true height / AGL)."
+  },
+  {
+    "id": "AGK-030",
+    "q": "A propeller rotating clockwise as seen from the rear creates a spiraling slipstream that tends to rotate the airplane to the:",
+    "options": [
+      "Right around the vertical axis, and to the left around the lateral axis",
+      "Left around the vertical axis, and to the right around the longitudinal axis",
+      "Left around the vertical axis, and to the left around the longitudinal axis",
+      "Right around the vertical axis, and to the left around the longitudinal axis"
+    ],
+    "correct": 1,
+    "exp": "Propeller yang berputar searah jarum jam (dilihat dari kokpit) menghasilkan aliran udara berputar (spiraling slipstream) yang menghantam sisi kiri vertical fin. Dorongan ke kanan pada ekor membuat hidung pesawat yaw ke kiri (sumbu vertikal), dan karena fin berada di atas sumbu longitudinal, gaya tersebut juga cenderung membuat pesawat roll ke kanan (sumbu longitudinal)."
+  },
+  {
+    "id": "AGK-031",
+    "q": "Which component has the function of supporting an aircraft on the ground and protecting the aircraft structure by absorbing shock loads of landing?",
+    "options": [
+      "Shock strut",
+      "Flaps",
+      "Rudder",
+      "Elevator"
+    ],
+    "correct": 0,
+    "exp": "Shock strut pada landing gear menopang pesawat saat di darat dan menyerap gaya benturan saat mendarat untuk melindungi struktur airframe."
+  },
+  {
+    "id": "AGK-032",
+    "q": "Rotating the aircraft about its vertical axis is accomplished by:",
+    "options": [
+      "Ailerons — rolling",
+      "Elevator — pitching",
+      "Rudder — yawing",
+      "Trim — up & down"
+    ],
+    "correct": 2,
+    "exp": "Rotasi pesawat mengelilingi sumbu vertikal (vertical axis) disebut yawing, yang dikendalikan menggunakan rudder melalui pedal kemudi (rudder pedals)."
+  },
+  {
+    "id": "AGK-033",
+    "q": "Which one is an auxiliary (secondary) flight control surface?",
+    "options": [
+      "Elevator",
+      "Spoiler",
+      "Aileron",
+      "Rudder"
+    ],
+    "correct": 1,
+    "exp": "Primary flight controls terdiri dari aileron, elevator, dan rudder. Spoiler (bersama flaps, slats, dan trim tabs) termasuk auxiliary/secondary flight control surface."
+  },
+  {
+    "id": "AGK-034",
+    "q": "Surfaces which are designed to produce lift when moved rapidly through the air are:",
+    "options": [
+      "Wings",
+      "Fuselage",
+      "Monocoque",
+      "Landing gear"
+    ],
+    "correct": 0,
+    "exp": "Sayap (wings) adalah permukaan airfoil utama pada pesawat yang dirancang khusus untuk menghasilkan gaya angkat (lift) saat bergerak melalui aliran udara."
+  },
+  {
+    "id": "AGK-035",
+    "q": "Ice on the aircraft affects its performance and efficiency in many ways, EXCEPT:",
+    "options": [
+      "Increase lift and reduce drag",
+      "Vibration and hampered true instrument reading",
+      "Unbalanced control surfaces",
+      "Increase drag and reduce lift"
+    ],
+    "correct": 0,
+    "exp": "Akumulasi es (icing) merusak bentuk airfoil sehingga MENURUNKAN gaya angkat dan MENINGKATKAN hambatan udara (drag), menambah berat, memicu getaran, mengganggu instrumen pitot-statis, serta dapat membuat control surface tidak seimbang — es tidak pernah meningkatkan lift atau mengurangi drag."
+  },
+  {
+    "id": "AGK-036",
+    "q": "The exact figures of data for the C.G. location of an airplane of a particular type can be found in the:",
+    "options": [
+      "Type Certificate Data Sheet, Airplane Flight Manual, or Airplane Maintenance Manual",
+      "Airplane logbook",
+      "Civil Aviation Safety Regulation Part 19",
+      "ICAO Annex 8 (Airworthiness)"
+    ],
+    "correct": 0,
+    "exp": "Data presisi mengenai batas dan lokasi Center of Gravity (C.G.) suatu tipe pesawat tercantum secara resmi pada Type Certificate Data Sheet (TCDS), Airplane Flight Manual (AFM/POH), dan Airplane Maintenance Manual (AMM)."
+  },
+  {
+    "id": "AGK-037",
+    "q": "Basic Operating Weight (BOW) of an airplane is the weight:",
+    "options": [
+      "Including crew, payload, and fuel ready for flight",
+      "Including crew, ready for flight plus fuel and oil",
+      "Including crew, ready for flight without usable fuel (and payload)",
+      "Including crew and payload only"
+    ],
+    "correct": 2,
+    "exp": "Basic Operating Weight (BOW / Dry Operating Weight) adalah berat kosong dasar pesawat ditambah awak pesawat, perlengkapan awak, serta perlengkapan operasional siap terbang, TANPA memasukkan bahan bakar usable maupun payload (penumpang/kargo)."
+  },
+  {
+    "id": "AGK-038",
+    "q": "The most widely used AC electrical frequency in aircraft is:",
+    "options": [
+      "400 Hz",
+      "200 Hz",
+      "50 Hz",
+      "60 Hz"
+    ],
+    "correct": 0,
+    "exp": "Frekuensi listrik AC standar yang paling banyak digunakan pada pesawat terbang adalah 400 Hz (115/200 V 3-fasa) karena memungkinkan penggunaan transformator dan motor listrik yang jauh lebih kecil dan ringan dibanding 50/60 Hz."
+  },
+  {
+    "id": "AGK-039",
+    "q": "On an airplane, spoilers are:",
+    "options": [
+      "Lower wing surface devices; their deflection is always asymmetrical",
+      "Upper wing surface devices; their deflection is symmetrical or asymmetrical",
+      "Lower wing surface devices; their deflection is symmetrical or asymmetrical",
+      "Upper wing surface devices; their deflection is always asymmetrical"
+    ],
+    "correct": 1,
+    "exp": "Spoiler dipasang pada permukaan atas sayap (upper wing surface). Defleksinya dapat bersifat asimetris (membantu aileron saat roll) maupun simetris (berfungsi sebagai speedbrake saat terbang atau ground spoiler / lift dumper saat mendarat)."
+  },
+  {
+    "id": "AGK-040",
+    "q": "When the subscale of an altimeter is set to 1013.2 hPa (mb), the altitude indicated is called:",
+    "options": [
+      "Density altitude",
+      "True altitude",
+      "Absolute altitude",
+      "Pressure altitude"
+    ],
+    "correct": 3,
+    "exp": "Ketika subscale altimeter disetel ke tekanan standar permukaan laut ISA 1013.2 hPa (29.92 inHg / QNE), ketinggian yang ditunjukkan oleh altimeter adalah Pressure Altitude (digunakan sebagai Flight Level di atas Transition Altitude)."
+  }
+]

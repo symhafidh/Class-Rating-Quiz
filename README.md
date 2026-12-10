@@ -20,7 +20,8 @@ Class-Rating-Quiz/
 │   ├── cpl.json                  # 387 soal Commercial Pilot License (CPL)
 │   ├── ir.json                   # 98 soal Instrument Rating (IR-A)
 │   └── knowledge/
-│       └── air-law.json          # 66 soal Air Law (CASR / DGCA Indonesia & ICAO)
+│       ├── air-law.json          # 66 soal Air Law (CASR / DGCA Indonesia & ICAO)
+│       └── agk.json              # 40 soal Aircraft General Knowledge (DGCA AGK 002)
 ├── scripts/
 │   └── validate-questions.js     # Skrip validasi otomatis format & duplikasi soal
 └── .github/workflows/

@@ -138,5 +138,23 @@ const MODULE_CONFIG = {
         },
         hasMaterial: false,
         materials: []
+    },
+    agk: {
+        id: 'agk',
+        category: 'knowledge',
+        name: 'Aircraft General Knowledge (AGK)',
+        shortName: 'Aircraft General Knowledge',
+        badge: 'DGCA INDONESIA • AGK (002) • SYSTEMS & INSTRUMENTS',
+        headerSub: 'AVIATION KNOWLEDGE • AIRCRAFT GENERAL KNOWLEDGE (002)',
+        desc: 'Bank soal Aircraft General Knowledge mencakup struktur pesawat, sistem hidrolik, kelistrikan, landing gear, instrumen pitot-statis, flight controls, serta aerodinamika dasar.',
+        dataFile: 'data/knowledge/agk.json',
+        examConfig: {
+            maxQuestions: 50,
+            durationMinutes: 60,
+            practiceQuestions: 30,
+            passingScore: 70
+        },
+        hasMaterial: false,
+        materials: []
     }
 };
